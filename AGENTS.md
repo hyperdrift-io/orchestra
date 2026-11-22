@@ -20,6 +20,8 @@ The publication boundary is the deployed `release/orchestra-traction-trial-20261
 
 Every animated scene keeps pause, reduced motion, a static fallback and readable controls.
 
+The English and French Traction offer, workflows, partnership and HD OS tabs share one template, action set and required text dictionary in `src/site/traction/` and `src/site/content/traction.html`. Change the shared journey and supply both languages. Preserve each link, form, fragment, interactive example, film chapter and offer term. A genuinely untranslated external destination stays linked with its language visible. Run the parity tests and walk both rendered journeys on phone and desktop, including the destination behind each commercial action.
+
 ## Claims
 
 - NextRole is owned-product proof with fictional-data live checks, not a client success or proven adoption. Client engagements are Everything and VodafoneThree (through Tecknuovo).
