@@ -44,5 +44,47 @@ Author: Yann VR. Audience: founders and leads who run agents or a team and answe
 
 Hero. Brief: piling up rules buried the mission, and looking at the work did more than writing another rule. One recognisable subject, the ivory stepped block from part one's cover as the work. Avoid clocks, robots, people, screens and any suggestion of a measured result. Conceptual editorial art, not evidence of real work. Recraft `recraftv4_1_pro` through `scripts/generate-recraft-asset.mjs`, 16:9 (2688 × 1536), palette in the prompt, no style reference. [Prompt](hero-prompt-part-two.txt). Three ideas tried: calipers (read as a giant V), a spirit level (read as a pen) and the lens, kept because the stack of rules and the examined work read at a glance at 360 px and in the share crop. An earlier round's compass read as a clock and was dropped. [JPEG](../../../public/articles/traction-alignment/evals-lens-v1.jpg), 1600 × 900, 177,871 bytes. Originals and dropped candidates stay outside Git.
 
-Part three, "How we evaluate our own agents", is drafted outside this repository and waits for Yann's review.
+Part three is recorded below.
 
+## Parts two and three: heroes, 21 November 2026
+
+Articles, both unpublished: [part two](../../../content/articles/alignment-before-rules.md), titled "Evals before rules", and [part three](../../../content/articles/too-much-eval-is-evil.md), then titled "How we evaluate our own agents". The founder asked for better heroes after a first round for part two whose single dial read as a clock.
+
+Brief. Part two: piling up rules buried the mission, and looking at the work did more than writing another rule. Part three: four checks on the work, and none yet on the outcome. One recognisable subject doing something in each, the same ivory stepped block as the work in all three covers. Avoid clocks, robots, people, screens and any suggestion of a measured result. Conceptual editorial art, not evidence of real work.
+
+Generated with Recraft `recraftv4_1_pro` through `scripts/generate-recraft-asset.mjs`, 16:9 (2688 × 1536), palette given in the prompt (ink `#14120E`, ivory `#FFF0D7`, gold `#F5BC67`, soft mint), no style reference. Six images at 210 units: 1,260 units, balance 9,491 before. Prompts: [part two](hero-prompt-part-two.txt), [part three](hero-prompt-part-three.txt).
+
+| Candidate | Decision |
+| --- | --- |
+| Part two, calipers | Dropped: the calipers read as a giant V cut off at the top. |
+| Part two, lens | Kept: the stack of rules and the examined work read at a glance, at 360 px and in the share crop. |
+| Part two, spirit level | Dropped: elegant, but the level reads as a pen and the work as loose shapes. |
+| Part three, four gates | Runner-up: carries the unreached outcome best, but thin arches lose detail small. |
+| Part three, balance | Dropped: reads as scales of justice; the mint evidence looks like soap. |
+| Part three, four probes | Kept: four checks pointed at one piece of work (the upper two stop short of the block), strong at thumbnail size, and the block continues the series. |
+
+Export: resized to 1600 × 900, JPEG. [Part two](../../../public/articles/traction-alignment/evals-lens-v1.jpg) 177,871 bytes at quality 78; [part three](../../../public/articles/traction-alignment/evals-probes-v1.jpg) 194,074 bytes at quality 66. The first round's compass image is removed. Originals and dropped candidates stay outside Git.
+
+Founder choice, 21 November 2026: keep the four probes for part three; the lens stands for part two.
+
+Limits. Recraft finish is close to part one's cover but not identical. No independent editorial read and no real phone. Publication, release and the founder's preview decision remain open.
+
+## Part three rewritten, 26 November 2026
+
+The founder rejected two drafts on 26 November. "How we evaluate our own agents" had no story, no useful information and no strong opinion. Its replacement, told from the logs, "reads like a log": it educated nobody and did nothing for our growth. His direction for the third: "Too much eval is evil", fundamentally about a new approach to evals and skills. Inspire agents through a shared philosophy in place of telling them what to avoid, research the field and show the links, ask the questions that brought us there and show the path ahead. Every article educates the reader.
+
+**How the logbook draft passed.** "Tell a story from the logs" was read as the article's form and written into the article method (root `b2203c98`) and into the review case as its first expectation. The independent review then judged the draft against that case and accepted it. No field research was done, and nobody asked what an outside reader learns. `hd-content-writer` and the philosophy already asked for a useful idea first; the new sentence was allowed to outrank them.
+
+**Repaired at the source.** Root `c75e591a` rewrites the article method in `hyperdrift-blog`: an article teaches the reader something usable, starts from the question and the field's research, uses our work as brief proof, argues one opinion and closes on what it makes possible. Case `own-work-article-2026-11-26` now carries eleven expectations (revision `3a646f4c`, selection `55bd1ca1`); its reference wording waits on the founder's approval.
+
+**The draft.** `content/articles/too-much-eval-is-evil.md`, 1,228 words as reviewed, unpublished. Six sections, five of them questions. Our own work appears as three brief proofs: the deleted rule about creating agents (root `e2e32b38`), the shared philosophy with skills loaded on demand, and the catalogue trial of 20 November. It states that nothing yet measures better work and proposes the comparison a reader can run.
+
+**Sources**, each read at its origin on 26 November 2026: OpenAI's prompting best practices; Anthropic's prompting best practices, context engineering guide (29 September 2025), constitution, Agent Skills guide (16 October 2025) and agent evals guide (9 January 2026); Rana, arXiv 2601.08070 v2; Chroma's Context Rot (14 July 2025); Jaroslawicz and colleagues, arXiv 2507.11538; SkillsBench, arXiv 2602.12670 v4; DeepMind on specification gaming (21 April 2020); Gao, Schulman and Hilton, arXiv 2210.10760; Husain and Shankar's evals FAQ (read through a summary, paraphrased); Willison's lethal trifecta (16 June 2025). Limits: several are vendor guidance, Rana tests one small model, and the constitution's count of hard constraints was not verified so the article gives none.
+
+**Citations in the page.** Under the 13 October rule a citation that cannot open in place reads as text. Eight sources open in place, checked in the rendered preview: OpenAI, Chroma, Husain and Shankar, Willison and the four arXiv papers, which link to their framable HTML editions. Six refuse framing and read as text: the five Anthropic pages and DeepMind. Notes for all fourteen are in `src/lib/article-source-notes.ts`.
+
+**Review.** `hd calibrate review` run `e2bb5b09` rejected the first rewrite (correction limit). Run `31f75dea` accepted a reviewer rewrite. Three changes were made to it: the founder's sentence "I’d rather flag failures to sharpen alignment than add rules everywhere" restored, the heading "What does every agent need to know?" with two sentences on the constitution added, and the later constitution sentence shortened. Run `d7bbeb4fe1b2494c91745604034fc320` accepted that text exactly in one attempt (`55ca347b`). The file differs from the accepted text only in the four arXiv addresses.
+
+**Approved wording, 29 November 2026.** Yann approved the words with two edits proposed to him: "we counted" for "I counted", matching part two, and "One way to test this is to give two agents the same task under different guidance." for "The comparison we still owe…", so the article commits him to no test. The approved file is 1,220 words, sha256 `9a53e3f21dd16b3c85f4893cc09dfd942c4e4d04987bbcde88784f2b5d7c09b7`. The approval covers the words. It gives no publication date.
+
+**Open with the founder.** Whether the six citations that cannot open in place stay text or become ordinary links. The hero: the four probes were drawn for the retired draft, and publication needs a cover and its 1200 × 630 share image either way. Publication itself. The article sits on main as a draft, order 24, after "Why your team should own its agent orchestration" took 23.
