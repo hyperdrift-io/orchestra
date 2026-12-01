@@ -5,7 +5,7 @@ import { z } from 'zod';
 import { contactPrefillSchema, type ContactPrefill } from './contact-schema';
 
 const text = (max: number) => z.string().trim().min(1).max(max);
-const source = z.object({ label: text(80), href: z.string().url().max(500).refine((href) => href.startsWith('https://'), 'https only') });
+const source = z.object({ label: text(500), href: z.string().url().max(500).refine((href) => href.startsWith('https://'), 'https only') });
 
 /** A first read of the founder's own product, prepared and checked before the invitation goes out. */
 export const readSchema = z.object({
