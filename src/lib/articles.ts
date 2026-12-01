@@ -8,6 +8,7 @@ import { plainText, type SearchEntry } from './article-search';
 import { tagsOf } from './article-tags';
 import { articleShareImage } from './share-metadata';
 import { interfaceFigure } from './ui-accessibility-figures';
+import { articleSeries } from './article-series';
 
 export type ArticleBlock = { kind: 'heading' | 'paragraph' | 'quote'; text: string; id?: string } |
   { kind: 'image'; src: string; alt: string } | { kind: 'visual'; visual: string };
@@ -58,7 +59,7 @@ export function collectionJsonLd(name: string, description: string, url: string,
 }
 
 export function articleSections(article: NonNullable<ReturnType<typeof getArticle>>) {
-  const visual = { id: 'article-proof', title: (article.series && interfaceFigure(article.slug)?.title) || article.proof.heading || 'See the working example' };
+  const visual = { id: 'article-proof', title: (article.series === 'ui-accessibility' && interfaceFigure(article.slug)?.title) || article.proof.heading || 'See the working example' };
   const explicitVisual = article.blocks.some((block) => block.kind === 'visual' && block.visual === 'primary');
   const visualIndex = explicitVisual ? -1 : article.blocks.findIndex((block) => block.kind === 'quote');
   const body = article.blocks.flatMap((block, index) => {
@@ -79,19 +80,24 @@ export function articleJsonLd(article: NonNullable<ReturnType<typeof getArticle>
     '@context': 'https://schema.org', '@graph': [
       {
         '@type': 'Article', headline: article.title,
-        description: article.excerpt, author: { '@type': 'Person', name: 'Yann VR', url: 'https://hyperdrift.io' },
+        description: article.excerpt,
+        // An unsigned article speaks for the team, so the organisation is its author.
+        author: article.byline === null ? { '@type': 'Organization', name: 'Hyperdrift', url: 'https://hyperdrift.io' } : { '@type': 'Person', name: article.byline ?? 'Yann VR', url: 'https://hyperdrift.io' },
         publisher: { '@type': 'Organization', name: 'Hyperdrift', url: 'https://hyperdrift.io' },
         mainEntityOfPage: url,
         keywords: tagsOf(article).map((tag) => tag.label).join(', '),
         image: articleShareImage(article).url,
         ...(article.publishedAt ? { datePublished: article.publishedAt } : {}),
         ...(article.updatedAt ? { dateModified: article.updatedAt } : {}),
-        isPartOf: { '@type': 'CreativeWorkSeries', name: article.series ? 'The future of UI and accessibility' : 'The AI-native organisation', ...(article.series ? { url: 'https://hyperdrift.io/articles/ui-accessibility' } : {}) },
+        isPartOf: article.series
+          ? { '@type': 'CreativeWorkSeries', name: articleSeries[article.series].name, url: `https://hyperdrift.io${articleSeries[article.series].href}` }
+          : { '@type': 'CreativeWorkSeries', name: 'The AI-native organisation' },
       },
       {
         '@type': 'BreadcrumbList', itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Articles', item: 'https://hyperdrift.io/articles' },
-          { '@type': 'ListItem', position: 2, name: article.title, item: url },
+          ...(article.series ? [{ '@type': 'ListItem', position: 2, name: articleSeries[article.series].name, item: `https://hyperdrift.io${articleSeries[article.series].href}` }] : []),
+          { '@type': 'ListItem', position: article.series ? 3 : 2, name: article.title, item: url },
         ],
       },
     ],

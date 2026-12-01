@@ -1552,9 +1552,9 @@
   {
     "slug": "growth-stack-single-point-of-failure",
     "title": "Growth has become the single point of failure",
-    "seoTitle": "Startup growth in 2026: why the growth stack is a single point of failure",
+    "seoTitle": "Why is growth so hard for startups? The 2026 evidence",
     "excerpt": "The most common reason startups close is that they never found their market, and that work now runs on tools that each see part of the customer. We read the 2026 evidence on what that costs and where to start.",
-    "shareLine": "We see growth as the single point of failure: it’s where startups most often fail, and one broken connection there reaches everything else.",
+    "shareLine": "Growth is the single point of failure: it’s where startups most often fail, and one broken connection reaches everything else.",
     "topic": "Growth today",
     "example": "Market research",
     "tags": [
@@ -1562,9 +1562,9 @@
       "agents"
     ],
     "exampleStatus": "Market research, November 2026",
-    "ctaLabel": "Discuss your growth stack",
+    "ctaLabel": "Start with what a new customer sees",
     "situation": "traction",
-    "invite": "Bring the list of tools that touch your customer record. We’ll look at where growth depends on a single connection and where Traction could help.",
+    "invite": "It’s where every customer’s journey starts. Enter your app’s address and Traction reads its public pages now: what works, what’s in the way and the move to make first.",
     "readNext": "give-motivated-founders-a-fair-chance",
     "steps": [],
     "proof": {
@@ -1592,6 +1592,9 @@
       "evidenceLabel": "Chiefmartec’s published counts, read 30 November 2026"
     },
     "shareArtworkOnly": true,
+    "series": "grow-your-app",
+    "seriesOrder": 1,
+    "byline": null,
     "publishedAt": null,
     "order": 26,
     "headerImage": {
@@ -1605,7 +1608,7 @@
       "alt": "Connected wireframe symbols (chart, wrench, signpost).",
       "width": 1200,
       "height": 160,
-      "caption": "Editorial mesh illustration · Explore the workflow in the article."
+      "caption": "Editorial mesh illustration."
     }
   }
 ]

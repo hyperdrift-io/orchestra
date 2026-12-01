@@ -43,6 +43,16 @@ describe('French Traction journey',()=>{
       expect(fr).not.toMatch(/Orchestra|76 seconds|Vidéo en anglais/i);
     });
   }
+  it('links the partnership #why claim to its article only once readers can open it',()=>{
+    const link='<a href="/articles/growth-stack-single-point-of-failure">';
+    for (const lang of ['en','fr'] as const) expect(tractionHtml('partnership',lang,start)).not.toContain(link);
+    expect(tractionHtml('partnership','en',start)).toContain('Too many great ideas never find their market.');
+    process.env.ARTICLE_PREVIEW='true';
+    try {
+      expect(tractionHtml('partnership','en',start)).toContain('Too many great ideas '+link+'never find their market</a>.');
+      expect(tractionHtml('partnership','fr',start)).toContain('Trop de bonnes idées '+link+'ne trouvent jamais leur marché <span class="link-language">(en anglais)</span></a>.');
+    } finally { delete process.env.ARTICLE_PREVIEW; }
+  });
   it('requires translated visible text and accessible labels for additions to the shared template',()=>{
     const template=readFileSync('src/site/content/traction.html','utf8').replace(/\{\{[^}]+\}\}/g,'');
     for(const match of template.matchAll(/>([^<>]+)</g)) expect(match[1].trim()).toMatch(/^[→↗\s]*$/u);

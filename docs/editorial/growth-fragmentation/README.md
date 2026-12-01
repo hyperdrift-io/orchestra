@@ -13,6 +13,8 @@ Yann asked for a genuine article on what handling growth means for a startup tod
 
 Alongside it, a thorough PDF that sales teams looking for an AI-native growth solution can use as a reference. It covers the corporate route with Salesforce and its peers, the AI point-tool market and the in-house build, with graphs, and it should help predict where AI-driven growth is going.
 
+On 1 December Yann found the article fine but too short: the topic is why Traction was made, so it opens a series on growing an app and ends on a door to Traction. The series and its connections to the proposal live in [grow-your-app](../grow-your-app/README.md).
+
 ## Evidence
 
 Three research passes on 30 November and 1 December 2026, primary sources wherever one exists. Every chart and stat tile in the report carries its source, and the report's Sources section lists each one.
@@ -20,12 +22,13 @@ Three research passes on 30 November and 1 December 2026, primary sources wherev
 - **Suites:** Salesforce 10-K filings and results FY24 to Q2 FY27; HubSpot results to Q3 2026; Microsoft results FY24 to Q1 FY27; Adobe results; IDC CRM share; Gartner CMO Spend Surveys 2023 to 2026 and its sales-CRM market share note.
 - **AI and fragmentation:** Chiefmartec landscapes 2011 to 2026; G2 category releases; MuleSoft Connectivity Benchmark 2025 and 2026; Okta Businesses at Work; BetterCloud; Google Threat Intelligence on the UNC6395 OAuth campaign; acquisition releases from Salesforce, Adobe, Clari, Apollo, HubSpot, Zoom and ZoomInfo; Crunchbase funding; forecasts from Gartner, Forrester, BCG and McKinsey.
 - **In-house and pivots:** Fivetran, dbt Labs, Retool, McKinsey on tech debt, MarTech.org replacement surveys, Salesforce State of Sales, Gartner seller surveys, Openprise, Validity, CB Insights, Carta, Stripe, Zuora, ICONIQ and Benchmarkit.
+- **Added for the expansion (1 December):** [CB Insights](https://www.cbinsights.com/research/report/startup-failure-reasons-top/) on 431 closed startups (poor product-market fit 43%, cash the last step in 70%, 22 months from last raise); Carta's 2024 shutdowns [through TechCrunch](https://techcrunch.com/2025/01/26/2025-will-likely-be-another-brutal-year-of-failed-startups-data-suggests/) (966, up from 769); [Appfigures, 5 December 2025](https://appfigures.com/resources/insights/20251205/2-the-app-store-just-logged-its-biggest-release-year-in-nearly-a-decade) (557,000 App Store submissions to early December, up 24%); [TechCrunch, 18 April 2026](https://techcrunch.com/2026/04/18/the-app-store-is-booming-again-and-ai-may-be-why/) (releases up 60% in Q1 2026, AI coding tools offered as a possible reason, not a finding); [Carta on founder ownership](https://carta.com/data/founder-ownership-2026/) (solo founders 36% of 2025 starts, 31% in 2024).
 
 Vendor surveys are labelled as vendor work wherever they appear. Each claim in the report's outlook carries a confidence label: high when several independent sources agree, medium when one strong source or consistent vendor data supports it, low when it's our inference.
 
 ## Decisions
 
-- **Not a pitch.** The article names Traction in the disclosure, says once that the fourth way is what we’re building, and ends on the reader’s own audit. The report discloses our stake on its "How to use this report" page and holds the fourth model to the same eight criteria, as questions it has yet to answer with evidence.
+- **Evidence first, then the door.** The article discloses our stake at the start and holds the fourth way, ours included, to the same eight questions. After the reader's own audit it says why we're building Traction, what Traction does today and that it has no customer results yet, then ends on Traction's first read of the reader's app (Yann, 1 December: each part keeps a door to Traction). The report keeps its disclosure on the "How to use this report" page and holds the fourth model to the same eight criteria, as questions it has yet to answer with evidence.
 - **Three operating models, one matrix.** Suite, AI point tools and in-house, scored on eight criteria. The matrix is labelled our assessment, not a measurement.
 - **The pivot argument is stated as inference.** No published study measures fragmented data slowing a pivot. The report and article connect the two through pricing change (Stripe, Zuora) and seller time (Salesforce, Gartner), and say the link is ours.
 - **CRM failure rates are out.** The familiar 30 to 70% figures date from 2001 to 2013 or can't be traced. The report says once that no current measured rate exists.
@@ -46,16 +49,19 @@ Pending, and required before the article publishes. Brief: one company running o
 
 ## Verification
 
-1 December 2026. A separate fact review read every claim against its source. The fixes it led to: the thesis framed as our reading, the 75th percentile (not the top quartile) for Benchmarkit, a vendor label on each vendor survey, Gartner's forecasts stated as predictions, Carta's count credited through TechCrunch, the "integrated nowhere" line attributed to Brinker and Riemersma, the MarTech replacement figures linked to their 2024 and 2025 PDFs, and Informatica's contribution to Salesforce guidance as just over 3 points.
+1 December 2026, before the expansion. A separate fact review read every claim against its source. The fixes it led to: the thesis framed as our reading, the 75th percentile (not the top quartile) for Benchmarkit, a vendor label on each vendor survey, Gartner's forecasts stated as predictions, Carta's count credited through TechCrunch, the "integrated nowhere" line attributed to Brinker and Riemersma, the MarTech replacement figures linked to their 2024 and 2025 PDFs, and Informatica's contribution to Salesforce guidance as just over 3 points.
 
 - `check_copy.py` clean on the article and the report text.
 - `npm run test:ci`: 16 files, 102 tests passed.
 - The PDF rebuilt at 30 pages; every page rendered and read, contents page numbers match the chapter starts.
 - The draft read in the dev preview with the landscape chart in place and no console errors.
 
+1 December 2026, after the expansion. The added sources were read against their pages; the TechCrunch AI link stays a possible reason, as its source frames it. An independent editorial review then asked for revision. Applied: claims tied to their sources, machine-sounding lines rewritten, the Traction section built on the owner and the one record from the audit, the repeated "it's early" and eight questions cut from it, the series paragraph moved to the end of the audit, part 1's own line above the first read, the share line cut to 20 words (the pull quote matches it), a search title, the share caption, and the unsigned article credited to Hyperdrift in JSON-LD and Open Graph. Declined: trimming the enterprise middle, which Yann had read and called fine. The fact review above doesn't cover the new paragraphs; a second read is due before publication.
+
 ## Open
 
 - Salesforce reports Q3 FY27 on 2 December 2026. Refresh the Agentforce tile, the FY27 guidance point and the suite-growth note before either piece publishes.
 - Hero and share art.
 - Link the report from the article once its home is decided.
-- Yann's review of the article and the report. The PDF stays in this folder, outside `public/`, until he decides where it lives.
+- Yann's review of the article and the report.
+- Part 1's tags show "AI agents" and "Operations"; a growth tag may suit the series better. The PDF stays in this folder, outside `public/`, until he decides where it lives.

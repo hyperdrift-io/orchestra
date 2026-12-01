@@ -20,6 +20,8 @@ import { articleShareImage, tractionIcons } from '@/lib/share-metadata';
 import { tagsOf } from '@/lib/article-tags';
 import { OssFlag } from '@/components/OssFlag';
 import { isTractionArticle } from '@/lib/traction-brand';
+import { articleSeries } from '@/lib/article-series';
+import { ArticleFirstRead } from '@/components/ArticleFirstRead';
 
 type Props = { params: Promise<{ slug: string }> };
 export const generateStaticParams = () => visibleArticles().map(({ slug }) => ({ slug }));
@@ -32,7 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ...(isTractionArticle(article.slug) ? { icons: tractionIcons } : {}),
     title: article.seoTitle ?? article.title, description: article.excerpt, alternates: { canonical: articleUrl(article.slug) },
     robots: article.publishedAt && Date.parse(article.publishedAt) <= Date.now() ? undefined : { index: false, follow: false },
-    openGraph: { title: article.title, description: article.excerpt, type: 'article', url: articleUrl(article.slug), siteName: 'Hyperdrift', locale: 'en_GB', authors: ['Yann VR'], ...(article.publishedAt ? { publishedTime: article.publishedAt } : {}), ...(article.updatedAt ? { modifiedTime: article.updatedAt } : {}), images: [image] },
+    openGraph: { title: article.title, description: article.excerpt, type: 'article', url: articleUrl(article.slug), siteName: 'Hyperdrift', locale: 'en_GB', ...(article.byline === null ? {} : { authors: [article.byline ?? 'Yann VR'] }), ...(article.publishedAt ? { publishedTime: article.publishedAt } : {}), ...(article.updatedAt ? { modifiedTime: article.updatedAt } : {}), images: [image] },
     twitter: { card: 'summary_large_image', title: article.title, description: article.excerpt, images: [image] },
   };
 }
@@ -43,13 +45,16 @@ export default async function ArticlePage({ params }: Props) {
   const image = new URL(articleShareImage(article).url);
   const headerImage = article.headerImage ?? article.image;
   const sections = articleSections(article);
+  const series = article.series && articleSeries[article.series];
+  // The growth series ends on Traction's first read of the reader's own app; other articles keep the enquiry.
+  const firstRead = article.series === 'grow-your-app';
   const next = (article.readNext && visibleArticles().find((entry) => entry.slug === article.readNext)) || visibleArticles().find((entry) => entry.order === article.order + 1);
   return <article id="article">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: articleJsonLd(article) }} />
     <ArticleTracker slug={article.slug} />
     <ArticleExperienceTracker slug={article.slug} />
     <header>
-      <nav aria-label="Breadcrumb"><a href={article.series ? '/articles/ui-accessibility' : '/articles'}>{article.series ? 'The future of UI and accessibility' : 'The AI-native organisation'}</a></nav>
+      <nav aria-label="Breadcrumb"><a href={series ? series.href : '/articles'}>{series ? series.name : 'The AI-native organisation'}</a></nav>
       {!article.publishedAt && <small>Editorial preview · not yet published</small>}
       <p>{article.oss && <OssFlag oss={article.oss} />}{article.topic} / {article.example}</p>
       {isTractionArticle(article.slug) && <a data-article-brand="" href="/traction" aria-label="Explore Traction"><img src="/brand/traction/lockup-dark.svg" alt="Traction" width="236" height="40" /></a>}
@@ -67,15 +72,17 @@ export default async function ArticlePage({ params }: Props) {
       <div data-article-reading="">
         <ArticleBody blocks={article.blocks} share={{ title: article.title, text: article.shareLine, url: articleUrl(article.slug) }} visualization={<ArticleVisualization article={article} figureSvg={article.visualization?.kind === 'ui-accessibility' ? interfaceFigureSvg(article.slug) : undefined} />} figures={Object.fromEntries((article.figures ?? []).map((figure) => [figure.kind, <ArticleVisualization key={figure.kind} article={article} visual={figure} id={figureId(figure.kind)} />]))} />
         <section data-article-endcap="" aria-label="What next">
-          <div data-invite=""><a href="#enquire" data-enquiry="" data-invite-cta="">{article.ctaLabel} →</a>{article.invite && <p>{article.invite}</p>}</div>
+          {firstRead
+            ? <ArticleFirstRead id="article-first-read" title={article.ctaLabel} invite={article.invite} />
+            : <div data-invite=""><a href="#enquire" data-enquiry="" data-invite-cta="">{article.ctaLabel} →</a>{article.invite && <p>{article.invite}</p>}</div>}
           {next && <a data-read-next="" href={`/articles/${next.slug}`}><span>Read next</span><strong>{next.title} →</strong></a>}
         </section>
         <div id="article-diagram"><ArticleShare title={article.title} text={article.shareLine} url={articleUrl(article.slug)} imagePath={`${image.pathname}${image.search}`} slug={article.slug} preview={!publishedArticles().some(entry => entry.slug === article.slug)} /></div>
         {(!article.visualization || article.media) && <ArticleProof article={article} />}
       </div>
     </div>
-    <EnquiryDialog paused={process.env.MIGRATION_PREVIEW === 'true'} articleSlug={article.slug} situation={article.situation} />
+    {!firstRead && <EnquiryDialog paused={process.env.MIGRATION_PREVIEW === 'true'} articleSlug={article.slug} situation={article.situation} />}
     <ReadNudge slug={article.slug} title={article.title} text={article.shareLine} url={articleUrl(article.slug)} />
-    <footer><a href={article.series ? '/articles/ui-accessibility' : '/articles'}>{article.series ? '← The complete series' : '← All field notes'}</a></footer>
+    <footer><a href={series ? series.href : '/articles'}>{series ? '← The complete series' : '← All field notes'}</a></footer>
   </article>;
 }

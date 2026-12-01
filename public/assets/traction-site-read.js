@@ -1,5 +1,5 @@
 // The first read: a visitor's own app, read while they look, then the door to a board that opens on it. The Traction
-// tab offers it after its proposition, the How it works tab after its content.
+// tab offers it after its proposition, the How it works tab after its content, a growth-series article at its end.
 // Without this script the form still works: it carries the address to the sign-up. The address goes to this
 // site's own server and to Traction's sign-up, and never to analytics: `hd:track` carries the step alone.
 document.querySelectorAll('[data-app-read]').forEach(readForm => {
@@ -21,7 +21,8 @@ document.querySelectorAll('[data-app-read]').forEach(readForm => {
     const url = new URL(readForm.action, location.href);
     url.searchParams.set('app', address);
     if (french) url.searchParams.set('lang','fr');
-    return el('a', label, { class: 'button', href: url.toString() });
+    // The door wears the form button's class, so each page styles it with its own primary button.
+    return el('a', label, { class: button.className || 'button', href: url.toString() });
   };
   const show = (...nodes) => { readResult.replaceChildren(...nodes); readResult.hidden = false; };
   const rest = () => { button.disabled = false; readForm.removeAttribute('aria-busy'); };
@@ -59,7 +60,7 @@ document.querySelectorAll('[data-app-read]').forEach(readForm => {
     show(el('p', paused ? (french ? 'Tous les avis disponibles pour aujourd’hui ont été demandés. La lecture pourra reprendre dans votre tableau.' : 'We’ve made all of today’s reads from this page. Your board makes yours when it opens.')
       : answer.blocked ? (french ? `${host} n’a pas autorisé la lecture. Un nouvel essai est possible depuis votre tableau.` : `${host} didn’t let us read it just now. Your board reads it again when it opens.`)
         : (french ? 'La lecture n’a pas abouti. Un nouvel essai est possible depuis votre tableau.' : 'We couldn’t finish the read just now. Your board makes it again when it opens.')),
-      door(address, french ? 'Commencer mon essai →' : 'Start my free trial →'));
+      door(address, french ? 'Commencer mon essai →' : 'Start my trial →'));
     rest();
   };
   readForm.addEventListener('submit', event => {

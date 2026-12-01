@@ -1,4 +1,5 @@
 import catalogue from '@/data/articles.json';
+import type { ArticleSeriesId } from '@/lib/article-series';
 
 export interface ArticleVisual {
   kind: 'editorial' | 'transaction' | 'streaming' | 'authority' | 'brief' | 'ui-accessibility' | 'repair' | 'operating-week' | 'effort' | 'fleet' | 'traction-peek' | 'conversation-trace' | 'conventions-reach' | 'review-timeline' | 'retrieval-bench' | 'mermaid-comparison' | 'clear-mermaid-editor';
@@ -44,7 +45,7 @@ export interface ArticleSummary {
   visualization?: ArticleVisual;
   /** Further visuals, placed in the body where `{{visual:<kind>}}` stands on its own line. */
   figures?: ArticleVisual[];
-  series?: 'ui-accessibility';
+  series?: ArticleSeriesId;
   seriesOrder?: number;
   /** The OSS flag: an upstream open-source contribution the article reports, with its verified upstream status. */
   oss?: { project: string; status: string };

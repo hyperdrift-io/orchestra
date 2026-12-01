@@ -28,6 +28,6 @@ export function TractionPage({panel,lang}: {panel:Panel;lang:Language}) {
     <link rel="stylesheet" href="/assets/traction-page.css?v=10"/>
     <div dangerouslySetInnerHTML={{__html:tractionHtml(panel,lang)}}/>
     <Script src="/assets/traction-page.js?v=9" strategy="afterInteractive"/>
-    <Script src="/assets/traction-site-read.js?v=2" strategy="afterInteractive"/>
+    <Script src="/assets/traction-site-read.js?v=3" strategy="afterInteractive"/>
   </>;
 }
