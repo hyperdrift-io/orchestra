@@ -1,0 +1,46 @@
+/* Retrieval benchmark: a row per store, a dot on a shared MRR axis from 0.5 to 1.0, the values beside it.
+   Gold marks Weaviate, the store Hydra chose; the dashed line is Hydra's original setup in every row. */
+[data-visual="retrieval-bench"] { container: bench / inline-size; --name: 10rem; --values: 13.5rem; --gap: 1.2rem; --r: 7px; }
+/* --x and --baseline are 0–1 fractions of the axis, inset by the dot radius at both ends. */
+[data-visual="retrieval-bench"] :is([data-track] i, [data-axis] span, [data-axis] b) { left: calc(var(--r) + (100% - 2 * var(--r)) * var(--x)); }
+[data-visual="retrieval-bench"] [data-track]::before { left: calc(var(--r) + (100% - 2 * var(--r)) * var(--baseline)); }
+[data-visual="retrieval-bench"] [data-axis] b { --x: var(--baseline); }
+
+[data-visual="retrieval-bench"] > nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; margin: 0 1.8rem 1.1rem; }
+
+[data-visual="retrieval-bench"] [data-plot] { margin: 0 1.8rem; }
+[data-plot] > ol { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line-hair); }
+[data-plot] > ol > li { display: grid; grid-template-columns: var(--name) minmax(0, 1fr) var(--values); gap: var(--gap); align-items: center; padding: .7rem 0; border-bottom: 1px solid var(--line-hair); }
+[data-plot] li > p { display: grid; gap: .15rem; margin: 0; }
+[data-plot] li > p strong { font: 500 1.1rem/1.2 var(--font-display); color: var(--cream); }
+:is(#article, :root) [data-plot] li > p small { font: .58rem/1.35 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--cream-3); }
+
+[data-track] { position: relative; height: 28px; background: linear-gradient(var(--line-soft), var(--line-soft)) 0 50% / 100% 1px no-repeat; }
+[data-track]::before { content: ''; position: absolute; top: 2px; bottom: 2px; border-left: 1px dashed var(--gold-line); }
+[data-track] i { position: absolute; top: 50%; width: calc(2 * var(--r)); height: calc(2 * var(--r)); margin: calc(-1 * var(--r)) 0 0 calc(-1 * var(--r)); border-radius: 50%; background: var(--cream-3); box-shadow: 0 0 0 2px #1d1a14; transition: left .45s cubic-bezier(.2, .7, .2, 1); }
+[data-plot] li[data-chosen] [data-track] i { background: var(--gold); box-shadow: 0 0 0 2px #1d1a14, 0 0 14px rgb(227 168 87 / .6); }
+
+[data-plot] li > dl { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: .6rem; margin: 0; }
+[data-plot] dl > div { display: flex; flex-direction: column-reverse; gap: .1rem; }
+[data-plot] dt { font: .55rem/1.3 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--cream-3); }
+[data-plot] dd { margin: 0; font: .85rem/1.2 var(--font-mono); color: var(--cream); white-space: nowrap; }
+[data-plot] dd span { color: var(--cream-3); font-size: .7rem; }
+[data-plot] dd[data-mrr] { font: 500 1.35rem/1 var(--font-display); }
+[data-plot] li[data-chosen] dd[data-mrr], [data-plot] li[data-chosen] > p strong { color: var(--gold-light); }
+
+[data-axis] { position: relative; height: 2.4rem; margin: 0 calc(var(--values) + var(--gap)) 0 calc(var(--name) + var(--gap)); }
+[data-axis] span { position: absolute; top: .35rem; transform: translateX(-50%); font: .6rem var(--font-mono); color: var(--cream-3); }
+[data-axis] b { position: absolute; top: 1.3rem; transform: translateX(-50%); font: 400 .58rem var(--font-mono); letter-spacing: .06em; color: var(--gold); white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) { [data-track] i { transition: none; } }
+
+@container bench (max-width: 640px) {
+  [data-visual="retrieval-bench"] { --gap: .5rem; }
+  [data-visual="retrieval-bench"] > nav { grid-template-columns: 1fr; margin-inline: 1rem; }
+  [data-visual="retrieval-bench"] [data-plot] { margin-inline: 1rem; }
+  [data-plot] > ol > li { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name values" "track track"; row-gap: .45rem; }
+  [data-plot] li > p { grid-area: name; }
+  [data-plot] li > dl { grid-area: values; grid-template-columns: repeat(3, auto); }
+  [data-plot] li [data-track] { grid-area: track; }
+  [data-axis] { margin-inline: 0; }
+}

@@ -1479,5 +1479,74 @@
       "width": 1600,
       "height": 900
     }
+  },
+  {
+    "slug": "pinecone-weaviate-chroma-agent-retrieval",
+    "title": "The filters mattered more than the database",
+    "seoTitle": "Pinecone vs Weaviate vs Chroma for agent retrieval: a tested comparison",
+    "excerpt": "We ran Pinecone, Weaviate and Chroma through 41 questions our DeFi research agent actually asks. With the right filters, plain vector search scored the same on all four. Keyword search did the rest, and Weaviate now runs Hydra’s retrieval.",
+    "shareLine": "Add filters before you pick a vector database. On our test they did more than the store.",
+    "topic": "AI engineering",
+    "example": "Vector databases for agent retrieval",
+    "tags": [
+      "agents",
+      "databases"
+    ],
+    "exampleStatus": "Our own benchmark and Hydra run",
+    "ctaLabel": "Discuss your agent retrieval",
+    "situation": "prototype",
+    "invite": "Bring the questions your agent asks and the store it uses today. We’ll look at which filters and ranking it needs.",
+    "readNext": "lakebase-vs-document-databases",
+    "steps": [],
+    "proof": {
+      "heading": "Filters and keyword ranking in one query",
+      "description": "Weaviate’s hybrid query fuses BM25F and vector search on the server and applies filters in the same call. It is how Sentinel retrieves in Hydra’s main branch.",
+      "url": "https://docs.weaviate.io/weaviate/search/hybrid",
+      "label": "Read Weaviate’s hybrid search guide"
+    },
+    "media": null,
+    "image": {
+      "src": "/articles/mesh/pinecone-weaviate-chroma-agent-retrieval.svg",
+      "alt": "Connected wireframe symbols (library, magnifier, clock).",
+      "width": 1200,
+      "height": 160,
+      "caption": "Editorial mesh illustration · Explore the workflow in the article."
+    },
+    "headerImage": {
+      "src": "/articles/mesh/pinecone-weaviate-chroma-agent-retrieval.svg",
+      "alt": "Connected wireframe symbols (library, magnifier, clock).",
+      "width": 1200,
+      "height": 160
+    },
+    "visualization": {
+      "kind": "retrieval-bench",
+      "takeaway": "With filters, vector search scored the same on all four stores; keyword search then ranked nearly every answer first.",
+      "description": "Mean reciprocal rank for pgvector, Pinecone, Weaviate and Chroma on 41 labelled questions from Hydra’s Sentinel agent, over a 365-chunk store with the same Jina v4 vectors in each. With Sentinel’s filters for kind, protocol, status and freshness, dense search scored 0.947 on every store, against 0.811 for Hydra’s original setup. Hybrid search with filters reached 1.000 on Pinecone and on Chroma with our own BM25, 0.988 on Weaviate and 0.915 on pgvector, whose full-text ranking is not BM25. Without filters, hybrid search fell to between 0.581 and 0.789. Pinecone ran in AWS us-east-1 and was queried from London; the other stores ran locally.",
+      "sources": [
+        {
+          "label": "Pinecone hybrid search",
+          "url": "https://docs.pinecone.io/guides/search/hybrid-search"
+        },
+        {
+          "label": "Weaviate hybrid search",
+          "url": "https://docs.weaviate.io/weaviate/search/hybrid"
+        },
+        {
+          "label": "Chroma sparse vector search",
+          "url": "https://www.trychroma.com/project/sparse-vector-search"
+        }
+      ],
+      "reviewed": "2026-12-01",
+      "evidenceLabel": "Our benchmark, run 30 November 2026"
+    },
+    "heroImage": {
+      "src": "/articles/vector-databases/filters-sieve-v1.jpg",
+      "alt": "A gold sieve holds a stack of ivory cards above a row of identical boxes; one mint-edged card has passed through.",
+      "width": 1600,
+      "height": 900
+    },
+    "shareArtworkOnly": true,
+    "publishedAt": null,
+    "order": 25
   }
 ]
