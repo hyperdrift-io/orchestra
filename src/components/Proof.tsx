@@ -48,14 +48,8 @@ export function Proof(): ReactElement {
     </article>
 
     <section id="open-source" aria-labelledby="open-source-title">
-      <p className="eyebrow">Open source</p>
-      <h2 id="open-source-title">Try our method on your own app.</h2>
+      <h2 id="open-source-title">Open source</h2>
       <ol>
-        <li id="work-first-read">
-          <p data-project-name>First read · our open-source Agent Skill</p>
-          <p>See your app the way a stranger does. It’s the read we give a founder before we work together. Run it on your app from Claude Code or Codex: one strength, one constraint and the next customer move, each with its evidence. Its first run, on GreenLife, one of our apps, found a notification panel covering the first nudge on a phone. We built GreenLife and hadn’t seen it. The unedited output is in the repository.</p>
-          <p><LinkPreview intent="navigate" href="https://github.com/hyperdrift-io/first-read" target="_blank" rel="noreferrer">Get the skill ↗</LinkPreview></p>
-        </li>
         <li id="work-opentelemetry">
           <p data-project-name>OpenTelemetry · merged upstream contribution</p>
           <p>OpenTelemetry is an open standard for tracing what software does. Our founder’s change to its generative AI conventions, merged on 30 October 2026, clarifies how a conversation ID can be shared across nested AI operations, so the steps of one conversation can be found together.</p>
