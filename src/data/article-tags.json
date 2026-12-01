@@ -41,7 +41,7 @@
   },
   "databases": {
     "label": "Databases",
-    "description": "Modelling agent state: managed Postgres against document stores, and the transactions each one supports."
+    "description": "Where agents keep their state and their knowledge: transactions in Postgres and document stores, and vector stores for retrieval."
   },
   "streaming": {
     "label": "Streaming",
