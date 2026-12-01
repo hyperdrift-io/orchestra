@@ -22,7 +22,7 @@ export const readSchema = z.object({
 export type FirstRead = z.infer<typeof readSchema>;
 
 /** Same UTF-8 canonical field order as the engine's fingerprint of the approved page. */
-function reviewedDigest(product: string, site: string, read: FirstRead) {
+export function reviewedDigest(product: string, site: string, read: FirstRead) {
   const findings = read.findings.map(({ detail, headline, label, sources }) => ({
     detail, headline, label, sources: sources.map(({ href, label }) => ({ href, label })),
   }));
@@ -90,10 +90,13 @@ export function parseInvitation(value: unknown): TractionInvitation | undefined 
   const url = field('url');
   const named = field('variant');
   const curated = named === 'reviewed_read_v1';
+  const onOpen = named === 'first_read_on_open_v1';
+  if (onOpen && (!url || !field('ref') || rest.read !== undefined || !['', '/'].includes(new URL(url).pathname))) return;
   if (curated && (!read || !url || !field('ref') || read.findings.some((f, i) => f.label !== ['Strength', 'In the way', 'Next customer move'][i]))) return;
   return {
     firstName, product, welcome, contact: prefill.success ? prefill.data : undefined,
     audience: field('audience'), read, url, ref: field('ref'),
+    ...(onOpen && url ? { readDigest: createHash('sha256').update(JSON.stringify({ mode: 'on_open', product, site: url })).digest('hex') } : {}),
     ...(curated && url && read ? { readDigest: reviewedDigest(product, url, read) } : {}),
     variant: named && !SUPERSEDED.has(named) ? named : url ? LIVE_READ : read ? 'first_read_v1' : 'proposition_v1',
     mail: field('mail'),

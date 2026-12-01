@@ -13,7 +13,8 @@ import type { LiveRead } from '@/lib/traction-read';
  */
 export function TractionInvitation({ invitation, token, live }: { invitation: Invitation; token: string; live?: LiveRead }) {
   const { firstName, product, audience, read, url } = invitation;
-  const livePage = Boolean(url && !invitation.readDigest);
+  const onOpen = invitation.variant === 'first_read_on_open_v1';
+  const livePage = Boolean(url && (!invitation.readDigest || onOpen));
   const host = url ? new URL(url).hostname.replace(/^www\./, '') : '';
   const href = startHref(invitation.ref, url ? { url, product } : undefined);
   const open = `Open ${product}’s board →`;
@@ -34,7 +35,7 @@ export function TractionInvitation({ invitation, token, live }: { invitation: In
           : `Traction reads ${product}’s website. You can then ask it to find potential customers and draft a first email for you to review.`}</p>
     </header>
 
-    {livePage ? <TractionLiveRead token={token} product={product} host={host} initial={live} door={door} />
+    {livePage ? <TractionLiveRead token={token} product={product} host={host} initial={live} door={door} reviewedHref={onOpen ? href : undefined} />
       : read ? <>
         <ol data-summary="">{read.findings.map((finding) => <li key={finding.label}><p>{finding.label}</p><p>{finding.headline}</p></li>)}</ol>
         {door}
@@ -57,7 +58,7 @@ export function TractionInvitation({ invitation, token, live }: { invitation: In
         <li>Choose a customer search. Traction shows you potential matches, why each might fit and a draft email. You decide who to contact.</li>
       </ol>
       {/* The same door for a founder who read to the end. */}
-      <div data-start="" data-placement="invitation_end"><TractionStartLink href={href} invite={url ? token : undefined} readDigest={invitation.readDigest}>{open}</TractionStartLink></div>
+      {!onOpen && <div data-start="" data-placement="invitation_end"><TractionStartLink href={href} invite={url ? token : undefined} readDigest={invitation.readDigest}>{open}</TractionStartLink></div>}
       <p data-signed="">My invitation to you was drafted in Traction, the way your board will draft yours. <span>Yann</span></p>
       <p>Prefer to talk it through? Reply to Yann’s email.</p>
       <p><a href={continueHref}>How Traction continues after the trial →</a></p>
