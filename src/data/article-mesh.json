@@ -118,5 +118,10 @@
     "target",
     "conversation",
     "chart"
+  ],
+  "pinecone-weaviate-chroma-agent-retrieval": [
+    "library",
+    "magnifier",
+    "clock"
   ]
 }

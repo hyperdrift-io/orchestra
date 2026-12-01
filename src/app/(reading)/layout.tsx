@@ -12,6 +12,7 @@ import '@/app/visual-traction-peek.css';
 import '@/app/visual-conversation-trace.css';
 import '@/app/visual-conventions-reach.css';
 import '@/app/visual-review-timeline.css';
+import '@/app/visual-retrieval-bench.css';
 import '@/app/constellation.css';
 import '@/app/migration.css';
 import {SiteHeader,SiteFooter,PreviewNotice} from '@/site/Chrome';
