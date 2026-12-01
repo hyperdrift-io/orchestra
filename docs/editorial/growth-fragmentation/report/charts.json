@@ -1,0 +1,266 @@
+{
+  "headline-stats": {
+    "type": "stats",
+    "tiles": [
+      {"figure": "43%", "meaning": "of startup shutdowns trace back to poor product-market fit. Running out of cash is the last step in 70%.", "source": "CB Insights, 431 shutdowns, Mar 2026"},
+      {"figure": "15.4%", "meaning": "of the Q1 2022 seed cohort raised a Series A within two years, half the 30.6% of 2018.", "source": "Carta, 2024"},
+      {"figure": "15,505", "meaning": "marketing technology products in 2026. 1,488 arrived and 1,367 left in a year.", "source": "Chiefmartec, May 2026"},
+      {"figure": "19.4%", "meaning": "of the marketing budget goes on technology in 2026, down from 26.6% in 2021.", "source": "Gartner CMO Spend Survey, 2026"},
+      {"figure": "27%", "meaning": "of the 957 applications an average enterprise runs are integrated with each other.", "source": "MuleSoft (vendor), Feb 2026"},
+      {"figure": "72%", "meaning": "of sales organisations don't reinvest the 4.8 hours a week AI saves each seller.", "source": "Gartner, May 2026"}
+    ]
+  },
+  "failure-causes": {
+    "type": "hbar",
+    "title": "Root causes behind startup shutdowns since 2023",
+    "unit": "%",
+    "x_max": 50,
+    "label_width": 250,
+    "colour": "ink",
+    "items": [
+      {"label": "Poor product-market fit", "value": 43},
+      {"label": "Bad timing", "value": 29},
+      {"label": "Unsustainable unit economics", "value": 19}
+    ],
+    "note": "Reasons identified for 385 of 431 venture-backed companies that shut down. Running out of capital was the final cause for 70%, which CB Insights treats as the outcome rather than the root cause.",
+    "source": "CB Insights, Top reasons startups fail, 5 March 2026"
+  },
+  "survival-stats": {
+    "type": "stats",
+    "tiles": [
+      {"figure": "22 months", "meaning": "median from a startup's last raise to its shutdown.", "source": "CB Insights, Mar 2026"},
+      {"figure": "966", "meaning": "startup shutdowns recorded on Carta in 2024, up from 769 in 2023. Carta only sees its own customers.", "source": "Carta via TechCrunch, Jan 2025"},
+      {"figure": "4,859", "meaning": "venture rounds on Carta in 2025 for $119.5bn: more money, fewest rounds in at least six years.", "source": "Carta, State of Private Markets Q4 2025"}
+    ]
+  },
+  "arr-growth": {
+    "type": "line",
+    "title": "Annual recurring revenue growth at private B2B software companies",
+    "unit": "%",
+    "y_max": 80,
+    "x_ticks": [[2022, "CY22"], [2023, "CY23"], [2024, "CY24"], [2025, "CY25"]],
+    "series": [
+      {"name": "75th percentile", "colour": "ink", "points": [
+        {"x": 2022, "y": 75, "when": "CY22"}, {"x": 2023, "y": 60, "when": "CY23"}, {"x": 2024, "y": 50, "when": "CY24"}, {"x": 2025, "y": 42, "when": "CY25", "label": true}]},
+      {"name": "Median", "colour": "gold", "points": [
+        {"x": 2022, "y": 30, "when": "CY22"}, {"x": 2023, "y": 27, "when": "CY23"}, {"x": 2024, "y": 26, "when": "CY24"}, {"x": 2025, "y": 20, "when": "CY25", "label": true}]}
+    ],
+    "x_label": "Period",
+    "note": "Growth slowed for the best companies faster than for the median: the 75th percentile lost 33 points in three years.",
+    "source": "Benchmarkit, 2026 B2B SaaS Performance Metrics, 1 June 2026 (presenting sponsor Aleph)"
+  },
+  "efficiency-stats": {
+    "type": "stats",
+    "tiles": [
+      {"figure": "84%", "meaning": "median gross revenue retention in 2025, down from 90% in 2022.", "source": "Benchmarkit 2026 (sponsor: Aleph)"},
+      {"figure": "16 months", "meaning": "median payback on the cost of acquiring a customer in 2025, after 18 in 2024.", "source": "Benchmarkit 2026 (sponsor: Aleph)"},
+      {"figure": "41%", "meaning": "of data teams cite ambiguous data ownership as an ongoing challenge.", "source": "dbt Labs (vendor), State of Analytics Engineering 2026"}
+    ]
+  },
+  "suite-growth": {
+    "type": "line",
+    "title": "Revenue growth at three CRM suites, year on year, at the end of each reporting period",
+    "unit": "%",
+    "y_max": 30,
+    "x_min": 2023.9,
+    "x_max": 2027.15,
+    "x_ticks": [[2024, "Jan 2024"], [2025, "Jan 2025"], [2026, "Jan 2026"], [2027, "Jan 2027"]],
+    "x_label": "Period",
+    "series": [
+      {"name": "HubSpot", "colour": "gold", "points": [
+        {"x": 2024.0, "y": 25, "when": "2023"},
+        {"x": 2025.0, "y": 21, "when": "2024"},
+        {"x": 2026.0, "y": 19, "when": "2025"},
+        {"x": 2026.75, "y": 17, "when": "Q3 2026"},
+        {"x": 2027.0, "y": 12, "when": "Q4 2026 guidance", "forecast": true}]},
+      {"name": "Dynamics 365", "colour": "green", "points": [
+        {"x": 2024.5, "y": 19, "when": "Q4 FY24 (to June 2024)"},
+        {"x": 2025.5, "y": 23, "when": "Q4 FY25 (to June 2025)"},
+        {"x": 2025.75, "y": 18, "when": "Q1 FY26 (to Sept 2025)"},
+        {"x": 2026.5, "y": 13, "when": "Q4 FY26 (to June 2026); no longer reported"}]},
+      {"name": "Salesforce", "colour": "blue", "points": [
+        {"x": 2024.08, "y": 11, "when": "FY24 (to Jan 2024)"},
+        {"x": 2025.08, "y": 9, "when": "FY25 (to Jan 2025)"},
+        {"x": 2026.08, "y": 10, "when": "FY26 (to Jan 2026), Informatica from Nov 2025"},
+        {"x": 2027.08, "y": 11.5, "when": "FY27 guidance of 11–12%, just over 3 points from Informatica", "forecast": true}]}
+    ],
+    "note": "Salesforce is by fiscal year and HubSpot by calendar year, then by quarter; Dynamics 365 is by quarter, as Microsoft reported it. Hollow points are company guidance. Microsoft stopped reporting Dynamics 365 growth from its October 2026 results. Salesforce's FY27 guidance includes about 3 points from the Informatica acquisition.",
+    "source": "Salesforce 10-K filings and results releases; HubSpot results releases; Microsoft earnings releases, July 2024 to October 2026"
+  },
+  "suite-stats": {
+    "type": "stats",
+    "tiles": [
+      {"figure": "$1.2bn", "meaning": "Agentforce annual recurring revenue in May 2026. The figure grew to over $1.5bn on a wider definition three months later: about 3% of guided FY27 revenue.", "source": "Salesforce results, May and Aug 2026"},
+      {"figure": "5.1%", "meaning": "of Salesforce revenue came from professional services in FY26, down from 6.7% in FY24 (derived).", "source": "Salesforce 10-K filings"},
+      {"figure": "56%", "meaning": "of CMOs moved budget to consumption-priced technology; 41% are building usage controls.", "source": "Gartner CMO Spend Survey, 2026"}
+    ]
+  },
+  "landscape": {
+    "type": "line",
+    "title": "Marketing technology products in the Chiefmartec landscape",
+    "unit": "",
+    "x_ticks": [2011, 2014, 2017, 2020, 2023, 2026],
+    "series": [
+      {"name": "Products", "colour": "gold", "points": [
+        {"x": 2011, "y": 150, "label": true}, {"x": 2012, "y": 350}, {"x": 2014, "y": 947}, {"x": 2015, "y": 1876},
+        {"x": 2016, "y": 3874}, {"x": 2017, "y": 5381}, {"x": 2018, "y": 6829}, {"x": 2019, "y": 7040},
+        {"x": 2020, "y": 8000}, {"x": 2022, "y": 9932}, {"x": 2023, "y": 11038}, {"x": 2024, "y": 14106},
+        {"x": 2025, "y": 15384}, {"x": 2026, "y": 15505, "label": true}]}
+    ],
+    "note": "No landscape was published in 2013 or 2021. In 2026, 1,488 products were added and 1,367 removed, for net growth under 1%. In 2025 the figures were 2,489 and 1,211.",
+    "source": "Chiefmartec, Marketing Technology Landscape supergraphics 2011–2026; State of Martech 2026"
+  },
+  "funding": {
+    "type": "line",
+    "title": "Venture funding for sales, marketing and CRM startups",
+    "unit": "$bn",
+    "y_max": 50,
+    "x_ticks": [2021, 2022, 2023, 2024, 2025],
+    "series": [
+      {"name": "Funding", "colour": "gold", "points": [
+        {"x": 2021, "y": 41, "label": true}, {"x": 2022, "y": 27}, {"x": 2023, "y": 9.3}, {"x": 2024, "y": 9.3}, {"x": 2025, "y": 11.1, "label": true}]}
+    ],
+    "note": "Crunchbase gives 2021 as nearly $41bn and 2022 as over $27bn. 2026 stood at $7.5bn across 830 rounds by mid-September, with most of it going to AI companies; it isn't plotted as the year is incomplete.",
+    "source": "Crunchbase News, sector snapshot, 15 September 2026"
+  },
+  "ai-tool-stats": {
+    "type": "stats",
+    "tiles": [
+      {"figure": "74%", "meaning": "of 400 AI sales development products on G2 have too few verified reviews to judge them.", "source": "G2 (vendor), Sept 2026"},
+      {"figure": "77%", "meaning": "of 4,292 AI-native products on G2 have no verified reviews at all.", "source": "G2 (vendor), Sept 2026"},
+      {"figure": "45%", "meaning": "of martech leaders say the AI agents their vendors offer fall short of the promised performance. 81% are piloting them.", "source": "Gartner, 413 martech leaders, Oct 2025"}
+    ]
+  },
+  "inhouse-stats": {
+    "type": "stats",
+    "tiles": [
+      {"figure": "35%", "meaning": "of builders have replaced at least one SaaS tool with a custom build; 78% expect to build more, and 60% of builds happen outside IT.", "source": "Retool (vendor), 817 builders, 2026"},
+      {"figure": "8.1%", "meaning": "of martech replacements moved to a home-grown app in 2025, up from 2.6%. AI-built apps made up 12.1%.", "source": "MarTech.org replacement survey, n=207"},
+      {"figure": "53%", "meaning": "of data-engineering capacity goes on keeping pipelines running. Each failure takes 13 to 16 hours to fix on legacy and custom systems.", "source": "Fivetran (vendor) benchmark"}
+    ]
+  },
+  "martech-budget-share": {
+    "type": "line",
+    "title": "Technology's share of the marketing budget",
+    "unit": "%",
+    "y_max": 30,
+    "x_ticks": [2021, 2022, 2023, 2024, 2025, 2026],
+    "series": [
+      {"name": "Martech share", "colour": "blue", "points": [
+        {"x": 2021, "y": 26.6, "label": true}, {"x": 2023, "y": 25.4}, {"x": 2024, "y": 23.8},
+        {"x": 2025, "y": 22, "when": "2025 (about 22%)"}, {"x": 2026, "y": 19.4, "label": true}]}
+    ],
+    "note": "Marketing budgets themselves fell from 11% of company revenue before the pandemic to 7.7% in 2024 and 7.8% in 2026, so the money spent on martech fell twice over. 2025 is given as about 22%; 2022 isn't available on the same basis.",
+    "source": "Gartner CMO Spend Survey 2023–2026, via Gartner releases, Chief Marketer and MarTech.org (owned by Adobe through Semrush)"
+  },
+  "martech-utilisation": {
+    "type": "line",
+    "title": "Share of their martech stack's capability that marketers use",
+    "unit": "%",
+    "y_max": 80,
+    "x_ticks": [2020, 2021, 2022, 2023],
+    "series": [
+      {"name": "Utilisation", "colour": "blue", "points": [
+        {"x": 2020, "y": 58, "label": true}, {"x": 2022, "y": 42, "label": true}, {"x": 2023, "y": 33, "label": true}]}
+    ],
+    "note": "Gartner changed the measure after 2023, so later figures aren't plotted on this line. 2021 isn't reported.",
+    "source": "Gartner Marketing Technology Survey, 2020–2023"
+  },
+  "integration-stats": {
+    "type": "stats",
+    "tiles": [
+      {"figure": "957", "meaning": "applications in the average enterprise in 2026, up from 897 a year earlier.", "source": "MuleSoft (vendor), 1,050 IT leaders"},
+      {"figure": "12", "meaning": "AI agents in use on average, expected to grow 67% within two years. Half of them run in silos.", "source": "MuleSoft (vendor), 2026"},
+      {"figure": "50%", "meaning": "of sellers feel overwhelmed by their technology. They are 45% less likely to make quota.", "source": "Gartner, Sept 2024"}
+    ]
+  },
+  "data-quality": {
+    "type": "hbar",
+    "title": "What revenue teams say about their customer data",
+    "unit": "%",
+    "x_max": 100,
+    "label_width": 330,
+    "colour": "blue",
+    "items": [
+      {"label": "Data strategy needs an overhaul (Salesforce)", "value": 84},
+      {"label": "Under half of CRM data is accurate (Validity)", "value": 76},
+      {"label": "Focus on cleaning data across siloed systems (Salesforce)", "value": 74},
+      {"label": "Data quality hurt go-to-market results (Openprise)", "value": 71}
+    ],
+    "note": "Four different surveys, each run by a vendor with a product in this market, so read them as direction rather than precise measures. The direction is consistent.",
+    "source": "Vendor surveys: Salesforce State of Data and Analytics 2026; Validity State of CRM Data Management 2025; Salesforce State of Sales, 7th edition, Feb 2026; Openprise and RevOps Co-op State of RevOps 2025"
+  },
+  "seller-time": {
+    "type": "line",
+    "title": "Share of sellers' time spent selling",
+    "unit": "%",
+    "y_max": 50,
+    "x_ticks": [2018, 2020, 2022, 2024],
+    "series": [
+      {"name": "Selling time", "colour": "ink", "points": [
+        {"x": 2018, "y": 34, "label": true}, {"x": 2022, "y": 28, "label": true}, {"x": 2024, "y": 30, "label": true}]}
+    ],
+    "note": "Year the survey was fielded. The 7th edition (fielded 2025) reports 40% without explaining the jump, so we treat it as a change of method and leave it off the line. In 2022 sellers used ten tools on average to close a deal.",
+    "source": "Salesforce State of Sales, 3rd, 5th and 6th editions (vendor)"
+  },
+  "pricing-stats": {
+    "type": "stats",
+    "tiles": [
+      {"figure": "16%", "meaning": "of SaaS leaders surveyed price mainly by seat; they expect 11% by 2027. 44% plan several pricing changes within a year.", "source": "Stripe (vendor), 200 SaaS leaders, half of them Stripe users, Oct 2026"},
+      {"figure": "74%", "meaning": "of finance leaders say their systems can't support the pricing they need. 82% cite fragmented order-to-cash.", "source": "Zuora (vendor), 900+ leaders, Jul 2025"},
+      {"figure": "~40%", "meaning": "of subscription businesses lost deals because billing couldn't support the pricing customers wanted.", "source": "Stripe (vendor), 2,000+ leaders, Sept 2024"}
+    ]
+  },
+  "ai-software-spend": {
+    "type": "line",
+    "title": "Worldwide spending on AI software",
+    "unit": "$bn",
+    "y_max": 800,
+    "x_ticks": [2025, 2026, 2027],
+    "series": [
+      {"name": "AI software", "colour": "violet", "points": [
+        {"x": 2025, "y": 282.9, "label": true}, {"x": 2026, "y": 453.2, "label": true, "forecast": true}, {"x": 2027, "y": 638.4, "label": true, "forecast": true}]}
+    ],
+    "note": "Hollow points are Gartner's forecast. Total AI spending, including hardware and services, is forecast at $2.6 trillion in 2026 and $3.5 trillion in 2027.",
+    "source": "Gartner, worldwide AI spending forecast, 19 May 2026"
+  },
+  "ai-value-stats": {
+    "type": "stats",
+    "tiles": [
+      {"figure": "37%", "meaning": "of companies report an effect on EBIT from AI; about 6% are high performers.", "source": "McKinsey State of AI, 1,719 respondents, Aug 2026"},
+      {"figure": "7.5%", "meaning": "of companies are \"future-built\" for AI, up from 5% a year earlier. 41% are scaling.", "source": "BCG, 1,330 executives, Sept 2026"},
+      {"figure": "42% vs 5%", "meaning": "plan to give agents decision authority by 2030, against those with the controls to do it.", "source": "BCG, Sept 2026"}
+    ]
+  },
+  "bcg-agents-value": {
+    "type": "line",
+    "title": "Agents' share of the value companies get from AI",
+    "unit": "%",
+    "y_max": 50,
+    "x_ticks": [2025, 2026, 2027, 2028, 2029, 2030],
+    "series": [
+      {"name": "Agents' share", "colour": "violet", "points": [
+        {"x": 2025, "y": 17, "label": true}, {"x": 2028, "y": 29, "label": true, "forecast": true}, {"x": 2030, "y": 40, "label": true, "forecast": true}]}
+    ],
+    "note": "Hollow points are forecasts. 2025 and 2028 come from BCG's 2025 study of 1,250 executives; 2030 (about 40%) from its 2026 study of 1,330.",
+    "source": "BCG, AI value studies, 30 September 2025 and 30 September 2026"
+  },
+  "forecasts": {
+    "type": "range",
+    "title": "Published forecasts for AI in buying, selling and software",
+    "unit": "%",
+    "x_max": 100,
+    "label_width": 360,
+    "items": [
+      {"label": "Forrester: B2B purchases influenced by agents, 2027", "value": 75, "colour": "violet"},
+      {"label": "Gartner: agentic AI projects cancelled, by end of 2027", "value": 40, "display": "over 40%", "colour": "violet"},
+      {"label": "Gartner: B2B buying intermediated by agents, 2028", "value": 90, "colour": "violet"},
+      {"label": "Gartner: sellers who say agents raised productivity, 2028", "value": 40, "display": "under 40%", "colour": "violet"},
+      {"label": "Gartner: enterprise software with agentic AI, 2028", "value": 33, "colour": "violet"},
+      {"label": "Gartner: daily work decisions made by agents, 2028", "value": 15, "colour": "violet"},
+      {"label": "BCG: agents' share of AI value, 2030", "value": 40, "display": "about 40%", "colour": "violet"}
+    ],
+    "note": "Each dot is a forecaster's published point estimate; none publishes a range or full method. They measure different things, so compare each with its own outcome when the date arrives, not with each other.",
+    "source": "Forrester, 21 Oct 2026; Gartner, 25 Jun 2025, 21 Oct 2025 and 28 Jul 2026; BCG, 30 Sept 2026"
+  }
+}

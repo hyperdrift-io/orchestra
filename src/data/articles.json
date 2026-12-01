@@ -1548,5 +1548,64 @@
     "shareArtworkOnly": true,
     "publishedAt": "2026-12-03T09:00:00Z",
     "order": 25
+  },
+  {
+    "slug": "growth-stack-single-point-of-failure",
+    "title": "Growth has become the single point of failure",
+    "seoTitle": "Startup growth in 2026: why the growth stack is a single point of failure",
+    "excerpt": "The most common reason startups close is that they never found their market, and that work now runs on tools that each see part of the customer. We read the 2026 evidence on what that costs and where to start.",
+    "shareLine": "We see growth as the single point of failure: it’s where startups most often fail, and one broken connection there reaches everything else.",
+    "topic": "Growth today",
+    "example": "Market research",
+    "tags": [
+      "operations",
+      "agents"
+    ],
+    "exampleStatus": "Market research, November 2026",
+    "ctaLabel": "Discuss your growth stack",
+    "situation": "traction",
+    "invite": "Bring the list of tools that touch your customer record. We’ll look at where growth depends on a single connection and where Traction could help.",
+    "readNext": "give-motivated-founders-a-fair-chance",
+    "steps": [],
+    "proof": {
+      "heading": "Fifteen years of marketing technology",
+      "description": "Scott Brinker’s 2026 landscape counts 15,505 marketing technology products. This year 1,488 arrived and 1,367 left.",
+      "url": "https://chiefmartec.com/2026/05/2026-marketing-technology-landscape-supergraphic-peak-martech-achieved-maybe/",
+      "label": "Read Brinker’s 2026 landscape"
+    },
+    "media": null,
+    "visualization": {
+      "kind": "editorial",
+      "title": "Products in the marketing technology landscape",
+      "image": "/articles/growth-stack/products-landscape.svg",
+      "alt": "Line chart of products in Chiefmartec’s marketing technology landscape, rising from 150 in 2011 to 15,505 in 2026 and levelling off after 2025. In 2026, 1,488 products arrived and 1,367 left.",
+      "takeaway": "The landscape grew from 150 products to 15,505 in 15 years. In 2026, nearly as many left as arrived.",
+      "description": "Products counted in Scott Brinker’s Marketing Technology Landscape in each year it was published, from 2011 to 2026. No landscape was published in 2013 or 2021.",
+      "sources": [
+        {
+          "label": "Chiefmartec: 2026 Marketing Technology Landscape",
+          "url": "https://chiefmartec.com/2026/05/2026-marketing-technology-landscape-supergraphic-peak-martech-achieved-maybe/"
+        }
+      ],
+      "download": "/articles/growth-stack/products-landscape.png",
+      "reviewed": "1 December 2026",
+      "evidenceLabel": "Chiefmartec’s published counts, read 30 November 2026"
+    },
+    "shareArtworkOnly": true,
+    "publishedAt": null,
+    "order": 26,
+    "headerImage": {
+      "src": "/articles/mesh/growth-stack-single-point-of-failure.svg",
+      "alt": "Connected wireframe symbols (chart, wrench, signpost).",
+      "width": 1200,
+      "height": 160
+    },
+    "image": {
+      "src": "/articles/mesh/growth-stack-single-point-of-failure.svg",
+      "alt": "Connected wireframe symbols (chart, wrench, signpost).",
+      "width": 1200,
+      "height": 160,
+      "caption": "Editorial mesh illustration · Explore the workflow in the article."
+    }
   }
 ]

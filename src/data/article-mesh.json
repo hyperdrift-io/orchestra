@@ -123,5 +123,10 @@
     "library",
     "magnifier",
     "clock"
+  ],
+  "growth-stack-single-point-of-failure": [
+    "chart",
+    "wrench",
+    "signpost"
   ]
 }
