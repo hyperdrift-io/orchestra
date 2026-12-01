@@ -93,6 +93,21 @@ const notes: Record<string, SourceNote> = {
   'https://docs.aws.amazon.com/lambda/latest/dg/runtimes-update.html': { preview: 'unavailable', title: 'Runtime version updates', by: 'AWS documentation · Lambda' },
   'https://docs.cloud.google.com/run/docs/configuring/services/automatic-base-image-updates': { preview: 'unavailable', title: 'Automatic base image updates', by: 'Google Cloud documentation · Cloud Run' },
   'https://fluxcd.io/flux/components/image/imageupdateautomations/': { preview: 'unavailable', title: 'Image update automations', by: 'Flux documentation' },
+  // Too much eval is evil: every source read at its origin on 26 November 2026. Page previews only where the destination permits framing; arXiv papers link to their framable HTML edition.
+  'https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api': { title: 'Best practices for prompt engineering with the OpenAI API', by: 'OpenAI Help Center · read 26 November 2026' },
+  'https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices': { preview: 'unavailable', title: 'Prompting best practices', by: 'Claude Platform documentation · read 26 November 2026' },
+  'https://arxiv.org/html/2601.08070v2': { title: 'Semantic Gravity Wells: Why Negative Constraints Backfire', by: 'Shailesh Rana · arXiv 2601.08070, version 2' },
+  'https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents': { preview: 'unavailable', title: 'Effective context engineering for AI agents', by: 'Anthropic · 29 September 2025' },
+  'https://www.trychroma.com/research/context-rot': { title: 'Context Rot: How Increasing Input Tokens Impacts LLM Performance', by: 'Chroma · 14 July 2025' },
+  'https://arxiv.org/html/2507.11538v1': { title: 'How Many Instructions Can LLMs Follow at Once?', by: 'Jaroslawicz, Whiting, Shah and Maamari · arXiv 2507.11538 · 15 July 2025' },
+  'https://www.anthropic.com/constitution': { preview: 'unavailable', title: 'Claude’s Constitution', by: 'Anthropic · read 26 November 2026' },
+  'https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills': { preview: 'unavailable', title: 'Equipping agents for the real world with Agent Skills', by: 'Anthropic · 16 October 2025' },
+  'https://arxiv.org/html/2602.12670v4': { title: 'SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks', by: 'Li and colleagues · arXiv 2602.12670, version 4' },
+  'https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents': { preview: 'unavailable', title: 'Demystifying evals for AI agents', by: 'Anthropic · 9 January 2026' },
+  'https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/': { preview: 'unavailable', title: 'Specification gaming: the flip side of AI ingenuity', by: 'Google DeepMind · 21 April 2020' },
+  'https://arxiv.org/html/2210.10760v1': { title: 'Scaling Laws for Reward Model Overoptimization', by: 'Gao, Schulman and Hilton · arXiv 2210.10760 · 19 October 2022' },
+  'https://hamel.dev/blog/posts/evals-faq/': { title: 'AI Evals: Everything You Need to Know', by: 'Hamel Husain and Shreya Shankar · read 26 November 2026' },
+  'https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/': { title: 'The lethal trifecta for AI agents', by: 'Simon Willison · 16 June 2025' },
 };
 
 export function articleSourceNote(url: string): SourceNote | undefined { if (notes[url]) return notes[url];

@@ -1431,5 +1431,53 @@
       "height": 900
     },
     "shareArtworkOnly": true
+  },
+  {
+    "slug": "too-much-eval-is-evil",
+    "title": "Too much eval is evil",
+    "seoTitle": "Too much eval is evil: align AI agents with a shared philosophy",
+    "excerpt": "When every mistake earns an agent another rule and another check, it can pass them all and still miss the point. At Hyperdrift we give agents a shared philosophy, load skills when the work calls for them and ask what each eval tells us about the result.",
+    "shareLine": "An agent can pass every rule and every check and still miss the point.",
+    "topic": "Traction · Part three",
+    "example": "Evals",
+    "tags": [
+      "agents",
+      "operations"
+    ],
+    "exampleStatus": "Field research and our own agents",
+    "ctaLabel": "Discuss your app",
+    "situation": "traction",
+    "invite": "Tell us about your app, the people it could help and what is getting in the way. We’ll explore where Traction could help.",
+    "readNext": "alignment-before-rules",
+    "steps": [],
+    "proof": {
+      "heading": "See how Traction works",
+      "description": "Explore Traction and its approach to app growth.",
+      "url": "https://hyperdrift.io/traction",
+      "label": "Explore Traction"
+    },
+    "media": null,
+    "image": {
+      "src": "/articles/mesh/too-much-eval-is-evil.svg",
+      "alt": "Connected wireframe target, conversation and chart forms in Hyperdrift's mesh style.",
+      "width": 1200,
+      "height": 160,
+      "caption": "Editorial mesh illustration · Explore the workflow in the article."
+    },
+    "headerImage": {
+      "src": "/articles/mesh/too-much-eval-is-evil.svg",
+      "alt": "Connected wireframe target, conversation and chart forms in Hyperdrift's mesh style.",
+      "width": 1200,
+      "height": 160
+    },
+    "shareArtworkOnly": true,
+    "publishedAt": "2026-12-01T16:00:00Z",
+    "order": 24,
+    "heroImage": {
+      "src": "/articles/traction-alignment/evals-probes-v1.jpg",
+      "alt": "Four slender gold probes point at an ivory stepped block held in a gold test stand, their tips glowing mint.",
+      "width": 1600,
+      "height": 900
+    }
   }
 ]

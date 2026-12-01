@@ -113,5 +113,10 @@
     "checklist",
     "book",
     "magnifier"
+  ],
+  "too-much-eval-is-evil": [
+    "target",
+    "conversation",
+    "chart"
   ]
 }
