@@ -1,4 +1,4 @@
-# The filters mattered more than the database
+# What’s the best vector database?
 
 Author: Yann VR. Audience: builders choosing a vector database for an agent. Question: which of Pinecone, Weaviate and Chroma should an agent's retrieval run on, and what matters more than that choice?
 
@@ -23,7 +23,7 @@ The answers were labelled by us and nobody else has checked them. The article sa
 ## Decisions
 
 - Weaviate wins on operating reasons, not score: one native hybrid query with filters, the same code embedded and on a server. Pinecone and our BM25 on Chroma scored 1.000 against Weaviate's 0.988; the article treats one answer at rank two as a tie and explains why.
-- The headline is the finding that surprised us: filters lifted every store from 0.811 to 0.947 before any database choice mattered.
+- Title: Yann's wording, “What’s the best vector database?” (1 December 2026), replacing “The filters mattered more than the database”: it names the question readers search for, and the opening answers it. The finding that surprised us leads the body: filters lifted every store from 0.811 to 0.947 before any database choice mattered.
 - The visual uses dots on a 0.5–1.0 axis, not bars, so a truncated axis doesn't exaggerate the gaps. Weaviate is marked in gold as the chosen store; the dashed line is Hydra's original setup.
 - Chroma Cloud's closing dates (writes stop 7 December, reads end 22 December 2026) are stated as dated facts. Recheck at publication.
 
