@@ -91,7 +91,7 @@ export function parseInvitation(value: unknown): TractionInvitation | undefined 
   const named = field('variant');
   const curated = named === 'reviewed_read_v1';
   const onOpen = named === 'first_read_on_open_v1';
-  if (onOpen && (!url || !field('ref') || rest.read !== undefined || !['', '/'].includes(new URL(url).pathname))) return;
+  if (onOpen && (!url || !field('ref') || rest.read !== undefined || new URL(url).search || new URL(url).hash || new URL(url).port || new URL(url).username || new URL(url).password)) return;
   if (curated && (!read || !url || !field('ref') || read.findings.some((f, i) => f.label !== ['Strength', 'In the way', 'Next customer move'][i]))) return;
   return {
     firstName, product, welcome, contact: prefill.success ? prefill.data : undefined,

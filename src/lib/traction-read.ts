@@ -8,6 +8,8 @@ import { readSchema } from '@/lib/traction-invitations';
  * Server only: the address comes from the invitation, never from the browser.
  */
 const siteReadSchema = z.object({
+  scope: z.literal('invitation').optional(),
+  url: z.string().url().optional(),
   state: z.enum(['queued', 'running', 'ready', 'failed']),
   host: z.string().max(253).optional(),
   site: z.object({ title: z.string().max(300).optional(), description: z.string().max(300).optional() }).optional(),
@@ -32,11 +34,11 @@ export type LiveRead = {
 type Asked = { refused: 'paused' | 'address' | 'unavailable' } | { read: LiveRead };
 
 /** One request to Traction's read, with why it was refused when it was: a paused day, an address that is not a site. */
-async function ask(url: string, language?: 'fr'): Promise<Asked> {
+async function ask(url: string, language?: 'fr', invitation = false): Promise<Asked> {
   if (process.env.MIGRATION_PREVIEW === 'true') return { refused: 'unavailable' };
   try {
     const response = await fetch(`${tractionOrigin()}/api/read`, {
-      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url, ...(language ? {language} : {}) }),
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url, ...(invitation && {scope: 'invitation'}), ...(language ? {language} : {}) }),
       cache: 'no-store', signal: AbortSignal.timeout(8000),
     });
     const body: unknown = await response.json();
@@ -45,6 +47,10 @@ async function ask(url: string, language?: 'fr'): Promise<Asked> {
     if (error === 'app_address_required') return { refused: 'address' };
     const parsed = siteReadSchema.safeParse(body);
     if (error || !parsed.success) return { refused: 'unavailable' };
+    if (invitation) {
+      const comparable = (raw: string) => { const site = new URL(raw); return site.hostname.replace(/^www\./, '') + site.pathname.replace(/\/+$/, ''); };
+      if (parsed.data.scope !== 'invitation' || !parsed.data.url || comparable(parsed.data.url) !== comparable(url)) return { refused: 'unavailable' };
+    }
     const { state, site, reading = [], on, findings, error: failure } = parsed.data;
     const complete = state === 'ready' ? readSchema.safeParse({ on, findings }) : undefined;
     return { read: {
@@ -59,8 +65,8 @@ async function ask(url: string, language?: 'fr'): Promise<Asked> {
   }
 }
 
-export async function liveRead(url: string): Promise<LiveRead | undefined> {
-  const asked = await ask(url);
+export async function liveRead(url: string, invitation = false): Promise<LiveRead | undefined> {
+  const asked = await ask(url, undefined, invitation);
   return 'read' in asked ? asked.read : undefined;
 }
 
