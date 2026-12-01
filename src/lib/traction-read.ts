@@ -18,6 +18,7 @@ const siteReadSchema = z.object({
 });
 
 export type LiveRead = {
+  digest?: string;
   state: 'queued' | 'running' | 'ready' | 'failed';
   site?: { title?: string; description?: string };
   /** Paths read so far, as the page shows them. */
