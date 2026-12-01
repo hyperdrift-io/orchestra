@@ -26,13 +26,13 @@ export function journeyId(): string | undefined {
 }
 
 /** Fragments stay out of request logs. A forwarded link still proves no identity. */
-export function journeyStartHref(href: string, invite?: string): string {
+export function journeyStartHref(href: string, invite?: string, readDigest?: string): string {
   if (!/^https?:/.test(href)) return href;
   const url = new URL(href);
   if (url.pathname !== '/start' || !['traction.hyperdrift.io', 'localhost', '127.0.0.1'].includes(url.hostname)) return href;
   const id = journeyId();
   // A personal invitation's own token rides in the fragment too: Traction then knows who it was written for and asks
   // for nothing but a passkey. It only ever goes to Traction's sign-up, never into a request log.
-  url.hash = new URLSearchParams({ ...(id ? { journey: id } : { measurement: 'off' }), ...(invite && /^[a-f0-9]{64}$/.test(invite) ? { invite } : {}) }).toString();
+  url.hash = new URLSearchParams({ ...(id ? { journey: id } : { measurement: 'off' }), ...(invite && /^[a-f0-9]{64}$/.test(invite) ? { invite, ...(readDigest && /^[a-f0-9]{64}$/.test(readDigest) ? { read: readDigest } : {}) } : {}) }).toString();
   return url.toString();
 }

@@ -21,6 +21,6 @@ export default async function InvitationPage({ params }: { params: Promise<{ tok
   const invitation = await tractionInvitation(token);
   if (!invitation) notFound();
   // The read starts as the founder lands; the page then follows it.
-  const live = invitation.url ? await liveRead(invitation.url) : undefined;
+  const live = invitation.url && !invitation.readDigest ? await liveRead(invitation.url) : undefined;
   return <><TractionInvitation invitation={invitation} token={token} live={live} /></>;
 }

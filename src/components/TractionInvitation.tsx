@@ -13,27 +13,28 @@ import type { LiveRead } from '@/lib/traction-read';
  */
 export function TractionInvitation({ invitation, token, live }: { invitation: Invitation; token: string; live?: LiveRead }) {
   const { firstName, product, audience, read, url } = invitation;
+  const livePage = Boolean(url && !invitation.readDigest);
   const host = url ? new URL(url).hostname.replace(/^www\./, '') : '';
   const href = startHref(invitation.ref, url ? { url, product } : undefined);
   const open = `Open ${product}’s board →`;
   const door = <div id="your-board" data-start="" data-placement="invitation_door" data-journey="contact">
-    <TractionStartLink href={href} invite={url ? token : undefined}>{open}</TractionStartLink>
+    <TractionStartLink href={href} invite={url ? token : undefined} readDigest={invitation.readDigest}>{open}</TractionStartLink>
     <p>{url ? `Open your ${product} board with a passkey. Your seven-day trial needs no payment.` : 'It opens as a trial board. Sign up with your name, website and email, then a passkey. The seven-day trial needs no payment.'}</p>
   </div>;
-  return <article id="traction" data-offering="" data-invitation="" data-invite-ref={invitation.ref} data-page-variant={invitation.variant} data-mail-variant={invitation.mail}>
+  return <article id="traction" data-offering="" data-invitation="" data-first-read-sha256={invitation.readDigest} data-invite-ref={invitation.ref} data-page-variant={invitation.variant} data-mail-variant={invitation.mail}>
     <TractionJourney />
     <header>
       <p>Traction · for {product}</p>
       <h1>{audience ? `${firstName}, let’s help ${product} reach ${audience}.` : `${firstName}, let’s find ${product}’s next users.`}</h1>
       {/* Once a live read's findings are on the page they speak first: the stylesheet drops this line when it is ready. */}
-      <p data-lead="">{url
+      <p data-lead="">{livePage
         ? `The review looks at ${product}’s website through a new customer’s eyes. What works, where might they hesitate and what could you try first?`
         : read
           ? `We read ${product}’s website on ${read.on}. Here’s what works, what might put a customer off and what we’d try next.`
           : `Traction reads ${product}’s website. You can then ask it to find potential customers and draft a first email for you to review.`}</p>
     </header>
 
-    {url ? <TractionLiveRead token={token} product={product} host={host} initial={live} door={door} />
+    {livePage ? <TractionLiveRead token={token} product={product} host={host} initial={live} door={door} />
       : read ? <>
         <ol data-summary="">{read.findings.map((finding) => <li key={finding.label}><p>{finding.label}</p><p>{finding.headline}</p></li>)}</ol>
         {door}
@@ -56,7 +57,7 @@ export function TractionInvitation({ invitation, token, live }: { invitation: In
         <li>Choose a customer search. Traction shows you potential matches, why each might fit and a draft email. You decide who to contact.</li>
       </ol>
       {/* The same door for a founder who read to the end. */}
-      <div data-start="" data-placement="invitation_end"><TractionStartLink href={href} invite={url ? token : undefined}>{open}</TractionStartLink></div>
+      <div data-start="" data-placement="invitation_end"><TractionStartLink href={href} invite={url ? token : undefined} readDigest={invitation.readDigest}>{open}</TractionStartLink></div>
       <p data-signed="">My invitation to you was drafted in Traction, the way your board will draft yours. <span>Yann</span></p>
       <p>Prefer to talk it through? Reply to Yann’s email.</p>
       <p><a href={continueHref}>How Traction continues after the trial →</a></p>

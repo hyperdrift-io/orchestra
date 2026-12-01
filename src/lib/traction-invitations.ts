@@ -20,11 +20,20 @@ export const readSchema = z.object({
 });
 
 export type FirstRead = z.infer<typeof readSchema>;
+
+/** Same UTF-8 canonical field order as the engine's fingerprint of the approved page. */
+function reviewedDigest(product: string, site: string, read: FirstRead) {
+  const findings = read.findings.map(({ detail, headline, label, sources }) => ({
+    detail, headline, label, sources: sources.map(({ href, label }) => ({ href, label })),
+  }));
+  return createHash('sha256').update(JSON.stringify({ product, read: { findings, on: read.on }, site })).digest('hex');
+}
 export type TractionInvitation = {
   firstName: string; product: string; welcome: string; contact?: ContactPrefill;
   /** Who the product is for, in the invitation email's own words ("the small teams it’s made for"). */
   audience?: string;
   read?: FirstRead;
+  readDigest?: string;
   /** The app's own address, https only. With it, the page reads the app when the founder lands (Traction's site read). */
   url?: string;
   /** Opaque per-person analytics reference (`c-` and eight hex digits); never a name. */
@@ -80,9 +89,12 @@ export function parseInvitation(value: unknown): TractionInvitation | undefined 
   const read = field('read');
   const url = field('url');
   const named = field('variant');
+  const curated = named === 'reviewed_read_v1';
+  if (curated && (!read || !url || !field('ref') || read.findings.some((f, i) => f.label !== ['Strength', 'In the way', 'Next customer move'][i]))) return;
   return {
     firstName, product, welcome, contact: prefill.success ? prefill.data : undefined,
     audience: field('audience'), read, url, ref: field('ref'),
+    ...(curated && url && read ? { readDigest: reviewedDigest(product, url, read) } : {}),
     variant: named && !SUPERSEDED.has(named) ? named : url ? LIVE_READ : read ? 'first_read_v1' : 'proposition_v1',
     mail: field('mail'),
   };
