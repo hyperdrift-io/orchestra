@@ -4,7 +4,7 @@ import { createContext, useContext, useEffect, useMemo, useRef, useState, type R
 import { trackEvent } from '@/lib/analytics';
 import { tour, type TourChapter } from '@/data/traction-tour';
 import { howItWorksHref } from '@/data/traction-features';
-import { TractionJobClip, useReducedMotion } from '@/components/TractionJobClip';
+import { TractionJobClip } from '@/components/TractionJobClip';
 
 /**
  * The growth hub's worked example: one of our apps, renamed Yourapp, through the six jobs. Each job ends on a note of
@@ -12,7 +12,7 @@ import { TractionJobClip, useReducedMotion } from '@/components/TractionJobClip'
  * (`@/data/traction-tour`) for the job crossing the middle of the screen, muted and looped, or for Results, which the film
  * doesn't show yet, the page's labelled illustration. It plays only while in view and the button pauses it; a note's link
  * starts its chapter again. Reduced motion: the chapter's frame and words wait for the visitor. On a narrow screen there
- * is no recording beside the text: a note's link opens its chapter under it.
+ * is no recording beside the text: a note's link opens its chapter under it and plays it, reduced motion included.
  */
 
 export type JobId = TourChapter['id'] | 'results';
@@ -23,6 +23,18 @@ const chapterOf = (id: JobId) => chapters.find((chapter) => chapter.id === id);
 const seconds = (chapter: TourChapter) => Math.round(ends[chapter.id] - chapter.start);
 
 const Shared = createContext<{ wide: boolean; show: (id: JobId) => void; sketch: ReactNode }>({ wide: false, show: () => {}, sketch: null });
+
+function useReducedMotion() {
+  const [calm, setCalm] = useState(false);
+  useEffect(() => {
+    const query = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const update = () => setCalm(query.matches);
+    update();
+    query.addEventListener('change', update);
+    return () => query.removeEventListener('change', update);
+  }, []);
+  return calm;
+}
 
 function useWide() {
   const [wide, setWide] = useState(false);
