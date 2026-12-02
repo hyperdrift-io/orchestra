@@ -512,24 +512,32 @@ form[aria-label='Contact us'] [role='alert'] { color: #ffb3a1; }
 #articles[data-series-hub] > section { max-width: 900px; padding-block: 3rem; border-top: 1px solid var(--gold-line); }
 #articles[data-series-hub] > section > h2 { font-size: clamp(2rem,4vw,3rem); margin: .5rem 0 1.5rem; }
 #articles[data-series-hub] > section > p { margin-block: 1rem; line-height: 1.7; }
-#articles[data-series-hub] dl > div { display: grid; grid-template-columns: 12rem 1fr; gap: 1rem; padding-block: 1.2rem; border-bottom: 1px solid var(--line-hair); }
-#articles[data-series-hub] dt { color: var(--gold-light); font-size: 1.1rem; }
-#articles[data-series-hub] dd { margin: 0; line-height: 1.65; }
-#articles[data-series-hub] section > a { display: inline-block; margin-top: 1.5rem; }
-#articles[data-series-hub] dd > p { margin: 0; }
-/* A job done by Traction: its chapter of the film, looped, with the film's words under it. */
-[data-job-more] { margin-top: 1rem; border: 1px solid var(--gold-line); border-radius: var(--r-card); background: color-mix(in srgb, var(--gold) 6%, transparent); }
-[data-job-more] > summary { display: grid; grid-template-columns: 2.2rem 1fr; column-gap: .8rem; align-items: center; min-height: 44px; padding: .8rem 1rem; cursor: pointer; list-style: none; }
-[data-job-more] > summary { font: 1rem/1.4 var(--font-body); }
-[data-job-more] > summary::-webkit-details-marker { display: none; }
-[data-job-more] > summary::after, [data-job-more][open] > summary::after { content: none; }
-[data-job-more] > summary > span { grid-row: span 2; display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--gold); color: var(--ink); font-size: .8rem; transition: transform .2s ease; }
-[data-job-more] > summary > b { color: var(--gold-light); font: 600 1.15rem/1.3 var(--font-display); }
-[data-job-more] > summary > small { color: var(--cream); opacity: .8; font-size: .95rem; }
-[data-job-more] > summary:hover > span, [data-job-more] > summary:focus-visible > span { transform: scale(1.1); }
-[data-job-more][open] > summary > span[aria-hidden] { color: var(--ink); transform: rotate(90deg); }
-[data-job-more] > [data-job-clip] { margin: 0 1rem 1rem; }
-@media (prefers-reduced-motion: reduce) { [data-job-more] > summary > span { transition: none; } }
+#articles[data-series-hub] > section#jobs > p:last-of-type { max-width: 62ch; }
+
+/* The six jobs, each with its note; on a wide screen the recording follows the job being read (WorkedExample). */
+[data-worked-example] > ol { list-style: none; margin: 2rem 0 0; padding: 0; }
+[data-worked-example] li { padding-block: 1.6rem; border-top: 1px solid var(--line-hair); }
+[data-worked-example] li > h3 { margin: 0 0 .6rem; color: var(--gold-light); font: 600 1.35rem/1.3 var(--font-display); }
+[data-worked-example] li > p { margin: 0; line-height: 1.65; }
+/* The article default gives every figure 2rem of margin; the hub's clips sit tight under their note or the pane's heading. */
+#articles[data-series-hub] [data-job-clip] { margin: 0; }
+#articles[data-series-hub] li > [data-job-clip] { margin-top: 1rem; }
+[data-worked-example] li > [data-job-note] { margin-top: .9rem; color: var(--cream-2); font-size: .92rem; }
+[data-job-note] > b { margin-right: .4rem; color: var(--gold); font: 500 .72rem var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+[data-job-note] > button { display: inline-flex; align-items: center; gap: .35rem; min-height: 24px; margin: 0; padding: 0; border: 0; background: none; color: var(--gold-light); font: .8rem var(--font-mono); cursor: pointer; }
+[data-job-note] > button::before { content: "▸"; transition: transform .2s ease; }
+[data-job-note] > button[aria-expanded="true"]::before { transform: rotate(90deg); }
+[data-job-note] > button:hover, [data-job-note] > button:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
+[data-recording] > p { margin: 0 0 .7rem; color: var(--gold); font: .72rem var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+@media (min-width: 1100px) {
+  #articles[data-series-hub] > section#jobs { max-width: 74rem; }
+  [data-worked-example] { display: grid; grid-template-columns: minmax(0, 36rem) minmax(20rem, 1fr); column-gap: clamp(2.5rem, 4vw, 4.5rem); align-items: start; }
+  [data-worked-example] li { padding-left: 1.2rem; border-left: 2px solid transparent; transition: border-color .3s ease; }
+  [data-worked-example] li[data-active] { border-left-color: var(--gold); }
+  [data-worked-example] li:not([data-active]) > h3 { color: var(--cream); }
+  [data-recording] { position: sticky; top: 2rem; margin-top: 2rem; }
+}
+@media (prefers-reduced-motion: reduce) { [data-worked-example] li, [data-job-note] > button::before { transition: none; } }
 [data-job-picture] { position: relative; overflow: hidden; aspect-ratio: 16 / 9; border: 1px solid var(--gold-line); border-radius: var(--r-card); background: var(--ink-2); }
 [data-job-picture] > video { display: block; width: 100%; height: 100%; object-fit: cover; cursor: pointer; }
 [data-job-picture] > button { position: absolute; right: .6rem; bottom: .9rem; display: grid; place-items: center; width: 44px; height: 44px; margin: 0; padding: 0; border: 1px solid var(--gold-line); border-radius: 50%; background: color-mix(in srgb, var(--ink) 80%, transparent); color: var(--cream); }
@@ -547,7 +555,6 @@ form[aria-label='Contact us'] [role='alert'] { color: #ffb3a1; }
 @media (prefers-reduced-motion: reduce) { [data-job-picture] > i { display: none; } }
 @media (max-width: 640px) {
   [data-interface-figure] > nav button { flex: 1 1 30%; font-size: .8rem; }
-  #articles[data-series-hub] dl > div { grid-template-columns: 1fr; gap: .4rem; }
 }
 
 #article-recording details dl > div { margin-block: 1.2rem; }

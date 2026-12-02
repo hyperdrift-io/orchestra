@@ -7,15 +7,16 @@ import { howItWorksHref } from '@/data/traction-features';
 
 /**
  * One job of the series hub, done by Traction: that job's own chapter of the film of the real app (`@/data/traction-tour`),
- * cut by a media fragment and looped between its start and the next chapter's. The hub folds it under its answer, so
- * it plays only once the reader opens it: muted, while most of it is in view, and pauses when it leaves; the button pauses it. Reduced motion: nothing plays until the visitor asks, and the
+ * cut by a media fragment and looped between its start and the next chapter's. On a narrow screen the hub opens it under
+ * the job's note (`WorkedExample`), so it plays only once the reader asks: muted, while most of it is in view, and pauses
+ * when it leaves; the button pauses it. Reduced motion: nothing plays until the visitor asks, and the
  * chapter's first frame and words stand in. The film's narration runs under the picture, so the words read without
  * the picture, and the footage keeps its source line.
  */
 
 const ends = Object.fromEntries(tour.chapters.map((chapter, index) => [chapter.id, tour.chapters[index + 1]?.start ?? tour.close]));
 
-function useReducedMotion() {
+export function useReducedMotion() {
   const [calm, setCalm] = useState(false);
   useEffect(() => {
     const query = window.matchMedia('(prefers-reduced-motion: reduce)');
