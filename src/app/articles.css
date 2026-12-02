@@ -518,9 +518,18 @@ form[aria-label='Contact us'] [role='alert'] { color: #ffb3a1; }
 #articles[data-series-hub] section > a { display: inline-block; margin-top: 1.5rem; }
 #articles[data-series-hub] dd > p { margin: 0; }
 /* A job done by Traction: its chapter of the film, looped, with the film's words under it. */
-[data-job-clip] { margin: 1.2rem 0 .4rem; }
-[data-job-clip] > figcaption { margin-bottom: .6rem; font-weight: 600; color: var(--cream); }
-[data-job-clip] > figcaption > span { display: inline-block; margin-right: .5rem; padding: .15rem .5rem; border-radius: 3px; background: var(--gold); color: var(--ink); font: 600 .7rem/1.4 var(--font-mono, monospace); letter-spacing: .06em; text-transform: uppercase; vertical-align: .15em; }
+[data-job-more] { margin-top: 1rem; border: 1px solid var(--gold-line); border-radius: var(--r-card); background: color-mix(in srgb, var(--gold) 6%, transparent); }
+[data-job-more] > summary { display: grid; grid-template-columns: 2.2rem 1fr; column-gap: .8rem; align-items: center; min-height: 44px; padding: .8rem 1rem; cursor: pointer; list-style: none; }
+[data-job-more] > summary { font: 1rem/1.4 var(--font-body); }
+[data-job-more] > summary::-webkit-details-marker { display: none; }
+[data-job-more] > summary::after, [data-job-more][open] > summary::after { content: none; }
+[data-job-more] > summary > span { grid-row: span 2; display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--gold); color: var(--ink); font-size: .8rem; transition: transform .2s ease; }
+[data-job-more] > summary > b { color: var(--gold-light); font: 600 1.15rem/1.3 var(--font-display); }
+[data-job-more] > summary > small { color: var(--cream); opacity: .8; font-size: .95rem; }
+[data-job-more] > summary:hover > span, [data-job-more] > summary:focus-visible > span { transform: scale(1.1); }
+[data-job-more][open] > summary > span[aria-hidden] { color: var(--ink); transform: rotate(90deg); }
+[data-job-more] > [data-job-clip] { margin: 0 1rem 1rem; }
+@media (prefers-reduced-motion: reduce) { [data-job-more] > summary > span { transition: none; } }
 [data-job-picture] { position: relative; overflow: hidden; aspect-ratio: 16 / 9; border: 1px solid var(--gold-line); border-radius: var(--r-card); background: var(--ink-2); }
 [data-job-picture] > video { display: block; width: 100%; height: 100%; object-fit: cover; cursor: pointer; }
 [data-job-picture] > button { position: absolute; right: .6rem; bottom: .9rem; display: grid; place-items: center; width: 44px; height: 44px; margin: 0; padding: 0; border: 1px solid var(--gold-line); border-radius: 50%; background: color-mix(in srgb, var(--ink) 80%, transparent); color: var(--cream); }

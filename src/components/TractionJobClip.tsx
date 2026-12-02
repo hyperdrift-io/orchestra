@@ -7,8 +7,8 @@ import { howItWorksHref } from '@/data/traction-features';
 
 /**
  * One job of the series hub, done by Traction: that job's own chapter of the film of the real app (`@/data/traction-tour`),
- * cut by a media fragment and looped between its start and the next chapter's. It plays muted while most of it is in
- * view and pauses when it leaves; the button pauses it. Reduced motion: nothing plays until the visitor asks, and the
+ * cut by a media fragment and looped between its start and the next chapter's. The hub folds it under its answer, so
+ * it plays only once the reader opens it: muted, while most of it is in view, and pauses when it leaves; the button pauses it. Reduced motion: nothing plays until the visitor asks, and the
  * chapter's first frame and words stand in. The film's narration runs under the picture, so the words read without
  * the picture, and the footage keeps its source line.
  */
@@ -69,7 +69,6 @@ export function TractionJobClip({ id }: { id: TourChapter['id'] }) {
 
   const action = stopped ? tour.labels.play : tour.labels.pause;
   return <figure ref={root} data-job-clip="" data-running={running || undefined}>
-    <figcaption><span>With Traction</span> {chapter.title}</figcaption>
     <div data-job-picture="">
       <video ref={video} muted playsInline preload="metadata" aria-label={`${chapter.name}: ${chapter.title}`} onClick={() => setPaused(!stopped)}>
         <source src={`${tour.small}#t=${start},${end}`} type="video/mp4" />

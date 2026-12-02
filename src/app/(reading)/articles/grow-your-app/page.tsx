@@ -5,6 +5,7 @@ import { ArticleTags } from '@/components/ArticleTags';
 import { ArticleFirstRead } from '@/components/ArticleFirstRead';
 import { TractionJobClip } from '@/components/TractionJobClip';
 import { after, howItWorksHref } from '@/data/traction-features';
+import { tour } from '@/data/traction-tour';
 import { visibleArticles, isArticlePreview } from '@/lib/article-catalogue';
 import { collectionJsonLd } from '@/lib/articles';
 import { articleSeries } from '@/lib/article-series';
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
 };
 
 /** The six jobs follow Traction's steps (`src/data/traction-features.ts`), each with its step's id; each part of the
- * series takes one in depth. Under each answer, Traction does the job: its chapter of the film, or for Results, which
+ * series takes one in depth. Under each answer, folded until the reader opens it, Traction does the job: its chapter of the film, or for Results, which
  * the film does not show yet, a labelled illustration of the Analytics line. */
 const jobs = [
   ['read', 'Why isn’t anyone signing up?', 'Open your app as a stranger would: the home page, the first screen after sign-up, the pricing page if you have one. Note what tells them what it does, what makes them hesitate and what they’re asked to do next. Fix what’s in the way before you send anyone there.'],
@@ -43,7 +44,6 @@ function ResultsSketch() {
   const x = (week: number) => 20 + week * (560 / (visits.length - 1));
   const y = (count: number) => 170 - count * 2.3;
   return <figure data-job-clip="" data-job-sketch="">
-    <figcaption><span>With Traction</span> {results.title}</figcaption>
     <div data-job-picture="">
       <svg viewBox="0 0 600 200" role="img" aria-label="Illustration: weekly visitors rise after an article and again after a new home page; outreach leaves them flat.">
         <line x1="20" y1="170" x2="580" y2="170" data-axis="" />
@@ -64,8 +64,8 @@ export default function GrowYourAppSeries() {
   return <section id="articles" data-series-hub="" aria-labelledby="articles-title">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: collectionJsonLd(title, description, url, articles) }} />
     <header><p>{articleSeries['grow-your-app'].name}</p>{isArticlePreview() && <small>Editorial preview · publication pending</small>}<h1 id="articles-title">{title}</h1><p>Make it easy for the right people to find your app, understand it and start using it, then learn from what they do. For a small team with a web app, that’s six jobs: see your app as a new customer does, find people it could help, write to them, choose one goal, read your market and learn what worked. They work best as one system, where each job uses what the others learned about your customers.</p><a href={`/articles/${articles[0].slug}`}>Read why growth is the hard part →</a></header>
-    <section id="jobs" aria-labelledby="jobs-title"><p>The short answers</p><h2 id="jobs-title">Six jobs that grow an app</h2><p>Each answer says what to do. Under it, Traction does that job on one of our apps.</p><dl>
-      {jobs.map(([id, question, answer]) => <div key={id} id={`job-${id}`}><dt>{question}</dt><dd><p>{answer}</p>{id === 'results' ? <ResultsSketch /> : <TractionJobClip id={id} />}</dd></div>)}
+    <section id="jobs" aria-labelledby="jobs-title"><p>The short answers</p><h2 id="jobs-title">Six jobs that grow an app</h2><p>Each answer says what to do. Open the line under it to see how Traction does that job for you.</p><dl>
+      {jobs.map(([id, question, answer]) => <div key={id} id={`job-${id}`}><dt>{question}</dt><dd><p>{answer}</p><details data-job-more=""><summary><span aria-hidden="true">{id === 'results' ? '◆' : '▶'}</span><b>{id === 'results' ? 'Or see how Traction does it' : 'Or watch Traction do it'}</b><small>{id === 'results' ? results.title : tour.chapters.find((chapter) => chapter.id === id)!.title}</small></summary>{id === 'results' ? <ResultsSketch /> : <TractionJobClip id={id} />}</details></dd></div>)}
     </dl></section>
     <section id="parts" aria-labelledby="parts-title"><p>The series</p><h2 id="parts-title">Each job in depth</h2><p>Each part takes one question and answers it with the best evidence we can find. Parts appear here as they’re published.</p></section>
     <ol>{articles.map((article) => <li key={article.slug} data-with-artwork={article.heroImage ? '' : undefined}>{article.heroImage && <Image data-index-artwork="" {...article.heroImage} alt={article.heroImage.alt} sizes="(max-width: 700px) calc(100vw - 3rem), (max-width: 1000px) 25vw, 270px" />}<div><p>Part {article.seriesOrder} · {article.topic}</p><h2><a href={`/articles/${article.slug}`}>{article.title}</a></h2><p>{article.excerpt}</p><ArticleTags tags={tagsOf(article)} /></div><a href={`/articles/${article.slug}`} aria-label={`Read ${article.title}`}>Read →</a></li>)}</ol>
