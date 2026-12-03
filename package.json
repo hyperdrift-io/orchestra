@@ -4,13 +4,15 @@
   "private": true,
   "scripts": {
     "dev": "next dev -p 3108",
-    "build": "next build",
+    "build": "node scripts/check-article-indexing.mjs && next build && node scripts/check-article-indexing.mjs --seal",
     "start": "next start -H 127.0.0.1 -p 3008",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:ci": "tsc --noEmit && vitest run",
-    "diagrams": "./scripts/render-diagrams.sh"
+    "test:ci": "node --test scripts/check-article-indexing.test.mjs && tsc --noEmit && vitest run",
+    "diagrams": "./scripts/render-diagrams.sh",
+    "check:indexing": "node scripts/check-article-indexing.mjs",
+    "test:indexing": "node --test scripts/check-article-indexing.test.mjs"
   },
   "dependencies": {
     "@types/three": "^0.186.0",
