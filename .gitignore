@@ -19,3 +19,6 @@ tsconfig.tsbuildinfo
 
 .next-labs-preview
 .next-labs-production
+
+# Generated verification record for the exact production build.
+.hd-indexing-build.json

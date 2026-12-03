@@ -3,7 +3,10 @@ import type { NextConfig } from 'next';
 const config: NextConfig = {
   reactStrictMode: true,
   // Bake the hold into the preview artifact; dropping a runtime flag cannot enable writes.
-  env: { MIGRATION_PREVIEW: process.env.MIGRATION_PREVIEW === 'true' ? 'true' : 'false' },
+  env: {
+    MIGRATION_PREVIEW: process.env.MIGRATION_PREVIEW === 'true' ? 'true' : 'false',
+    ARTICLE_PREVIEW: process.env.ARTICLE_PREVIEW === 'true' ? 'true' : 'false',
+  },
   async headers() {
     return [{ source: '/traction/invitation/:token', headers: [
       { key: 'Cache-Control', value: 'private, no-store' },

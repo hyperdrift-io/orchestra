@@ -60,6 +60,8 @@ Article finder: `src/lib/article-search.ts`; a tag page is indexed from three ar
 
 Articles are `content/articles/*.md` plus `src/data/articles.json`, with `publishedAt: null` until publication is approved. Drafts render only in development or an `ARTICLE_PREVIEW=true` build and stay out of the sitemap, `llms.txt` and `/feed.json` and `/articles/feed.xml`; feeds never carry lead data or private Traction records. Dates are honest: sitemap `lastModified` comes from the article, never the build.
 
+Production builds and activation require a current public-indexing receipt for every dated article, including scheduled content. Existing public fingerprints are retained explicitly. See [indexing review](indexing/README.md); it supplements the article and founder release approvals.
+
 ## Commands and release
 
 `npm run dev` (port 3108), `npm run test:ci` (typecheck and Vitest), `npm run build`.
