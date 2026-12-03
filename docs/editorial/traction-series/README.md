@@ -100,4 +100,6 @@ The founder rejected two drafts on 26 November. "How we evaluate our own agents"
 
 These are the versions put to Yann on 1 December after the completion review shortened the first drafts. The three Anthropic engineering addresses and the DeepMind address in the article now redirect to the addresses above (checked 1 December 2026); the notes file is keyed by the article's addresses.
 
-**Also open.** Part two's "read next" still points to "Give motivated founders a fair chance", so a reader of part two is not led to part three; changing it is a page change that needs his yes. The reference wording of case `own-work-article-2026-11-26` waits on his approval before `hd calibrate promote`. No LinkedIn post for part three was requested.
+**Part two leads to part three, released 3 December 2026.** Yann approved the local preview: "Yes, release". "Evals before rules" now ends with Read next: "Too much eval is evil".
+
+**Also open.** The reference wording of case `own-work-article-2026-11-26` waits on his approval before `hd calibrate promote`. No LinkedIn post for part three was requested.
