@@ -1,6 +1,6 @@
 # Format follows the engineering question
 
-Founder correction, 22 September 2026: design the most relevant, striking visual for each article; use a diagram where that serves the subject. Do not apply the infographic skill to these flow and architecture explanations. The current implementation is purpose-built React, semantic HTML and SVG in Orchestra's ink, cream, gold and teal identity.
+Founder correction, 22 September 2026: design the most relevant, striking visual for each article; use a diagram where that serves the subject. Do not apply the hd-infographic skill to these flow and architecture explanations. The current implementation is purpose-built React, semantic HTML and SVG in Orchestra's ink, cream, gold and teal identity.
 
 ## Lakebase / document databases: the consistency boundary
 

@@ -2,7 +2,7 @@
 
 Retired 8 October 2026 (founder direction: quality over quantity, no filler): `the-bridge` (redirects to `evidence-that-starts-work`), `expertise-agents-can-use` (redirects to `/articles`), `connect-agents-to-existing-work` (duplicate of `webmcp-actions-on-the-page`, redirects there). The weekly `hd articles review` routine reports the catalogue against the standard.
 
-Reviewed 29 September 2026 following the founder’s direction: every article is optimised to answer its reader’s question. Apply [ARTICLE-STANDARD.md](ARTICLE-STANDARD.md) and the workspace `meta/skills/search-indexing/references/aeo.md` contract. These are editorial intent hypotheses, not measured query-volume claims.
+Reviewed 29 September 2026 following the founder’s direction: every article is optimised to answer its reader’s question. Apply [ARTICLE-STANDARD.md](ARTICLE-STANDARD.md) and the workspace `meta/skills/hd-search-indexing/references/aeo.md` contract. These are editorial intent hypotheses, not measured query-volume claims.
 
 | Canonical article slug | Primary reader question | Answer and evidence to preserve |
 |---|---|---|

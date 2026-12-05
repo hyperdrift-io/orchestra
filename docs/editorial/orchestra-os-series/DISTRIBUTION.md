@@ -36,7 +36,7 @@ Excerpt: A live app creates five jobs every week. Orchestra, our client practice
 
 ## Email introduction (for outreach-email, one prospect at a time)
 
-Use only where the prospect has a live product: one line about their app's current state from the first read, then the five-questions section as the useful part, then the article link. The outreach-email skill decides the route; customer-success decides whether to send.
+Use only where the prospect has a live product: one line about their app's current state from the first read, then the five-questions section as the useful part, then the article link. The hd-outreach-email skill decides the route; hd-customer-success decides whether to send.
 
 ## Measurement
 

@@ -54,7 +54,7 @@ The display face is Bricolage Grotesque (founder's choice, 11 November 2026), wi
 
 ## Articles and links
 
-Article reading and public links: `article-experience` skill. `src/lib/article-experience/` is generated from `packages/article-experience/`; never edit it here. Unpreviewable external citations render as text (`citationStaysText`).
+Article reading and public links: `hd-article-experience` skill. `src/lib/article-experience/` is generated from `packages/article-experience/`; never edit it here. Unpreviewable external citations render as text (`citationStaysText`).
 
 Article finder: `src/lib/article-search.ts`; a tag page is indexed from three articles (`INDEXABLE_FROM`).
 

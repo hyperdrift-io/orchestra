@@ -18,7 +18,7 @@ Review the argument and voice separately from rendering, citations and metadata.
 
 ## The publication contract
 
-Choose the visual format from the explanation. Use a sequence or state diagram for flows, a boundary map for architecture, and a data visualisation for measured comparisons. Founder correction, 22 September: do not use the `infographic` skill for these architecture/flow articles; it is appropriate to data visualisation. Design purpose-built visuals directly in the portal’s identity. Essential labels must remain readable on a phone; recompose or simplify a dense graphic instead of shrinking the desktop export. Use actual current CSS tokens rather than inheriting the legacy HD blog palette.
+Choose the visual format from the explanation. Use a sequence or state diagram for flows, a boundary map for architecture, and a data visualisation for measured comparisons. Founder correction, 22 September: do not use the `hd-infographic` skill for these architecture/flow articles; it is appropriate to data visualisation. Design purpose-built visuals directly in the portal’s identity. Essential labels must remain readable on a phone; recompose or simplify a dense graphic instead of shrinking the desktop export. Use actual current CSS tokens rather than inheriting the legacy HD blog palette.
 
 - **No length target:** the 24 October correction supersedes the earlier 900–1,200-word aim. Use the space the argument needs and stop. Do not pad a short position with a fictional scenario, repeated summary, generic safety section or conclusion to reach a reading time. Split separate decisions when each deserves its own explanation.
 - **Useful immediately:** title the article with its opinion in a few words a reader repeats, and let the search title name the subject plainly; give the answer and who it fits in the opening. Product names belong in comparison titles and explanations when readers need them. Avoid a generic AI introduction.
@@ -33,7 +33,7 @@ Choose the visual format from the explanation. Use a sequence or state diagram f
 
 ## AEO is part of every article
 
-Apply the workspace’s canonical AEO editorial contract in `meta/skills/search-indexing/references/aeo.md`, routed by `hyperdrift-blog`. The article’s main question, direct answer, comparison boundaries and source evidence come before its illustrative workflow. The title, excerpt, body and conclusion must preserve that intent. This requirement applies to the existing catalogue as well as new articles.
+Apply the workspace’s canonical AEO editorial contract in `meta/skills/hd-search-indexing/references/aeo.md`, routed by `hyperdrift-blog`. The article’s main question, direct answer, comparison boundaries and source evidence come before its illustrative workflow. The title, excerpt, body and conclusion must preserve that intent. This requirement applies to the existing catalogue as well as new articles.
 
 Record each page’s target question, useful follow-ups and evidence in [AEO-REVIEW.md](AEO-REVIEW.md). Review the rendered HTML answer and accessible visual explanation, publication/modified dates, canonical and Article markup at release. Keep unsupported Markdown out of the body. Citation readiness is a quality check; actual citations, referrals and enquiries must be measured separately. No keyword stuffing, forced FAQ schema or claim that `llms.txt` guarantees inclusion.
 
@@ -62,7 +62,7 @@ Research and the first series: [Databricks series](databricks-series/README.md).
 
 ## Approved article artwork — 15 November 2026
 
-Use the shared `create-designs` article-artwork method with `hd-writer` and `designer`. Read the article and its quality review, research a useful prompt-library composition, then depict a recognisable subject doing something. The image must carry its idea without titles or labels. Keep Orchestra’s ink, ivory, gold and restrained mint identity while varying the concept. Never use hands, cursors or mouse pointers.
+Use the shared `hd-create-designs` article-artwork method with `hd-writer` and `hd-designer`. Read the article and its quality review, research a useful prompt-library composition, then depict a recognisable subject doing something. The image must carry its idea without titles or labels. Keep Orchestra’s ink, ivory, gold and restrained mint identity while varying the concept. Never use hands, cursors or mouse pointers.
 
 The first three wordless covers are approved: Clear Mermaid in your AI assistant, OpenTelemetry conversation ID and LangChain vs Databricks streaming. They supply the hero, index and unobscured sharing artwork. Keep heroes shallow and show the whole subject; size the image box to the artwork without a full-width background strip. Omit article numbering. Artwork approval does not publish a draft.
 

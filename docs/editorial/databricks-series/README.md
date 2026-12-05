@@ -54,7 +54,7 @@ No benchmark, cost saving, client outcome or SDK compatibility claim was tested.
 
 ## Assets and review
 
-Current visuals: purpose-built transaction-boundary and streaming-sequence components, with optional interaction and downloadable PNG snapshots. The founder requested format-led visualisation without the infographic skill for these flow/architecture subjects. See [VISUAL-DIRECTION.md](VISUAL-DIRECTION.md) for source, export and review details. Shallow topic headers and concise page layout remain.
+Current visuals: purpose-built transaction-boundary and streaming-sequence components, with optional interaction and downloadable PNG snapshots. The founder requested format-led visualisation without the hd-infographic skill for these flow/architecture subjects. See [VISUAL-DIRECTION.md](VISUAL-DIRECTION.md) for source, export and review details. Shallow topic headers and concise page layout remain.
 
 Runtime copy is in `content/articles/lakebase-vs-document-databases.md` and `content/articles/langchain-databricks-appkit-sse.md`; catalogue entries have the verified 24 September publication timestamp. Local preview routes:
 
