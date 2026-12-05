@@ -121,6 +121,29 @@ test('a release cannot add its own grandfathered article to the trusted baseline
   assert.match(runCheck(f.root, { now, trustedBaselineSha256 }).findings[0], /differs from the trusted release policy/);
   assert.throws(() => runSeal(f.root, { now, trustedBaselineSha256 }), /trusted release policy/);
 });
+test('a dependency maintenance amendment requires a new external pin and preserves existing-public status', t => {
+  const f = fixture(t), article = inventory(f.root).articles[0];
+  const entry = { url: article.url, content_sha256: article.content_sha256, template_sha256: article.template_sha256,
+    observed_at: '2026-12-02T09:00:00Z', source_revision: 'installed', evidence: 'Verified existing public page' };
+  f.write('indexing/baseline.json', { schema_version: 1, entries: [entry] });
+  const originalPin = sha256(readFileSync(join(f.root, 'indexing/baseline.json')));
+  seal(f.root, { now });
+  f.write('package.json', { scripts: { build: 'next build' }, dependencies: { next: '15.5.29' } });
+  assert.match(runCheck(f.root, { now, trustedBaselineSha256: originalPin }).findings[0], /review missing or stale/);
+  const changed = inventory(f.root).articles[0];
+  f.write('indexing/baseline.json', { schema_version: 1, entries: [{ ...entry, template_sha256: changed.template_sha256 }],
+    maintenance: [{ previous_template_sha256: entry.template_sha256, evidence: 'Exact source and rendered preservation checked' }] });
+  assert.match(runCheck(f.root, { now, trustedBaselineSha256: originalPin }).findings[0], /trusted release policy/);
+  const result = check(f.root, { now });
+  assert.deepEqual(result.findings, []);
+  assert.deepEqual(result.coverage, [{ url: article.url, status: 'existing_public' }]);
+  assert.deepEqual(result.receipts.receipts, []);
+  assert.throws(() => verifyBuild(f.root, { now }), /review changed after the build/);
+  seal(f.root, { now });
+  verifyBuild(f.root, { now });
+  f.write('content/articles/example.md', 'Changed content after maintenance');
+  assert.match(check(f.root, { now }).findings[0], /review missing or stale/);
+});
 test('unsetting the preview flag and resealing preserves the compiled preview hold', t => {
   const f = fixture(t); f.approve();
   f.write('.next/required-server-files.json', { config: { env: { ARTICLE_PREVIEW: 'true' } } });
