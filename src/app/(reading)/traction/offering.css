@@ -199,6 +199,25 @@
 #traction[data-invitation] #read [data-pending] [data-line]:first-child { height: 1.15rem; width: 84%; }
 #traction[data-invitation] [data-read-note] { margin: 0; padding: 1rem 0; font: .95rem/1.6 var(--font-body); color: var(--cream-2); }
 #traction [data-sr-only] { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* The trial-led page: who Traction found, the first email as it reads, the door, then the read behind the search. */
+#traction[data-invitation] [data-searched] { margin: 0 0 .6rem; font: .85rem/1.5 var(--font-body); color: var(--cream-3); }
+#traction[data-invitation] #matches > ol { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line-hair); }
+#traction[data-invitation] #matches li { display: grid; gap: .35rem; padding: 1.1rem 0; border-top: 1px solid var(--line-hair); }
+#traction[data-invitation] #matches h3 { margin: 0; font: 500 clamp(1.2rem, 2vw, 1.45rem)/1.3 var(--font-display); color: var(--cream); }
+#traction[data-invitation] #matches li > p { max-width: 62ch; margin: 0; font: .98rem/1.65 var(--font-body); color: var(--cream-2); }
+#traction[data-invitation] #matches [data-who] { font: .72rem/1.5 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
+#traction[data-invitation] #matches [data-sources] { font-size: .8rem; color: var(--cream-3); }
+#traction[data-invitation] #matches [data-sources] a { color: var(--gold-light); }
+#traction[data-invitation] #first-email { margin-top: 2.4rem; }
+#traction[data-invitation] [data-email] { max-width: 62ch; padding: 1.1rem 1.25rem; border: 1px solid var(--line-soft); background: var(--ink-2); }
+#traction[data-invitation] [data-email] [data-subject] { margin: 0 0 .8rem; font: 500 1rem/1.5 var(--font-body); color: var(--cream); }
+#traction[data-invitation] [data-email] [data-subject] span { margin-right: .5rem; font: .7rem/1.4 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+#traction[data-invitation] [data-email] [data-body] { margin: 0; white-space: pre-line; overflow-wrap: anywhere; font: .95rem/1.7 var(--font-body); color: var(--cream-2); }
+#traction[data-invitation] #first-email > p { max-width: 62ch; margin: .8rem 0 0; font: .9rem/1.6 var(--font-body); color: var(--cream-3); }
+#traction[data-invitation] #first-email + [data-start] { margin-top: 2rem; }
+#traction[data-invitation][data-matches] > [data-start] + #read { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line-hair); }
+#traction[data-invitation] [data-read-kicker] { margin: 0 0 .5rem; font: .7rem/1.4 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+#traction[data-invitation] [data-read-on] { max-width: 62ch; margin: 0 0 .6rem; font: .95rem/1.6 var(--font-body); color: var(--cream-2); }
 @keyframes traction-breathe { 50% { opacity: .3; transform: scale(.8); } }
 @keyframes traction-shimmer { to { background-position: -200% 0; } }
 @media (prefers-reduced-motion: reduce) { #traction[data-invitation] :is([data-dot], [data-line]) { animation: none; } }
