@@ -445,7 +445,7 @@
   },
   "builderWorkNeedsAgreedScopeAnalyticsRequiresA": {
     "en": "Builder work needs agreed scope. Analytics requires a connected subscription. These are separate from the seven-day trial.",
-    "fr": "Le travail du Builder demande un périmètre convenu. Les statistiques demandent un abonnement connecté. Ni l’un ni l’autre ne fait partie de l’essai de sept jours."
+    "fr": "Le travail du Builder suppose un périmètre convenu. Les statistiques nécessitent l’abonnement et la connexion de votre application. Ni l’un ni l’autre n’est compris dans l’essai de sept jours."
   },
   "howToGetStarted": {
     "en": "How to get started",
