@@ -1,6 +1,7 @@
 import Script from 'next/script';
 import {tractionShareImage} from '@/lib/share-metadata';
 import {pageMetadata} from '@/lib/site-metadata';
+import {heroScript} from './hero';
 import {tractionHtml} from './render';
 import {frenchHref,panels,type Language,type Panel} from './routes';
 
@@ -25,8 +26,10 @@ export function tractionMetadata(panel:Panel,lang:Language) {
 }
 export function TractionPage({panel,lang}: {panel:Panel;lang:Language}) {
   return <>
-    <link rel="stylesheet" href="/assets/traction-page.css?v=10"/>
-    <div dangerouslySetInnerHTML={{__html:tractionHtml(panel,lang)}}/>
+    <link rel="stylesheet" href="/assets/traction-page.css?v=11"/>
+    {/* The hero script below rearranges this markup before hydration; React leaves raw HTML as the server sent it. */}
+    <div suppressHydrationWarning dangerouslySetInnerHTML={{__html:tractionHtml(panel,lang)}}/>
+    {panel==='traction' && lang==='en' && <script dangerouslySetInnerHTML={{__html:heroScript}}/>}
     <Script src="/assets/traction-page.js?v=9" strategy="afterInteractive"/>
     <Script src="/assets/traction-site-read.js?v=3" strategy="afterInteractive"/>
   </>;

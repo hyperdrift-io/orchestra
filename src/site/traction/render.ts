@@ -2,6 +2,7 @@ import {readFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {startHref} from '@/data/traction-offer';
 import {visibleArticles} from '@/lib/article-catalogue';
+import {heroCopy} from './hero';
 import messages from './messages.json';
 import {frenchHref, type Language, type Panel} from './routes';
 
@@ -26,10 +27,13 @@ export function tractionHtml(panel:Panel, lang:Language, start = startHref()) {
     heroTrack:'/assets/traction-film.'+lang+'.vtt',tourFilm:'/traction/tour/film'+(fr?'.fr':'')+'.mp4',
     tourPoster:fr?'/traction/tour/film.fr.jpg':'/assets/traction-tour.jpg',tourTrack:'/assets/traction-tour.'+lang+'.vtt',
   };
-  return template.replace(/\{\{([^}]+)\}\}/g,(_,token:string)=>{
+  // The hero experiment is English only: the French page renders control alone.
+  const source = fr ? template.replace(/<!--product-->[\s\S]*?<!--\/product-->\n?/g,'') : template.replaceAll(/<!--\/?product-->\n?/g,'');
+  return source.replace(/\{\{([^}]+)\}\}/g,(_,token:string)=>{
     const [type,...parts]=token.split(':');
     const key=parts.join(':');
     if(type==='copy' && copy[key]?.[lang]) return escape(copy[key][lang]);
+    if(type==='hero' && !fr && Object.hasOwn(heroCopy,key)) return escape(heroCopy[key as keyof typeof heroCopy]);
     if(type==='tab') return key===panel?' aria-current="page"':'';
     if(type==='visibility') return key===panel?'':' hidden';
     if(type==='chapter') {

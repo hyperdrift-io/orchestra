@@ -12,8 +12,9 @@ export function analyticsPath(pathname: string) {
 /**
  * The client's fixed settings. `advanced_disable_flags` stops the two requests the script makes on its own as it
  * starts: the project's remote settings and `/flags`. The flags request carries the page's full address as
- * `$initial_current_url` and `$initial_pathname`, and `before_send` never sees it. Orchestra uses no flag, survey or
- * remote setting, so nothing is lost; turn it off again only with another way of keeping the address out.
+ * `$initial_current_url` and `$initial_pathname`, and `before_send` never sees it. Keep it off. The one flag Orchestra
+ * reads, the /traction hero experiment, is asked for by `lib/traction-hero.ts` with the token, the visitor token and
+ * the flag's key alone.
  */
 export const analyticsOptions = {
   api_host: '/ingest', ui_host: 'https://eu.posthog.com',

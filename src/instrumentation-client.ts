@@ -3,6 +3,7 @@ import { analyticsEnabled, trackEvent } from './lib/analytics';
 import { analyticsOptions, cleanProperties, ctaDestination, ctaPlacement } from './lib/analytics-clean';
 import { campaignAttribution, visitorSession } from './lib/campaign';
 import { journeyStartHref } from './lib/journey';
+import { assignTractionHero } from './lib/traction-hero';
 
 // A trial link written into a page's own HTML carries the visit to Traction's sign-up like the React links do, or
 // says the visitor refused measurement. Set as the link is pressed, whether or not analytics runs here.
@@ -37,3 +38,6 @@ if (analyticsEnabled()) {
     if (typeof name === 'string' && typeof step === 'string' && STEPS[name]?.includes(step)) trackEvent(name, { step });
   });
 }
+
+// The /traction hero waits for its assignment; without measurement it shows control at once.
+void assignTractionHero(analyticsEnabled());

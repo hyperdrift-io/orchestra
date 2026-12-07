@@ -189,3 +189,17 @@
 .app-read-result li strong { color: var(--cream); font-weight: 500; line-height: 1.4; }
 .app-read-result .button { justify-self: start; margin: 0; }
 .app-read-result .small { margin: 0; }
+/* The hero experiment's product variant (`src/site/traction/hero.ts`): a recorded first read in the film's place,
+   the address field under the proposition, the film offered below the door. Control keeps none of these. */
+.traction-page[data-hero="pending"] #traction .hero > figure, .traction-page[data-hero="pending"] #your-app { visibility: hidden; }
+.first-read-shot[hidden], .film-offer[hidden] { display: none; }
+.traction-page[data-hero="product"] #traction .hero { border-bottom: 0; }
+.traction-page[data-hero="product"] #your-app { padding-top: 0; }
+.first-read-shot img { border-radius: 4px; }
+.first-read-shot figcaption { margin-top: .8rem; font-size: .85rem; line-height: 1.55; }
+.first-read-shot figcaption small { display: block; margin-top: .35rem; font-size: .72rem; }
+#traction .hero .app-read { margin-top: .25rem; }
+#traction .hero .app-read + .small { margin-bottom: 0; }
+.film-offer h2 { margin: 0; }
+.film-offer .traction-film { max-width: 760px; margin-top: 1.25rem; }
+.film-offer > .small { margin: .8rem 0 0; }
