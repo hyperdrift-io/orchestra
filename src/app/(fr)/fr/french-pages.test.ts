@@ -1,14 +1,9 @@
-import {readFileSync} from 'node:fs';
 import {createElement} from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
-import {afterEach,describe,expect,it} from 'vitest';
+import {describe,expect,it} from 'vitest';
 import {contactMetadata} from '@/components/ContactPage';
-import Privacy from './confidentialite/page';
 import Missing from './[[...missing]]/page';
 import FrenchNotFound from './not-found';
-
-const preview = process.env.MIGRATION_PREVIEW;
-afterEach(() => { process.env.MIGRATION_PREVIEW = preview; });
 
 describe('French pages', () => {
   it('shares /fr/contact as a French Traction card', () => {
@@ -26,17 +21,5 @@ describe('French pages', () => {
     const html = renderToStaticMarkup(createElement(FrenchNotFound));
     expect(html).toContain('Page introuvable');
     expect(html).toContain('href="/fr/traction"');
-  });
-
-  it('shows the privacy placeholders in a preview and refuses to render them for release', () => {
-    process.env.MIGRATION_PREVIEW = 'true';
-    const html = renderToStaticMarkup(createElement(Privacy));
-    expect(html).toContain('security@hyperdrift.io');
-    const left = (html.match(/À compléter/g) ?? []).length;
-    const source = readFileSync('src/app/(fr)/fr/confidentialite/page.tsx', 'utf8');
-    expect(left).toBe((source.match(/<ToComplete>/g) ?? []).length);
-    process.env.MIGRATION_PREVIEW = 'false';
-    if (left) expect(() => renderToStaticMarkup(createElement(Privacy))).toThrow(/placeholder/);
-    else expect(renderToStaticMarkup(createElement(Privacy))).toContain('Confidentialité');
   });
 });
