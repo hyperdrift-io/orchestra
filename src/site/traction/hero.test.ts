@@ -27,7 +27,7 @@ describe('Traction hero experiment',()=>{
     expect(html).toMatch(/<section class="film-offer" id="film-offer" hidden>/);
     expect(hero).not.toMatch(/<img src="\/traction\/first-read/);
     expect(hero).not.toMatch(/ srcset=/);
-    for (const size of [600,800,1195]) expect(existsSync('public/traction/first-read/yourapp-'+size+'.webp')).toBe(true);
+    for (const size of ['600','800','1195','phone-504']) expect(existsSync('public/traction/first-read/yourapp-'+size+'.webp')).toBe(true);
     expect(html).not.toMatch(/<!--\/?product-->/);
     for (const words of Object.values(heroCopy)) expect(html).toContain(words);
   });
