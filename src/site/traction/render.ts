@@ -18,6 +18,8 @@ export function tractionHtml(panel:Panel, lang:Language, start = startHref()) {
     heroFilm:'/traction/growth-film'+(fr?'.fr':'')+'.mp4', heroPoster:fr?'/traction/growth-film.fr.jpg':'/assets/traction.jpg',
     heroTrack:'/assets/traction-film.'+lang+'.vtt',tourFilm:'/traction/tour/film'+(fr?'.fr':'')+'.mp4',
     tourPoster:fr?'/traction/tour/film.fr.jpg':'/assets/traction-tour.jpg',tourTrack:'/assets/traction-tour.'+lang+'.vtt',
+    // The English caption describes the English film; French shows none until one is written for its film.
+    heroCaption:copy.heroFilmCaption[lang]?'\n<figcaption>'+escape(copy.heroFilmCaption[lang])+'</figcaption>':'',
   };
   return template.replace(/\{\{([^}]+)\}\}/g,(_,token:string)=>{
     const [type,...parts]=token.split(':');
