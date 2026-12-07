@@ -50,7 +50,7 @@ document.querySelectorAll('[data-app-read]').forEach(readForm => {
     }
     if (answer.state === 'refused' && answer.reason === 'address') {
       tell('refused');
-      show(el('p', french ? 'Cette adresse ne correspond pas à un site public. Exemple : monapplication.fr.' : 'We couldn’t use that address. Enter your app’s public website, like yourapp.com.'));
+      show(el('p', french ? 'Cette adresse ne correspond pas à un site public. Exemple : monapplication.fr.' : 'We couldn’t use that address. Enter your app’s public website, like yourapp.com.'));
       rest();
       return input.focus();
     }
