@@ -17,6 +17,8 @@ export const tractionShareImage = {
   url: `/brand/traction/og-dark.jpg?v=${digest(readFileSync(join(process.cwd(), 'public/brand/traction/og-dark.jpg')).toString('base64'))}`,
   width: 1200, height: 630, alt: 'Traction: a sail with a T in negative space and a flowing wordmark.',
 };
+// French pages share the same card; only its description changes language.
+export const frenchTractionShareImage = { ...tractionShareImage, alt: 'Logo de Traction. Une voile dessine la lettre T à côté du nom de l’application.' };
 const brandAlt = 'Hyperdrift. A team behind your app.';
 const brandUrl = `https://hyperdrift.io/opengraph-image?v=${digest(identity + brandAlt)}`;
 
