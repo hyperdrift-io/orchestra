@@ -50,15 +50,15 @@ document.querySelectorAll('[data-app-read]').forEach(readForm => {
     }
     if (answer.state === 'refused' && answer.reason === 'address') {
       tell('refused');
-      show(el('p', french ? 'Cette adresse ne correspond pas à un site public. Exemple : monapplication.fr.' : 'We couldn’t use that address. Enter your app’s public website, like yourapp.com.'));
+      show(el('p', french ? 'Cette adresse ne correspond pas à un site public. Exemple : monapplication.fr.' : 'We couldn’t use that address. Enter your app’s public website, like yourapp.com.'));
       rest();
       return input.focus();
     }
     const paused = answer.state === 'refused' && answer.reason === 'paused';
     tell(paused ? 'paused' : 'failed');
-    show(el('p', paused ? (french ? 'Tous les avis disponibles pour aujourd’hui ont été demandés. La lecture pourra reprendre dans votre tableau.' : 'We’ve made all of today’s reads from this page. Your board makes yours when it opens.')
-      : answer.blocked ? (french ? `${host} n’a pas autorisé la lecture. Un nouvel essai est possible depuis votre tableau.` : `${host} didn’t let us read it just now. Your board reads it again when it opens.`)
-        : (french ? 'La lecture n’a pas abouti. Un nouvel essai est possible depuis votre tableau.' : 'We couldn’t finish the read just now. Your board makes it again when it opens.')),
+    show(el('p', paused ? (french ? 'Tous les avis disponibles pour aujourd’hui ont été demandés. Votre tableau préparera le vôtre à son ouverture.' : 'We’ve made all of today’s reads from this page. Your board makes yours when it opens.')
+      : answer.blocked ? (french ? `${host} n’a pas autorisé la lecture de ses pages. Votre tableau relancera l’avis à son ouverture.` : `${host} didn’t let us read it just now. Your board reads it again when it opens.`)
+        : (french ? 'Le premier avis n’a pas abouti. Votre tableau le relancera à son ouverture.' : 'We couldn’t finish the read just now. Your board makes it again when it opens.')),
       door(address, french ? 'Commencer mon essai →' : 'Start my free trial →'));
     rest();
   };

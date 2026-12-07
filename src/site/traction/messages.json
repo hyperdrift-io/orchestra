@@ -25,7 +25,7 @@
   },
   "youBuiltAnAppThatWorksTractionGives": {
     "en": "You built an app that works. Traction gives it the team to take it to its market: an AI Growth Manager runs the work, you lead, and nothing goes out without your yes.",
-    "fr": "Votre application fonctionne. Avec Traction, une équipe se consacre à trouver son marché. Un responsable IA coordonne le travail. Vous gardez la main et validez chaque envoi."
+    "fr": "Votre application fonctionne. Avec Traction, une équipe se consacre à trouver son marché. Un Growth Manager IA coordonne le travail. Vous gardez la main et validez chaque envoi."
   },
   "howToGetStartedWithTraction": {
     "en": "How to get started with Traction",
@@ -61,7 +61,7 @@
   },
   "yourGrowthManagerReadsYourWebsiteAndSays": {
     "en": "Your Growth Manager reads your website and says what works, what’s in the way and the move to make first.",
-    "fr": "Votre responsable de croissance découvre votre site et relève ce qui fonctionne, ce qui freine les clients et ce que vous pourriez faire en premier."
+    "fr": "Votre Growth Manager lit votre site et relève ce qui fonctionne, ce qui freine les clients et ce que vous pourriez faire en premier."
   },
   "yourAppSAddress": {
     "en": "Your app’s address",
@@ -81,11 +81,11 @@
   },
   "whatYouGetInTheTrial": {
     "en": "What you get in the trial",
-    "fr": "Que comprend l’essai ?"
+    "fr": "Que comprend l’essai ?"
   },
   "theTrialLastsSevenDaysItIncludesA": {
     "en": "The trial lasts seven days. It includes a first impression of your website and one search for potential customers, with email drafts for the people you find. Up to three market reads, one a day, when we have coverage. When it ends, everything on your board stays there to read.",
-    "fr": "L’essai dure sept jours. Il comprend un premier avis sur votre site, une recherche de clients potentiels et un brouillon d’e-mail pour chacun. Selon la couverture de votre marché, vous pouvez aussi demander jusqu’à trois points d’actualité, à raison d’un par jour. Après l’essai, votre tableau reste consultable."
+    "fr": "L’essai dure sept jours. Il comprend un premier avis sur votre site, une recherche de clients potentiels et un brouillon d’e-mail pour chacun. Selon la couverture de votre marché, vous pouvez aussi demander jusqu’à trois lectures du marché, à raison d’une par jour. Après l’essai, votre tableau reste consultable."
   },
   "whyWeReBuildingTraction": {
     "en": "Why we’re building Traction →",
@@ -97,7 +97,7 @@
   },
   "yourMailboxConnectedSoRepliesLandOnEach": {
     "en": "Your mailbox connected, so replies land on each person’s record. A market read each day you ask. Analytics on your own app. We’re happy to give you a quote for the level of integration you want.",
-    "fr": "Vous pouvez connecter votre messagerie pour retrouver les réponses dans la fiche de chaque contact, demander un point sur votre marché chaque jour et suivre les résultats de votre application. Nous préparons un devis selon les outils que vous souhaitez connecter."
+    "fr": "Vous pouvez connecter votre boîte mail pour retrouver les réponses dans la fiche de chaque contact, demander une lecture du marché chaque jour et suivre les statistiques de votre application. Nous préparons un devis selon les outils que vous souhaitez connecter."
   },
   "askForAQuote": {
     "en": "Ask for a quote →",
@@ -125,7 +125,7 @@
   },
   "chooseWhatSInTheWaySeeHow": {
     "en": "Choose what’s in the way. See how your Growth Manager connects the work, what comes back and where you decide.",
-    "fr": "Choisissez la difficulté que vous rencontrez. Vous verrez comment votre responsable de croissance s’y prend, ce qu’il vous remet et à quel moment vous intervenez."
+    "fr": "Choisissez la difficulté que vous rencontrez. Vous verrez comment votre Growth Manager s’y prend, ce qu’il vous remet et à quel moment vous intervenez."
   },
   "tractionAiWorkflows": {
     "en": "Traction AI workflows",
@@ -157,7 +157,7 @@
   },
   "iNeedCustomersResearchTakesAllMyTime": {
     "en": "I need customers. Research takes all my time.",
-    "fr": "« Il me faut des clients, mais la recherche prend tout mon temps. »"
+    "fr": "« Il me faut des clients, mais la recherche prend tout mon temps. »"
   },
   "findPeopleYourAppCouldHelp": {
     "en": "Find people your app could help.",
@@ -165,15 +165,15 @@
   },
   "yourGrowthManagerReadsYourAppResearchesRelevant": {
     "en": "Your Growth Manager reads your app, researches relevant businesses and prepares a first email for each. You can inspect the public evidence behind every suggested fit.",
-    "fr": "Votre responsable de croissance étudie votre application, recherche des entreprises et prépare un premier e-mail pour chacune. Vous pouvez consulter les sources publiques qui motivent chaque proposition."
+    "fr": "Votre Growth Manager étudie votre application, recherche des entreprises et prépare un premier e-mail pour chacune. Vous pouvez consulter les sources publiques qui motivent chaque proposition."
   },
   "tryAskingYourGrowthManager": {
     "en": "Try asking your Growth Manager",
-    "fr": "Une question à poser au responsable de croissance"
+    "fr": "Une question à poser au Growth Manager"
   },
   "findBusinessesWhoseOwnPagesSuggestTheyCould": {
     "en": "“Find businesses whose own pages suggest they could use our app.”",
-    "fr": "« Cherche des entreprises dont le site montre que notre application pourrait leur être utile. »"
+    "fr": "« Cherche des entreprises dont le site montre que notre application pourrait leur être utile. »"
   },
   "seeTheCustomerSearch": {
     "en": "See the customer search",
@@ -225,7 +225,7 @@
   },
   "iMLosingTrackOfWhoSaidWhat": {
     "en": "I’m losing track of who said what.",
-    "fr": "« Je perds le fil des échanges. »"
+    "fr": "« Je perds le fil des échanges. »"
   },
   "keepTheNextMoveBesideTheConversation": {
     "en": "Keep the next move beside the conversation.",
@@ -233,11 +233,11 @@
   },
   "approvedProspectsAndDraftsStayOnYourCrm": {
     "en": "Approved prospects and drafts stay on your CRM board. With your mailbox connected, replies land on the person’s record, keeping the context available for the next customer decision.",
-    "fr": "Les prospects retenus et leurs brouillons restent dans votre CRM. Une fois la messagerie connectée, les réponses rejoignent la fiche du contact. Vous retrouvez le contexte au moment de reprendre la conversation."
+    "fr": "Les prospects retenus et leurs brouillons restent dans votre CRM. Une fois la boîte mail connectée, les réponses rejoignent la fiche du contact. Vous retrouvez le contexte au moment de reprendre la conversation."
   },
   "showMeWhereEachCustomerConversationStands": {
     "en": "“Show me where each customer conversation stands.”",
-    "fr": "« Où en sont les échanges avec chaque client ? »"
+    "fr": "« Où en sont les échanges avec chaque client ? »"
   },
   "seeTheOutreachWorkflow": {
     "en": "See the outreach workflow",
@@ -269,7 +269,7 @@
   },
   "repliesOnThatRecordWithAConnectedMailbox": {
     "en": "Replies on that record with a connected mailbox",
-    "fr": "Les réponses dans cette même fiche, avec la messagerie connectée"
+    "fr": "Les réponses dans cette même fiche, avec la boîte mail connectée"
   },
   "keepControlOfTheRelationshipReviewTheDraft": {
     "en": "Keep control of the relationship: review the draft, decide what goes out and agree the next action.",
@@ -277,11 +277,11 @@
   },
   "mailboxConnectionAndAutomaticReplyCaptureAreSubscription": {
     "en": "Mailbox connection and automatic reply capture are subscription capabilities. The trial keeps drafts available for you to send.",
-    "fr": "La connexion de la messagerie et le suivi automatique des réponses font partie de l’abonnement. Pendant l’essai, les brouillons restent disponibles pour un envoi depuis votre messagerie."
+    "fr": "La connexion de la boîte mail et le suivi automatique des réponses font partie de l’abonnement. Pendant l’essai, les brouillons restent disponibles pour un envoi depuis votre messagerie."
   },
   "thereAreTenThingsICouldDoNext": {
     "en": "There are ten things I could do next.",
-    "fr": "« J’ai dix idées pour la suite. »"
+    "fr": "« J’ai dix idées pour la suite. »"
   },
   "giveYourTeamAGoalGetAPlan": {
     "en": "Give your team a goal. Get a plan you can judge.",
@@ -289,11 +289,11 @@
   },
   "tellYourGrowthManagerWhatYouWantAnd": {
     "en": "Tell your Growth Manager what you want and when. It proposes a plan for your date. As you report what happened, the next proposal uses the evidence already on your board.",
-    "fr": "Donnez votre objectif et votre échéance au responsable de croissance. Il propose un plan pour cette date. À mesure que vous lui indiquez ce qui s’est passé, il s’appuie sur les résultats de votre tableau pour préparer la suite."
+    "fr": "Donnez votre objectif et votre échéance au Growth Manager. Il propose un plan pour cette date. À mesure que vous lui indiquez ce qui s’est passé, il s’appuie sur les résultats de votre tableau pour préparer la suite."
   },
   "weWantMoreTrialsByTheEndOf": {
     "en": "“We want more trials by the end of the month. Propose a plan.”",
-    "fr": "« Nous voulons davantage d’essais d’ici la fin du mois. Propose un plan. »"
+    "fr": "« Nous voulons davantage d’essais d’ici la fin du mois. Propose un plan. »"
   },
   "watchAPlanTakeShape": {
     "en": "Watch a plan take shape",
@@ -305,7 +305,7 @@
   },
   "growthManager": {
     "en": "Growth Manager",
-    "fr": "Responsable de croissance"
+    "fr": "Growth Manager"
   },
   "proposedPlan": {
     "en": "Proposed plan",
@@ -333,11 +333,11 @@
   },
   "theRecordedWorkflowShowsTheGrowthManagerPreparing": {
     "en": "The recorded workflow shows the Growth Manager preparing a plan. Implementation and connections are agreed for your app.",
-    "fr": "La démonstration montre la préparation d’un plan par le responsable de croissance. Nous convenons avec vous de sa mise en œuvre et des outils à connecter."
+    "fr": "La démonstration montre la préparation d’un plan par le Growth Manager. Nous convenons avec vous de sa mise en œuvre et des outils à connecter."
   },
   "myMarketChangesWhileIMBusyBuilding": {
     "en": "My market changes while I’m busy building.",
-    "fr": "« Le marché évolue pendant que je développe mon produit. »"
+    "fr": "« Le marché évolue pendant que je développe mon produit. »"
   },
   "turnAMarketChangeIntoAUsefulDecision": {
     "en": "Turn a market change into a useful decision.",
@@ -345,15 +345,15 @@
   },
   "intelBringsYouRelevantChangesWithTheirSources": {
     "en": "Intel brings you relevant changes with their sources. Your Growth Manager proposes responses to those stories. Choose a move and it becomes an initiative on your board.",
-    "fr": "Intel repère les évolutions qui vous concernent et en donne les sources. Votre responsable de croissance propose des actions en réponse à ces nouvelles. L’action que vous choisissez devient une initiative dans votre tableau."
+    "fr": "Intel repère les évolutions qui vous concernent et en donne les sources. Votre Growth Manager propose des actions en réponse à ces nouvelles. L’action que vous choisissez devient une initiative dans votre tableau."
   },
   "whatChangedInOurMarketAndWhatShould": {
     "en": "“What changed in our market, and what should we do about it?”",
-    "fr": "« Qu’est-ce qui a changé sur notre marché et que pourrions-nous faire ? »"
+    "fr": "« Qu’est-ce qui a changé sur notre marché et que pourrions-nous faire ? »"
   },
   "seeTheMarketRead": {
     "en": "See the market read",
-    "fr": "Voir l’analyse du marché"
+    "fr": "Voir la lecture du marché"
   },
   "marketSource": {
     "en": "Market source",
@@ -389,11 +389,11 @@
   },
   "theTrialIncludesUpToThreeMarketReads": {
     "en": "The trial includes up to three market reads, one a day, when coverage is available. The subscription offers a fresh read each day you ask.",
-    "fr": "L’essai comprend jusqu’à trois points sur votre marché, un par jour, selon la couverture disponible. Avec l’abonnement, vous pouvez en demander un chaque jour."
+    "fr": "L’essai comprend jusqu’à trois lectures du marché, une par jour, selon la couverture disponible. Avec l’abonnement, vous pouvez en demander une chaque jour."
   },
   "thePlanLooksGoodWhatActuallyChanged": {
     "en": "The plan looks good. What actually changed?",
-    "fr": "« Le plan me convient. Qu’est-ce qui a changé pour les clients ? »"
+    "fr": "« Le plan me convient. Qu’est-ce qui a changé pour les clients ? »"
   },
   "carryAnAgreedMoveThroughToAChecked": {
     "en": "Carry an agreed move through to a checked result.",
@@ -401,11 +401,11 @@
   },
   "whenAMoveNeedsEngineeringScopedWorkCan": {
     "en": "When a move needs engineering, scoped work can pass from the Growth Manager to Builder. The delivered change and its checks return to the same board. Connected Analytics helps you compare results with the initiative.",
-    "fr": "Lorsqu’une initiative demande des travaux techniques, le responsable de croissance peut en confier une partie au responsable du développement. Le changement livré et ses vérifications reviennent sur le même tableau. Une fois le suivi statistique connecté, vous pouvez examiner l’évolution des résultats."
+    "fr": "Lorsqu’une initiative demande des travaux techniques, le Growth Manager peut en confier une partie au Builder. Le changement livré et ses vérifications reviennent sur le même tableau. Une fois les statistiques connectées, vous pouvez examiner l’évolution des résultats."
   },
   "improveOnboardingThenCheckWhetherMorePeopleReach": {
     "en": "“Improve onboarding, then check whether more people reach first value.”",
-    "fr": "« Améliore les premiers pas dans l’application, puis vérifie si davantage de personnes réussissent à s’en servir. »"
+    "fr": "« Améliore les premiers pas dans l’application, puis vérifie si davantage de personnes réussissent à s’en servir. »"
   },
   "inspectADeliveredChange": {
     "en": "Inspect a delivered change →",
@@ -417,7 +417,7 @@
   },
   "builder": {
     "en": "Builder",
-    "fr": "Responsable du développement"
+    "fr": "Builder"
   },
   "verifiedDelivery": {
     "en": "Verified delivery",
@@ -425,7 +425,7 @@
   },
   "analyticsNextMove": {
     "en": "Analytics + next move",
-    "fr": "Résultats et prochaine action"
+    "fr": "Statistiques et prochaine action"
   },
   "theRequestAndItsDeliveryRecord": {
     "en": "The request and its delivery record",
@@ -437,7 +437,7 @@
   },
   "resultsAlongsideTheInitiativeWhenAnalyticsIsConnected": {
     "en": "Results alongside the initiative when Analytics is connected",
-    "fr": "Les résultats associés à l’initiative lorsque le suivi statistique est connecté"
+    "fr": "Les résultats associés à l’initiative lorsque les statistiques sont connectées"
   },
   "judgeWhatTheWorkChangedForCustomersUse": {
     "en": "Judge what the work changed for customers. Use the evidence to continue, change direction or stop.",
@@ -445,7 +445,7 @@
   },
   "builderWorkNeedsAgreedScopeAnalyticsRequiresA": {
     "en": "Builder work needs agreed scope. Analytics requires a connected subscription. These are separate from the seven-day trial.",
-    "fr": "Les travaux techniques demandent un accord sur leur périmètre. Le suivi statistique nécessite un abonnement connecté. Ces deux prestations s’ajoutent à l’essai de sept jours."
+    "fr": "Le travail du Builder demande un périmètre convenu. Les statistiques demandent un abonnement connecté. Ni l’un ni l’autre ne fait partie de l’essai de sept jours."
   },
   "howToGetStarted": {
     "en": "How to get started",
@@ -497,15 +497,15 @@
   },
   "oneAppThatNeedsToMeetItsMarket": {
     "en": "One app that needs to meet its market?",
-    "fr": "Une application qui cherche son marché ?"
+    "fr": "Une application qui cherche son marché ?"
   },
   "everyWeekOnTopOfBuildingItSee": {
     "en": "Every week, on top of building it. See Traction in action on one of our apps, from its sign-up to its market.",
-    "fr": "Découvrez Traction sur l’une de nos applications, de l’inscription à la recherche de clients et au suivi du marché."
+    "fr": "Découvrez Traction sur une application de réservation fictive, du premier avis à la recherche de clients et au suivi du marché."
   },
   "recordedInTractionOneOfOurAppsRenamed": {
     "en": "Recorded in Traction · one of our apps, renamed Yourapp · businesses blurred",
-    "fr": "Enregistrement dans Traction, sur l’une de nos applications renommée Yourapp. Les entreprises sont masquées."
+    "fr": "Enregistré dans Traction · application de réservation fictive · entreprises et données d’exemple"
   },
   "allCapabilitiesAndWhatTheTrialIncludes": {
     "en": "All capabilities and what the trial includes",
@@ -525,7 +525,7 @@
   },
   "yourGrowthManagerReadsYourPublicPagesAnd": {
     "en": "Your Growth Manager reads your public pages and says what works, what’s in the way and the move to make first. Each finding links to the pages it came from, so you can check it. It also names your market and the audience your pages point to.",
-    "fr": "Votre responsable de croissance lit vos pages publiques et relève ce qui fonctionne, ce qui freine les clients et ce que vous pourriez faire en premier. Chaque observation renvoie à ses sources. Vous retrouvez aussi le marché et le public qui se dégagent de vos pages."
+    "fr": "Votre Growth Manager lit vos pages publiques et relève ce qui fonctionne, ce qui freine les clients et ce que vous pourriez faire en premier. Chaque observation renvoie à ses sources. Vous retrouvez aussi le marché et le public qui se dégagent de vos pages."
   },
   "inTheTrial": {
     "en": "In the trial",
@@ -541,7 +541,7 @@
   },
   "askYourGrowthManagerForProspectsOrFor": {
     "en": "Ask your Growth Manager for prospects or for investors. It reads their own pages and comes back with up to five, each with the public evidence that they may fit. A public page suggests a fit; only a reply confirms interest.",
-    "fr": "Demandez au responsable de croissance de chercher des prospects ou des investisseurs. Il consulte leurs sites et en retient jusqu’à cinq, avec les éléments publics qui justifient chaque choix. C’est leur réponse qui permet de connaître leur intérêt."
+    "fr": "Demandez au Growth Manager de chercher des prospects ou des investisseurs. Il consulte leurs sites et en retient jusqu’à cinq, avec les éléments publics qui justifient chaque choix. C’est leur réponse qui permet de connaître leur intérêt."
   },
   "yourFirstSearchUpToFiveProspectsOr": {
     "en": "Your first search: up to five prospects or investors.",
@@ -553,7 +553,7 @@
   },
   "aFirstEmailForEachSignedWithYour": {
     "en": "A first email for each, signed with your name, opening on a line from their own page. You read each one and decide. Approve them and they go to the CRM on your board with their drafts. Nothing leaves without your click.",
-    "fr": "Chaque brouillon porte votre signature et s’ouvre sur un élément tiré du site du destinataire. Vous le relisez et décidez de la suite. Les contacts approuvés et leurs brouillons rejoignent votre CRM. Vous décidez de chaque envoi."
+    "fr": "Chaque brouillon porte votre signature et s’ouvre sur un élément tiré du site du destinataire. Vous le relisez et décidez de la suite. Les prospects retenus et leurs brouillons rejoignent votre CRM. Vous décidez de chaque envoi."
   },
   "eachDraftOpensInYourOwnMailApp": {
     "en": "Each draft opens in your own mail app, or copies in one click. You send it yourself.",
@@ -565,7 +565,7 @@
   },
   "connectYourMailboxAndEachEmailLeavesFrom": {
     "en": "Connect your mailbox and each email leaves from your address, on your click. Replies land on that person’s record.",
-    "fr": "Une fois la messagerie connectée, vous déclenchez l’envoi depuis votre adresse. Les réponses rejoignent la fiche du contact."
+    "fr": "Une fois la boîte mail connectée, vous déclenchez l’envoi depuis votre adresse. Les réponses rejoignent la fiche du contact."
   },
   "afterDayOne": {
     "en": "After day one",
@@ -577,7 +577,7 @@
   },
   "tellYourGrowthManagerWhatYouWantWith": {
     "en": "Tell your Growth Manager what you want, with a date. It comes back with a plan to your date and waits for your yes. Tell it what happened, and it works out what comes next from what’s on your board.",
-    "fr": "Donnez au responsable de croissance votre objectif et une date. Il propose un plan et attend votre accord. Quand vous lui indiquez les résultats, il prépare la suite à partir des informations du tableau."
+    "fr": "Donnez au Growth Manager votre objectif et une date. Il propose un plan et attend votre accord. Quand vous lui indiquez les résultats, il prépare la suite à partir des informations du tableau."
   },
   "itKeepsUpWithYourMarket": {
     "en": "It keeps up with your market.",
@@ -585,15 +585,15 @@
   },
   "intelReadsAboutFifteenSourcesForTheMarket": {
     "en": "Intel reads about fifteen sources for the market your pages named and brings you what moved, with the outlets that carry it. Your Growth Manager then proposes up to three moves, each answering one story. Take one and it becomes an initiative on your board.",
-    "fr": "Intel consulte une quinzaine de sources sur le marché identifié à partir de vos pages. Il présente les évolutions et les publications qui en parlent. Votre responsable de croissance propose jusqu’à trois actions, chacune liée à une actualité. Celle que vous retenez devient une initiative sur le tableau."
+    "fr": "Intel consulte une quinzaine de sources sur le marché identifié à partir de vos pages. Il présente les évolutions et les publications qui en parlent. Votre Growth Manager propose jusqu’à trois actions, chacune liée à une actualité. Celle que vous retenez devient une initiative sur le tableau."
   },
   "upToThreeMarketReadsOneADay": {
     "en": "Up to three market reads, one a day, when we have coverage.",
-    "fr": "Jusqu’à trois points sur votre marché, un par jour selon la couverture disponible."
+    "fr": "Jusqu’à trois lectures du marché, une par jour selon la couverture disponible."
   },
   "aFreshReadEachDayYouAskFor": {
     "en": "A fresh read each day you ask for one.",
-    "fr": "Un nouveau point sur votre marché chaque jour où vous le demandez."
+    "fr": "Une nouvelle lecture du marché chaque jour où vous la demandez."
   },
   "results": {
     "en": "Results",
@@ -609,7 +609,7 @@
   },
   "analyticsOnYourOwnAppTheResultsOf": {
     "en": "Analytics on your own app: the results of your growth, set against each initiative. Running today on Traction’s own board.",
-    "fr": "Le suivi statistique relie les résultats de votre application à ses initiatives. Il fonctionne déjà sur le tableau de Traction."
+    "fr": "Les statistiques relient les résultats de votre application à ses initiatives. Elles fonctionnent déjà sur le tableau de Traction."
   },
   "thenTheNextMoveFromWhatYouLearned": {
     "en": "Then the next move, from what you learned.",
@@ -617,7 +617,7 @@
   },
   "needThisConnectedToTheToolsYourBusiness": {
     "en": "Need this connected to the tools your business already uses?",
-    "fr": "Besoin de relier ce travail aux outils que votre entreprise utilise déjà ?"
+    "fr": "Besoin de relier ce travail aux outils que votre entreprise utilise déjà ?"
   },
   "exploreCustomAiWorkflows": {
     "en": "Explore custom AI workflows →",
@@ -737,7 +737,7 @@
   },
   "scopeCostsOwnershipAndTermsAreAgreedBefore": {
     "en": "Scope, costs, ownership and terms are agreed before any work starts, and the conversation commits you to nothing.",
-    "fr": "Avant tout travail ensemble, nous convenons du périmètre, des coûts, des responsabilités et des conditions. Ce premier échange est sans engagement."
+    "fr": "Avant tout travail ensemble, nous convenons du périmètre, des coûts, de la propriété des livrables et des conditions. Ce premier échange est sans engagement."
   },
   "introduceYourApp": {
     "en": "Introduce your app.",

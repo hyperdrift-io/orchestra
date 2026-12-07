@@ -1,6 +1,6 @@
 {
   "opening": {
-    "title": "Qui pourrait utiliser cet outil de réservation ?",
+    "title": "Qui pourrait utiliser cet outil de réservation ?",
     "line": "Une démonstration de Traction sur une application fictive destinée aux artisans."
   },
   "chapters": [
@@ -57,6 +57,6 @@
     "end": "Un site d’exemple, trois pistes et un brouillon présenté dans cette démonstration",
     "yourPart": "Côté fondateur", "itsPart": "Côté Traction", "play": "Lire la vidéo", "pause": "Mettre en pause", "again": "Revoir la vidéo", "chapters": "Chapitres de la démonstration"
   },
-  "end": {"title": "Et sur votre site ?", "line": "Le premier avis commence avec l’adresse de votre application."},
+  "end": {"title": "Et sur votre site ?", "line": "Le premier avis commence avec l’adresse de votre application."},
   "close": 71
 }

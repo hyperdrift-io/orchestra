@@ -21,7 +21,7 @@ const en = {
 const fr: typeof en = {
   title: 'Contacter Hyperdrift',
   description: 'Échangez avec Hyperdrift au sujet de votre application, de vos clients ou d’un projet d’automatisation.',
-  heading: 'Comment pouvons-nous vous aider ?',
+  heading: 'Comment pouvons-nous vous aider ?',
   lede: 'Parlez-nous de votre application, des clients que vous souhaitez toucher ou du travail que vous aimeriez automatiser.',
   contact: 'Contacter Hyperdrift', close: 'Fermer', dialog: 'Nous contacter',
   paused: 'Les demandes sont suspendues dans cet aperçu.',
@@ -37,7 +37,7 @@ const fr: typeof en = {
   from: 'Depuis', context: 'La page d’origine sera jointe au message.',
   workflow: (example: string) => {
     const names: Record<string, string> = {pipeline: 'suivi commercial', crm: 'échanges clients', delivery: 'livraison', market: 'veille', learning: 'apprentissage'};
-    return `Votre message concerne le processus « ${names[example]} ».`;
+    return `Votre message concerne le processus « ${names[example]} ».`;
   },
 };
 

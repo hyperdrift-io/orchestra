@@ -1,5 +1,5 @@
 import Script from 'next/script';
-import {tractionShareImage} from '@/lib/share-metadata';
+import {frenchTractionShareImage} from '@/lib/share-metadata';
 import {pageMetadata} from '@/lib/site-metadata';
 import {tractionHtml} from './render';
 import {frenchHref,panels,type Language,type Panel} from './routes';
@@ -17,7 +17,7 @@ export function tractionMetadata(panel:Panel,lang:Language) {
   const [title,description]=metadataCopy[panel][lang];
   const base=pageMetadata(title,description,path);
   if(lang!=='fr') return {...base,alternates:{canonical:path,languages:{en,fr}},openGraph:{...base.openGraph,locale:'en_GB'}};
-  const image={...tractionShareImage,alt:'Logo de Traction. Une voile dessine la lettre T à côté du nom de l’application.'};
+  const image=frenchTractionShareImage;
   return {
     ...base,alternates:{canonical:path,languages:{en,fr}},
     openGraph:{...base.openGraph,locale:'fr_FR',images:[image]},
@@ -29,6 +29,6 @@ export function TractionPage({panel,lang}: {panel:Panel;lang:Language}) {
     <link rel="stylesheet" href="/assets/traction-page.css?v=10"/>
     <div dangerouslySetInnerHTML={{__html:tractionHtml(panel,lang)}}/>
     <Script src="/assets/traction-page.js?v=9" strategy="afterInteractive"/>
-    <Script src="/assets/traction-site-read.js?v=2" strategy="afterInteractive"/>
+    <Script src="/assets/traction-site-read.js?v=4" strategy="afterInteractive"/>
   </>;
 }
