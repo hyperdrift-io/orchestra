@@ -21,11 +21,11 @@
   },
   "growYourAppWithATeamBehindYou": {
     "en": "Grow your app with a team behind you.",
-    "fr": "Faites grandir votre application avec une équipe à vos côtés."
+    "fr": "Faites décoller votre application, avec une équipe à vos côtés."
   },
   "youBuiltAnAppThatWorksTractionGives": {
     "en": "You built an app that works. Traction gives it the team to take it to its market: an AI Growth Manager runs the work, you lead, and nothing goes out without your yes.",
-    "fr": "Votre application fonctionne. Avec Traction, une équipe se consacre à trouver son marché. Un Growth Manager IA coordonne le travail. Vous gardez la main et validez chaque envoi."
+    "fr": "Votre application fonctionne. Traction lui donne une équipe pour trouver son marché : un Growth Manager IA coordonne le travail, vous gardez la main et validez chaque envoi."
   },
   "howToGetStartedWithTraction": {
     "en": "How to get started with Traction",
@@ -81,7 +81,7 @@
   },
   "freeForSevenDaysNoPaymentDetailsNo": {
     "en": "Free for seven days. No payment details, no commitment.",
-    "fr": "Sept jours d’essai, sans carte bancaire ni engagement."
+    "fr": "Essai de sept jours, sans carte bancaire ni engagement."
   },
   "whatYouGetInTheTrial": {
     "en": "What you get in the trial",
@@ -113,7 +113,7 @@
   },
   "weCanDoTheCustomerResearchAndOutreach": {
     "en": "We can do the customer research and outreach with you. We’ll start with the people you want to reach and agree who does what.",
-    "fr": "Nous pouvons rechercher et contacter des clients avec vous. Nous commençons par les personnes que vous souhaitez atteindre et convenons ensemble de la répartition du travail."
+    "fr": "Nous pouvons prospecter avec vous. Nous partons des personnes que vous voulez toucher et convenons ensemble de qui fait quoi."
   },
   "exploreThePartnership": {
     "en": "Explore the partnership →",
@@ -285,7 +285,7 @@
   },
   "thereAreTenThingsICouldDoNext": {
     "en": "There are ten things I could do next.",
-    "fr": "« J’ai dix idées pour la suite. »"
+    "fr": "« J’ai dix pistes et je ne sais pas par laquelle commencer. »"
   },
   "giveYourTeamAGoalGetAPlan": {
     "en": "Give your team a goal. Get a plan you can judge.",
@@ -333,7 +333,7 @@
   },
   "acceptThePlanChangeItOrAskFor": {
     "en": "Accept the plan, change it or ask for more evidence. A proposal waits for your yes.",
-    "fr": "Vous pouvez accepter le plan, le modifier ou demander davantage d’éléments. C’est vous qui donnez votre accord."
+    "fr": "Vous pouvez accepter le plan, le modifier ou demander davantage d’éléments. Chaque proposition attend votre accord."
   },
   "theRecordedWorkflowShowsTheGrowthManagerPreparing": {
     "en": "The recorded workflow shows the Growth Manager preparing a plan. Implementation and connections are agreed for your app.",
@@ -445,7 +445,7 @@
   },
   "judgeWhatTheWorkChangedForCustomersUse": {
     "en": "Judge what the work changed for customers. Use the evidence to continue, change direction or stop.",
-    "fr": "Regardez ce qui a changé pour les clients. Ces éléments vous aident à poursuivre, à changer de direction ou à arrêter."
+    "fr": "Évaluez ce que le travail a changé pour les clients, puis décidez de poursuivre, de changer de cap ou d’arrêter."
   },
   "builderWorkNeedsAgreedScopeAnalyticsRequiresA": {
     "en": "Builder work needs agreed scope. Analytics requires a connected subscription. These are separate from the seven-day trial.",
@@ -461,7 +461,7 @@
   },
   "seeHowTractionReviewsAnAppFindsPotential": {
     "en": "See how Traction reviews an app, finds potential customers and drafts a first email for each. The founder chooses who to contact.",
-    "fr": "Voyez comment Traction découvre une application, trouve des clients potentiels et prépare un premier e-mail pour chacun. La personne qui dirige l’application choisit qui contacter."
+    "fr": "Voyez comment Traction analyse une application, trouve des clients potentiels et prépare un premier e-mail pour chacun. Le fondateur choisit qui contacter."
   },
   "watchTheOutreachWalkthrough": {
     "en": "Watch the outreach walkthrough",
@@ -541,7 +541,7 @@
   },
   "itFindsPeopleYourAppCouldHelp": {
     "en": "It finds people your app could help.",
-    "fr": "Des pistes de clients à partir de leurs besoins."
+    "fr": "Des personnes que votre application pourrait aider."
   },
   "askYourGrowthManagerForProspectsOrFor": {
     "en": "Ask your Growth Manager for prospects or for investors. It reads their own pages and comes back with up to five, each with the public evidence that they may fit. A public page suggests a fit; only a reply confirms interest.",
@@ -613,7 +613,7 @@
   },
   "analyticsOnYourOwnAppTheResultsOf": {
     "en": "Analytics on your own app: the results of your growth, set against each initiative. Running today on Traction’s own board.",
-    "fr": "Les statistiques relient les résultats de votre application à ses initiatives. Elles fonctionnent déjà sur le tableau de Traction."
+    "fr": "Les statistiques relient les résultats de votre application à ses initiatives. Nous les utilisons déjà sur le tableau de Traction lui-même."
   },
   "thenTheNextMoveFromWhatYouLearned": {
     "en": "Then the next move, from what you learned.",
@@ -641,7 +641,7 @@
   },
   "tractionGivesYourAppAGrowthTeamThe": {
     "en": "Traction gives your app a growth team. The Partnership adds ours: people who work in strategy, customer relationships and AI engineering, beside you on your board.",
-    "fr": "Traction donne à votre application une équipe pour trouver ses clients. Avec le partenariat, notre équipe de stratégie, de relation client et d’ingénierie IA vous rejoint directement sur votre tableau."
+    "fr": "Traction donne à votre application une équipe pour trouver ses clients. Le partenariat y ajoute la nôtre : des spécialistes de la stratégie, de la relation client et de l’ingénierie IA travaillent avec vous sur votre tableau."
   },
   "whatWeDoTogether": {
     "en": "What we do together.",
@@ -653,11 +653,11 @@
   },
   "oneCustomerOpportunityAtATimePickedFrom": {
     "en": "One customer opportunity at a time, picked from the evidence on your board. We agree how to judge it and who does what before we start.",
-    "fr": "Nous choisissons une occasion à la fois à partir des éléments du tableau. Avant de commencer, nous convenons de la façon d’évaluer le résultat et de la répartition du travail."
+    "fr": "Nous choisissons une piste à la fois, d’après les éléments de votre tableau. Avant de commencer, nous convenons de la façon d’évaluer le résultat et de la répartition du travail."
   },
   "doTheWork": {
     "en": "Do the work.",
-    "fr": "Faire le travail."
+    "fr": "Passer à l’action."
   },
   "researchOutreachAndCustomerConversationsDoneWithYou": {
     "en": "Research, outreach and customer conversations, done with you. Engineering when a move needs your product to change.",
@@ -745,7 +745,7 @@
   },
   "scopeCostsOwnershipAndTermsAreAgreedBefore": {
     "en": "We agree scope, costs, who is responsible for what and terms before any work starts. The conversation commits you to nothing.",
-    "fr": "Avant tout travail ensemble, nous convenons du périmètre, des coûts, de la propriété des livrables et des conditions. Ce premier échange est sans engagement."
+    "fr": "Nous convenons du périmètre, des coûts, des responsabilités de chacun et des conditions avant tout travail. Ce premier échange est sans engagement."
   },
   "introduceYourApp": {
     "en": "Introduce your app.",
