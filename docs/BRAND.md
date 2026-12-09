@@ -1,0 +1,3 @@
+# Brand and art
+
+The display face is Bricolage Grotesque (founder's choice, 11 November 2026), with IBM Plex Sans and Mono; files, hashes and licences in `public/fonts`. It has no italic: colour carries display emphasis. Decorative art is WebGL `MeshArtwork` over inline SVG fallbacks, no bitmap brand art; behaviour contract in `docs/editorial/ARTICLE-STANDARD.md`. The public rebrand uses `public/assets/hyperdrift-logo.svg` and `src/app/icon.svg`. Existing Mesh Aperture assets remain for historical illustrations. The wordmark stays live text. Pages with their own Open Graph object include `brandShareImage` from `src/lib/share-metadata.ts`. Real recordings and screenshots stay separate from editorial art. In development, `?mesh=fallback` exercises the fallback path.
