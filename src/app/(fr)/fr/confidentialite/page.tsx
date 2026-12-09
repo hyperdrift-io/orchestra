@@ -1,7 +1,7 @@
 import {frenchTractionShareImage} from '@/lib/share-metadata';
 import {pageMetadata} from '@/lib/site-metadata';
 
-const base = pageMetadata('Confidentialité','Données utilisées par Hyperdrift pour son site, les invitations à découvrir Traction et les demandes de contact.','/fr/confidentialite');
+const base = pageMetadata('Confidentialité','Ce site fonctionne sans cookies. Les pages vues sont comptées à chaque chargement avec PostHog, hébergé dans l’Union européenne. Aucune session n’est enregistrée.','/fr/confidentialite');
 
 export const metadata = {
   ...base,
@@ -10,21 +10,16 @@ export const metadata = {
   twitter: {...base.twitter, images: [frenchTractionShareImage]},
 };
 
+/** A straight translation of /privacy: each sentence states the same verified flow, nothing added or removed. */
 export default function Page() {
   return <main className="pilot-fr pilot-privacy">
     <h1>Confidentialité</h1>
-    <h2>Une invitation à découvrir Traction</h2>
-    <p>Pour ce pilote, nous écrivons à l’adresse de contact générale publiée sur le site de chaque entreprise. Le message nomme la personne à qui il est destiné. Nous utilisons des informations publiques sur son rôle et son produit pour déterminer si Traction pourrait lui être utile. Notre prospection repose sur cet intérêt légitime.</p>
-    <p>Hyperdrift garde dans Traction les noms, les fonctions, les adresses de contact, leurs sources et le suivi des échanges. Traction est hébergé par Hostinger à Manchester, au Royaume-Uni. La Commission européenne a reconnu l’adéquation de la protection des données au Royaume-Uni.</p>
-    <p>Nous utilisons OpenAI pour nous aider à préparer les invitations. Notre messagerie professionnelle passe par Hostinger Mail, qui indique héberger les boîtes et leurs sauvegardes en France et en Allemagne. <a href="https://www.hostinger.com/support/hostinger-mail-data-location-backups-and-subprocessors/">Hébergement et sous-traitants de la messagerie</a>.</p>
-    <p>Chaque destinataire reçoit le même lien vers Traction. Ce lien ne contient aucun identifiant personnel. Les e-mails du pilote ne contiennent pas de pixel de suivi.</p>
-    <p>Une réponse à l’e-mail suffit pour refuser tout nouveau message. Nous conservons cette opposition pour la respecter. Pour connaître la source de vos coordonnées, exercer vos droits d’accès, de rectification, de limitation ou d’effacement, ou vous opposer à leur utilisation, écrivez à <a href="mailto:privacy@hyperdrift.io">privacy@hyperdrift.io</a>. Vous pouvez aussi <a href="https://www.cnil.fr/fr/plaintes">adresser une réclamation à la CNIL</a>.</p>
-    <h2>Sur ce site</h2>
-    <p>L’adresse du site saisie sur la page Traction sert à lire ses pages publiques et à préparer le premier avis demandé. L’événement qui comptabilise cette demande ne contient pas cette adresse.</p>
-    <p>Ce site fonctionne sans cookies. Les pages vues sont comptées avec PostHog, hébergé dans l’Union européenne. Les sessions ne sont pas enregistrées en vidéo.</p>
-    <p>Pendant la visite, l’onglet conserve un identifiant aléatoire et l’origine de la visite pour regrouper les pages consultées et retrouver l’origine d’une demande. Ces données sont effacées à la fermeture de l’onglet.</p>
-    <p>Un lien vers ce site depuis un tableau Traction peut contenir le nom de l’application pour rattacher la demande au bon tableau. Lorsqu’une personne nous écrit via le formulaire, son nom, son adresse et son message arrivent dans la boîte de Yann. Une copie reste sur notre serveur pour le suivi. La réception d’un message est enregistrée dans les événements du site.</p>
-    <h2>Responsable du traitement</h2>
-    <p>Hyperdrift Limited, société n° 16638188, 4 Rope Street, Londres SE16 7TE, Royaume-Uni. Pour toute question sur vos données, écrivez à <a href="mailto:privacy@hyperdrift.io">privacy@hyperdrift.io</a>.</p>
+    <p>Ce site fonctionne sans cookies. Les pages vues sont comptées à chaque chargement avec PostHog, hébergé dans l’Union européenne. Aucune session n’est enregistrée.</p>
+    <p>Tant que l’onglet reste ouvert, le site conserve un jeton aléatoire et mémorise le lien de campagne ou la page Hyperdrift à l’origine de la visite, pour que les pages lues comptent comme une seule visite et qu’une demande puisse indiquer d’où elle vient. Les deux sont conservés dans le stockage de session et disparaissent à la fermeture de l’onglet ; rien ne relie une visite à la suivante.</p>
+    <p>Une invitation personnelle que nous envoyons par e-mail porte une référence qui ne contient aucun nom. La visite, et le lancement de Traction depuis la page de l’invitation, sont rattachés à cette référence pour que nous sachions si l’invitation a été utile.</p>
+    <p>Un lien depuis un tableau Traction vers ce site transmet le nom de l’application sur Traction et rien d’autre, pour que nous sachions de quel tableau vient la demande. Ce nom accompagne la visite et tout message envoyé depuis celle-ci.</p>
+    <p>Quand une personne nous écrit, son nom, son adresse e-mail et son message arrivent dans la boîte mail de Yann pour que nous puissions répondre. Une copie de sa demande reste sur notre serveur pour en assurer le suivi, et la réception d’un message est enregistrée avec les autres événements du site.</p>
+    <p>Hyperdrift Limited, société n° 16638188, 4 Rope Street, London SE16 7TE, est le responsable du traitement. Les questions sur les données personnelles s’adressent à <a href="mailto:privacy@hyperdrift.io">privacy@hyperdrift.io</a>.</p>
+    <p>Un problème de sécurité à signaler ? L’adresse est <a href="mailto:security@hyperdrift.io">security@hyperdrift.io</a>. Les informations qu’attendent les chercheurs se trouvent dans <a href="/.well-known/security.txt">/.well-known/security.txt</a>.</p>
   </main>;
 }
