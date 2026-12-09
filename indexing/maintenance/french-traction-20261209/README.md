@@ -1,0 +1,11 @@
+# French Traction pages — 9 December 2026
+
+The same 20 already-public articles remain classified as existing_public. No readiness receipt was added and no new content was approved.
+
+Installed source: `cc92a8e59bb7101ae7dbddbc0446fc1801e1dfce`. French candidate: `25512a620d7038ad27851a148cdccd8525c1b55d`. The French pages changed 47 shared rendering files (the `/fr` routes, the Traction page renderer and its messages, the language link, metadata and the enquiry form), and the shared fingerprint covers every one of them. All article text, catalogue metadata and referenced assets are byte-identical. [Source comparison](source-preservation.json).
+
+A local production-mode Next build with ARTICLE_PREVIEW=true was served on loopback and compared with the public pages using the unchanged HD growth.indexer public_fingerprint implementation. All 20 responses returned HTTP 200. Every article differs in one field only: the site-wide WebSite JSON-LD now declares `inLanguage` as `["en-GB","fr-FR"]` instead of `"en-GB"`, because the site now has French pages. With that one value set back, all 20 semantic fingerprints match the public responses exactly. Titles, canonicals, page language, article text, headings, links, images, meta tags and every other JSON-LD document are identical. [Rendered comparison](render-preservation.json). The preview artifact still fails production verification and will not be released.
+
+The baseline keeps its original observations, evidence and source revisions. A dated maintenance entry records this change, the prior template fingerprint and the one rendered difference. The ready registry remains empty. Previous baseline SHA-256: `c3b40832d80b84bcd0906c5e97f0c258979bb6f1f4439ff6a74992c01ee16861`. Amended baseline SHA-256: `e95e1fa7374ec9789d89e92f81965bbd2c4a4cc1d492a75c3da1b2fe6ce90aee`. The validator's trusted baseline constant and infra's pinned validator digest change together before activation.
+
+Yann approved releasing the French Traction pages on 7 December 2026 ("Yes, release"). After activation, the release check reads the new live source and the 20 public pages again. This preserves earlier publication; it does not establish editorial quality, search-engine indexing or customer outcomes.

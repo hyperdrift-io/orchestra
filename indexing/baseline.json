@@ -21,7 +21,7 @@
     {
       "url": "https://hyperdrift.io/articles/delegation-with-boundaries",
       "content_sha256": "fff7060ae4c5c25a78e66a4a85c3a626560c421d35adae04dbca206a88e87ad4",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:39.138945+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -39,12 +39,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/evidence-that-starts-work",
       "content_sha256": "c1706f0d42527e43d571732dd3030208b3a54ffb81614c4346cbc793880b517d",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:39.742942+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -62,12 +62,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/lakebase-vs-document-databases",
       "content_sha256": "57ee561c378eea9afb2b507cbccaaa6b7bfc479716188e6d2d05167e0a4187f5",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:40.242760+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -85,12 +85,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse",
       "content_sha256": "e346585b04d4395c9f5935641cbd008d8bb78c6afbcc3ca49f082414bd7d000d",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:40.768535+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -108,12 +108,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/the-first-officer",
       "content_sha256": "f25906bfe7082ad8e923752e6d03b811a4d8181bcf36b3d447d659c481e2b57f",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:41.345159+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -131,12 +131,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/is-ui-holding-us-back",
       "content_sha256": "62f74985bb80909aa492b80d4e15c7352c4659efbfa5b3afc91047267bccdd1f",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:42.297591+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -154,12 +154,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish",
       "content_sha256": "141b52755003789a3ae6b91930cdfa222612de29c1841135ab089c6903d1ee62",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:42.826566+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -179,12 +179,12 @@
           ]
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page",
       "content_sha256": "5c7ab3a5238987d8602bd8481adb1cb6e620826c0c5393ba44c76947a10a18b6",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:43.419356+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -202,12 +202,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/hands-free-app-control",
       "content_sha256": "08f95a9b0f10b9986d05e5b396c782239ae1df110e5ede7e08366db69971ec7f",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:44.230356+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -225,12 +225,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/voice-through-mcp",
       "content_sha256": "a063525a3c6c01f298e80cb9af8bb86b68b793bc0e20cb1755a21fdad94e95db",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:44.784635+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -248,12 +248,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/future-ui-keep-your-place",
       "content_sha256": "a326aafc02d493d3f40928a65d63d706f1e369d0848b76c1653f8639b251dfdc",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:45.313209+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -271,12 +271,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/production-led-security-maintenance",
       "content_sha256": "26066604c114c3727dee8ddfeb4485eb20843f9f2c8e02fb459c97d32a1a4aa1",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:45.849273+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -294,12 +294,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/app-operations-after-launch",
       "content_sha256": "6179bf7b22457a9347c30b638a1177ebb425aec80594af5756c09ba70e781b72",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:46.402751+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -317,12 +317,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action",
       "content_sha256": "0e2102721be442e3190a0584e5920662f301749bd3be30c11b728281a98913e4",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:46.890308+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -340,12 +340,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/dspy-reasoning-continuity",
       "content_sha256": "18fe4d1703895362cb265ebc8dbbaba87d0c3c7cd53f9f75402609752c897071",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:47.410152+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -363,12 +363,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id",
       "content_sha256": "6b433a40e0900a4264dbda6283fac9962a205979b2370e5830443415234f2bc5",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:48.034091+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -386,12 +386,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance",
       "content_sha256": "8d3325f55020e96296d0fa99612912eea7aa0e5754b99e8a45835d754ee4db55",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:48.533513+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -409,12 +409,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/alignment-before-rules",
       "content_sha256": "d385916e1360b21b340787479c12e81bf2341624d696f90e5000a3d0c3bb0faa",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:49.053234+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -432,12 +432,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
       "content_sha256": "996b81b6f35453d8f98a8e92fb12779a12b04c2b1a1b5634247be6f5e0bdf0c8",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:49.543594+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -455,12 +455,12 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     },
     {
       "url": "https://hyperdrift.io/articles/too-much-eval-is-evil",
       "content_sha256": "1e0b579ba521f22cf1d34dd5925a85e75c455fb3d583c9071daa6dd984a0e079",
-      "template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
       "observed_at": "2026-12-03T00:26:50.040067+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -478,7 +478,7 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "security-20261205"
+      "maintenance_id": "french-traction-20261209"
     }
   ],
   "maintenance": [
@@ -510,6 +510,271 @@
       "article_count": 20,
       "semantic_fingerprints_equal": true,
       "render_normalisations": []
+    },
+    {
+      "id": "french-traction-20261209",
+      "observed_at": "2026-12-09T08:42:21.637461+00:00",
+      "purpose": "Preserve the same 20 existing public articles through the release of the French Traction pages; no readiness review or new publication approval.",
+      "authority": "Yann approved releasing the French Traction pages (\"Yes, release\", 7 December 2026, about 20:34 UTC); recorded in Traction docs/HANDOFF.md.",
+      "installed_source_revision": "cc92a8e59bb7101ae7dbddbc0446fc1801e1dfce",
+      "candidate_source_revision": "25512a620d7038ad27851a148cdccd8525c1b55d",
+      "previous_baseline_sha256": "c3b40832d80b84bcd0906c5e97f0c258979bb6f1f4439ff6a74992c01ee16861",
+      "previous_template_sha256": "5380d6ed5bf989aeb14cebd0a1d3629c5201df0e9e20d38c5f8b5425bededee5",
+      "template_sha256": "dc64675eec74b6e34e4045ca4bdc59628f751fea8e5021029f109549c8c03274",
+      "source_evidence": "indexing/maintenance/french-traction-20261209/source-preservation.json",
+      "render_evidence": "indexing/maintenance/french-traction-20261209/render-preservation.json",
+      "report": "indexing/maintenance/french-traction-20261209/README.md",
+      "template_delta": [
+        {
+          "path": "src/app/(embed)/explore/page.tsx",
+          "before": "e6f9d21e8109e413bb9f7292a8b8adfe0a845612618f2432465ee4c79c03de7b",
+          "after": "2418ba953559390c3668c8a488d875a753a93ba6a8d55290d3210bd3dedfac3d"
+        },
+        {
+          "path": "src/app/(embed-fr)/fr/explore/page.tsx",
+          "before": null,
+          "after": "e541f6f57c596cdef971b3d690b4f3107dc038cd7c47012f17ae6219b050f95f"
+        },
+        {
+          "path": "src/app/(embed-fr)/layout.tsx",
+          "before": null,
+          "after": "9b7c72a6668ac383aedf08907bf918a7a981202dcd6b9ff148a07e0985d7abb0"
+        },
+        {
+          "path": "src/app/(fr)/fr/[[...missing]]/page.tsx",
+          "before": null,
+          "after": "b414a7ee3d8510b001ceb369180500f95d5a4c69567332d41cec7d6693da549a"
+        },
+        {
+          "path": "src/app/(fr)/fr/confidentialite/page.tsx",
+          "before": null,
+          "after": "feab163352eed16de3dea23a24f4ef4b25b154aa3edf08cfabb3981f1aa0625a"
+        },
+        {
+          "path": "src/app/(fr)/fr/contact/page.tsx",
+          "before": null,
+          "after": "9ada089dcf2d93390db3a205ccff059326ec81d3e79923eebebae3aa8378fbca"
+        },
+        {
+          "path": "src/app/(fr)/fr/french-pages.test.ts",
+          "before": null,
+          "after": "37c579572f3ecf6916edefa005ab6acbacd732b3ffc259f3b0b69af00a3ea243"
+        },
+        {
+          "path": "src/app/(fr)/fr/not-found.tsx",
+          "before": null,
+          "after": "8d5310667d63f2cedfe49ec307cf2348a9f2abd6268cc2018e0415bc5b052aea"
+        },
+        {
+          "path": "src/app/(fr)/fr/os/page.tsx",
+          "before": null,
+          "after": "45fd13f531b27ec9d66007a2451b0289412910ea287bca25f59dba3d4ea7cc42"
+        },
+        {
+          "path": "src/app/(fr)/fr/traction/how-it-works/page.tsx",
+          "before": null,
+          "after": "b16205f263e2cf724294706a23912a9a430eea35159a4c7b9ec333d8f22a7e8f"
+        },
+        {
+          "path": "src/app/(fr)/fr/traction/page.tsx",
+          "before": null,
+          "after": "ace8278a38a05cd5424d606eaac7328853e87540c208035a9a5c6f06145f21b8"
+        },
+        {
+          "path": "src/app/(fr)/fr/traction/partnership/page.tsx",
+          "before": null,
+          "after": "2026324ca9ed0db9989591d620668d3b688e70c8eeb90fe10fa3418d45440f0f"
+        },
+        {
+          "path": "src/app/(fr)/layout.tsx",
+          "before": null,
+          "after": "32a7e6684091acf236f70352db65328ffa63607af8b62cfce45645ffa123e201"
+        },
+        {
+          "path": "src/app/(fr)/pilot.css",
+          "before": null,
+          "after": "e598e00a208900227f110598ad1136cc2b390af0c380b3d145f0e4c807afe212"
+        },
+        {
+          "path": "src/app/(reading)/contact/page.tsx",
+          "before": "e530936a59fd1f135a2c3b65c61bfc5544ed1bb77d370c13518fffe73b3f2a0d",
+          "after": "91d9ae9d38035b6a3bdc6ae661d435aaf5edeaf21bb908ce02e85a2ccde4f2ea"
+        },
+        {
+          "path": "src/app/(reading)/privacy/page.tsx",
+          "before": "b3c4aca2566b1f78e3205b4975ab164fd3219cdcaf7ee0a36fe54c89ad5e896c",
+          "after": "87bec1de773b545fd5eac1d7855ad02a46a3d52df8116bcab57a227953220ab5"
+        },
+        {
+          "path": "src/app/(site)/os/page.tsx",
+          "before": "d0d1ffeb9e2fa8c9c67258c2b2b20e1fc0e56535ac5b86efad46d7b48b4d515c",
+          "after": "be875493f5b55bde3e37ec61fad03421743eceb5a229b1e93eff470aacf5b5b9"
+        },
+        {
+          "path": "src/app/(site)/traction/how-it-works/page.tsx",
+          "before": "185e1149a35a290817da9a80af1c530cd63734bd878fc46cf68bd325fbf4a136",
+          "after": "95ccbd63283d7bb4ddd00ec695ecafadfdf87c7c2bac3d38cec3ccd95300f205"
+        },
+        {
+          "path": "src/app/(site)/traction/page.tsx",
+          "before": "010456f4fb3ed0bcdfd9a3e3b5ba080238297c14b71fec1e04dbd00db171aba7",
+          "after": "0140af88deabb1b8d2ee17dc560c450fc6cdab3e7d33c0ab846cd0ce09a364dc"
+        },
+        {
+          "path": "src/app/(site)/traction/partnership/page.tsx",
+          "before": "60fa1b4161bc407be03c151f4d56ba104893ffc63c23ec4cacf5f94483567bfc",
+          "after": "db9f23c97089bd0f63cc39e1aeae834ca3774e57abec6cf45bc0935298b3fe75"
+        },
+        {
+          "path": "src/app/api/traction/site-read/route.ts",
+          "before": "7ca975f57689fbdf61ec1232f661f0948b8e046c6a41105d098c462506622115",
+          "after": "68623298b5a22c13b31ccd23390c211514bbe8be1ca2ceb03d46447fb88bc462"
+        },
+        {
+          "path": "src/app/sitemap.ts",
+          "before": "71c36264a340b95e4750444ef5f34d4cf90a1979759b8bba2991ca3975390fd1",
+          "after": "b4c425cf3f461dec6eba04250e8fbf5a28cf0e303c865fc3cf259a8917977d20"
+        },
+        {
+          "path": "src/components/ContactPage.tsx",
+          "before": null,
+          "after": "bea96bceee09d02cfabf147642fad4062c54908fa490f61b4e56325662118bad"
+        },
+        {
+          "path": "src/components/EnquiryDialog.tsx",
+          "before": "a38d6d5f015be7595263373328e31047fa82a4b1ad4e2e06ae0c931c21363734",
+          "after": "24f3e6a7237409afc3aa3e3fc9d51a3049c554d2762498ae6251216de3b37ddf"
+        },
+        {
+          "path": "src/components/EnquiryForm.tsx",
+          "before": "9496e07547bcdc96007bf4d1e7d79e11aa8d0651bde568c034945912803acc50",
+          "after": "7d476cb3f8022a74474cc653afa23c24c8f0f5408688f373e82950f3a9820b72"
+        },
+        {
+          "path": "src/data/enquiry-copy.ts",
+          "before": null,
+          "after": "033eb2d85d9bf896ad0d29dc3e65ecd44e41c45a64e4943cb75dbec525aba62e"
+        },
+        {
+          "path": "src/data/traction-offer.test.ts",
+          "before": "e32561d8a9a610c8b47ff3ce53cf1b83564d2fd99365ff8237374b7c55206a68",
+          "after": "6b2a976ffa598532420dcb25435846f8fa08aa2fbbec7118a602e40107924819"
+        },
+        {
+          "path": "src/lib/analytics-clean.ts",
+          "before": "422eff7610cb958640f88aacb5f4eb9dab307e4bd480f01e763a5e5f77741a92",
+          "after": "c182d512a6d9e4e40a7cc1cfc0d43542e7ef21a086b86099030c9e800f6865bb"
+        },
+        {
+          "path": "src/lib/share-metadata.ts",
+          "before": "83a96c09b96a4255dd9cef659b44451341f410c283caa274f1575127c8871a93",
+          "after": "d50853818024e856d847a2228d0f23b707931c3a777fd6dbe6bbbd1ae3d35c8f"
+        },
+        {
+          "path": "src/lib/traction-read.test.ts",
+          "before": "ff9cc405f9d0106a611c426f1053c3fe8356de40e505c9e52868ca49a51824a8",
+          "after": "172ffe26997c9cd1cdfcd6d265c9416c7df1bf97bca7818c7473bd635a015b08"
+        },
+        {
+          "path": "src/lib/traction-read.ts",
+          "before": "2149ecd20f4640fa0016a4c7f1bccbe6339b8d48ddba04469e62f8e237741abe",
+          "after": "7161ba7fe5679c8dff78ab4bda5f87434d6e9a814f0e9bdf50e6a5bd28b1304e"
+        },
+        {
+          "path": "src/lib/use-enquiry.ts",
+          "before": "da2e530c35314587891c596f799fa356a20afda0eb547c47bee47d9ec0b9f2f0",
+          "after": "e67d2a584fe611cc868eff183de5517d192de639c517d07f6df0f64483ddf240"
+        },
+        {
+          "path": "src/site/Chrome.tsx",
+          "before": "a6197b0e3658167257c0e11c9b3b7632a9a83eefa9d211541477803d402293a1",
+          "after": "1705bc29fc68ba2b794a839b9c2e1c29ddae1a407b3548405188dc7f17ec2225"
+        },
+        {
+          "path": "src/site/LanguageLink.tsx",
+          "before": null,
+          "after": "6a9629faa164361dd9684083670e4f35650e485c16b4656e8949853fbcf27f73"
+        },
+        {
+          "path": "src/site/metadata.ts",
+          "before": "04e02025a5683ba8fd3fb0148e2ab3542e9a8b175ee048fc2053eadcfeb34350",
+          "after": "f60853a2f720b03b1f564f8f15acbbab1e6d6721841c8f5116583730e32bb693"
+        },
+        {
+          "path": "src/site/styles/migration.css",
+          "before": "ff5b8f0b70fcdb000001b4fc86c66e6785b424eab1f762804674ed6c599402d8",
+          "after": "b94191c21b192c2e5f6b566ab24a532cee5eadbc1ac85082062be0fca6de8889"
+        },
+        {
+          "path": "src/site/traction/TractionPage.tsx",
+          "before": null,
+          "after": "8204d28f1f2e41a09177ad3c6ed818d9157809a65991096a266fe1c687be62f0"
+        },
+        {
+          "path": "src/site/traction/explore/Example.tsx",
+          "before": null,
+          "after": "cb23a21f09657e16a57921ce91560a5013513920e42b381c1eda4db9836a90d3"
+        },
+        {
+          "path": "src/site/traction/explore/ExplorePage.tsx",
+          "before": null,
+          "after": "0a176043cd5beb5b88c92e0dc5a5a472fcc0481516f1bd8a50ca6cfe18669029"
+        },
+        {
+          "path": "src/site/traction/explore/data.ts",
+          "before": null,
+          "after": "cbf3f2d22e3aa8658aaf3a87348de89289ac14adcefdeac8ef972b629891e117"
+        },
+        {
+          "path": "src/site/traction/explore/fr.json",
+          "before": null,
+          "after": "2b8bef602dbe7199daa909603301c8163a8610ad152bb0da9ffcfde684d7215a"
+        },
+        {
+          "path": "src/site/traction/explore/hooks.ts",
+          "before": null,
+          "after": "a5e1d5beb00c89a39ca28808ab219f8a58c551ab4482786ff1c59e588a6e1745"
+        },
+        {
+          "path": "src/site/traction/explore/scene.ts",
+          "before": null,
+          "after": "08e64b3cc5376829d0c62088b864f40b5dbd06e31a9e65e328c12e19f3efaece"
+        },
+        {
+          "path": "src/site/traction/messages.json",
+          "before": null,
+          "after": "a4d95ec5d04b72f01d06543ea9c6b4fd60d8e4a5015d214a3fecdb9152f0e636"
+        },
+        {
+          "path": "src/site/traction/parity.test.ts",
+          "before": null,
+          "after": "2b5d1e2e5f0d497cddb1e41b45be735a69a1cf3478995bb1112a79a1744b1c3e"
+        },
+        {
+          "path": "src/site/traction/render.ts",
+          "before": null,
+          "after": "782100b5bd17abeed07d17428f06d345d7757f35b2a8e3c86c5b68d36e726978"
+        },
+        {
+          "path": "src/site/traction/routes.ts",
+          "before": null,
+          "after": "0334d1a48004091353e8a01c88af65475813ce0ee625e2e94bacdd18429ef458"
+        }
+      ],
+      "article_count": 20,
+      "semantic_fingerprints_equal": false,
+      "semantic_fingerprints_equal_after_normalisation": true,
+      "render_normalisations": [
+        {
+          "field": "JSON-LD WebSite.inLanguage (site-wide @graph, every page)",
+          "live": "en-GB",
+          "candidate": [
+            "en-GB",
+            "fr-FR"
+          ],
+          "reason": "The candidate adds French Traction pages, so the website now declares both languages. It is the only difference in every article's semantic surface; the article text, headings, title, canonical, language, links, images, meta and every other JSON-LD document are identical."
+        }
+      ]
     }
   ]
 }
