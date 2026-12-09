@@ -55,6 +55,10 @@
     "en": "Open the film directly",
     "fr": "Ouvrir la vidéo directement"
   },
+  "heroFilmCaption": {
+    "en": "76 seconds. Recorded in Traction, on one of our apps renamed Yourapp. Analytics shows example data. The film refers to HD OS as Orchestra OS.",
+    "fr": ""
+  },
   "startWithYourApp": {
     "en": "Start with your app",
     "fr": "Tout commence par votre application"

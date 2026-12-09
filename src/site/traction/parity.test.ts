@@ -41,6 +41,8 @@ describe('French Traction journey',()=>{
       expect(fr).toContain('data-initial-panel="'+panel+'"');
       expect(fr).not.toContain('{{');
       expect(fr).not.toMatch(/Orchestra|76 seconds|Vidéo en anglais/i);
+      // The English film keeps the caption live English carries on every Traction panel and /os.
+      expect(en).toContain('</p>\n<figcaption>76 seconds. Recorded in Traction, on one of our apps renamed Yourapp. Analytics shows example data. The film refers to HD OS as Orchestra OS.</figcaption>\n</figure>');
     });
   }
   it('links the partnership #why claim to its article only once readers can open it',()=>{
