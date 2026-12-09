@@ -40,7 +40,7 @@ export function TractionPartnership({ trialApp }: { trialApp?: string } = {}) {
       <header><h2 id="traction-joining-title">How it starts.</h2></header>
       <ol>
         <li><span><strong>Your trial board.</strong> Your website review is ready the day you sign up. A board you already have carries over as it is.{!trialApp && <> <TractionStartLink href={startHref()} plain>Trial Traction →</TractionStartLink></>}</span></li>
-        <li><span><strong>A conversation.</strong> Scope, costs, ownership and terms are agreed before any work starts, and the conversation commits you to nothing.</span></li>
+        <li><span><strong>A conversation.</strong> We agree scope, costs, who is responsible for what and terms before any work starts. The conversation commits you to nothing.</span></li>
       </ol>
     </section>
     {/* The one door, after the proposal: a visitor reads how we work before being asked anything. */}
