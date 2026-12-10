@@ -13,11 +13,12 @@ export const tractionOrigin = () => process.env.TRACTION_URL || 'https://tractio
 /**
  * Free sign-up on Traction. From an invitation, its opaque reference rides along with the app's public address and name,
  * so the form arrives filled in and the board opens on the read the founder saw. Never a person's name or email.
- * TRACTION_START_URL still overrides the whole address for a local preview.
+ * TRACTION_START_URL still overrides the whole address for a local preview. An invitation written in a language carries
+ * it as `lang`, so sign-up speaks the language of the email and the page before it, whatever the browser says.
  */
-export const startHref = (from?: string, app?: { url: string; product: string }) => {
+export const startHref = (from?: string, app?: { url: string; product: string }, lang?: 'en' | 'fr') => {
   if(process.env.MIGRATION_PREVIEW === 'true') return '/preview/trial';
-  const query = new URLSearchParams({ ...(from ? { from } : {}), ...(app ? { app: app.url, product: app.product } : {}) }).toString();
+  const query = new URLSearchParams({ ...(from ? { from } : {}), ...(app ? { app: app.url, product: app.product } : {}), ...(lang ? { lang } : {}) }).toString();
   return `${process.env.TRACTION_START_URL || `${tractionOrigin()}/start`}${query ? `?${query}` : ''}`;
 };
 /** A founder's own board, by its app id, validated before it gets here. */

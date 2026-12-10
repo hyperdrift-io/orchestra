@@ -8,7 +8,7 @@ async function response(token: string) {
   const headers = { 'Cache-Control': 'no-store' };
   const invitation = await tractionInvitation(token);
   if (!invitation?.url || invitation.variant === 'reviewed_read_v1') return Response.json({ ok: false }, { status: 404, headers });
-  const read = await liveRead(invitation.url, invitation.variant === 'first_read_on_open_v1');
+  const read = await liveRead(invitation.url, invitation.variant === 'first_read_on_open_v1', invitation.language);
   if (read?.read && invitation.variant === 'first_read_on_open_v1')
     read.digest = reviewedDigest(invitation.product, invitation.url, read.read);
   return read ? Response.json(read, { headers }) : Response.json({ ok: false }, { status: 503, headers });

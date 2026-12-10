@@ -42,6 +42,8 @@ export type TractionInvitation = {
   variant: string;
   /** Which wording of the invitation email led here (`personal_invitation_v4`), so the mail's versions compare too. */
   mail?: string;
+  /** The contact's language, as the invitation email was written: the page, its live read and the sign-up follow it. */
+  language?: 'en' | 'fr';
 };
 
 const optional = {
@@ -51,6 +53,7 @@ const optional = {
   ref: z.string().regex(/^c-[a-f0-9]{8}$/).optional(),
   variant: z.string().regex(/^[a-z0-9_]{1,40}$/).optional(),
   mail: z.string().regex(/^[a-z0-9_]{1,40}$/).optional(),
+  language: z.enum(['en', 'fr']).optional(),
 };
 
 /**
@@ -100,5 +103,6 @@ export function parseInvitation(value: unknown): TractionInvitation | undefined 
     ...(curated && url && read ? { readDigest: reviewedDigest(product, url, read) } : {}),
     variant: named && !SUPERSEDED.has(named) ? named : url ? LIVE_READ : read ? 'first_read_v1' : 'proposition_v1',
     mail: field('mail'),
+    ...(field('language') ? { language: field('language') } : {}),
   };
 }

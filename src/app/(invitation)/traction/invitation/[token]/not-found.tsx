@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import '../../offering.css';
+import '@/app/(reading)/traction/offering.css';
 
 export default function InvitationNotFound() {
   return <article id="traction" data-offering="">

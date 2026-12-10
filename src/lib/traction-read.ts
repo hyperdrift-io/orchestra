@@ -65,8 +65,8 @@ async function ask(url: string, language?: 'fr', invitation = false): Promise<As
   }
 }
 
-export async function liveRead(url: string, invitation = false): Promise<LiveRead | undefined> {
-  const asked = await ask(url, undefined, invitation);
+export async function liveRead(url: string, invitation = false, language?: 'en' | 'fr'): Promise<LiveRead | undefined> {
+  const asked = await ask(url, language === 'fr' ? 'fr' : undefined, invitation);
   return 'read' in asked ? asked.read : undefined;
 }
 

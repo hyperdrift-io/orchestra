@@ -1,0 +1,75 @@
+/**
+ * Every word of a personal invitation page and its live read, in the invitation's language. French is impersonal, as
+ * Traction's own French: no tu or vous, no order to the reader. Its terms follow Traction's sign-up ("premier avis",
+ * "clé d’accès", "tableau"), so the page and the board it opens read as one.
+ */
+export type InvitationLanguage = 'en' | 'fr';
+
+const en = {
+  htmlTitle: 'Your invitation to Traction',
+  description: 'Your next step with Traction.',
+  eyebrow: (product: string) => `Traction · for ${product}`,
+  title: (firstName: string, product: string, audience?: string) => audience
+    ? `${firstName}, let’s help ${product} reach ${audience}.`
+    : `${firstName}, let’s find ${product}’s next users.`,
+  leadLive: (product: string) => `The review looks at ${product}’s website through a new customer’s eyes. What works, where might they hesitate and what could you try first?`,
+  leadRead: (product: string, on: string) => `We read ${product}’s website on ${on}. Here’s what works, what might put a customer off and what we’d try next.`,
+  leadNone: (product: string) => `Traction reads ${product}’s website. You can then ask it to find potential customers and draft a first email for you to review.`,
+  open: (product: string) => `Open ${product}’s board →`,
+  doorWithApp: (product: string) => `Open your ${product} board with a passkey. Your seven-day trial needs no payment.`,
+  doorWithoutApp: 'It opens as a trial board. Sign up with your name, website and email, then a passkey. The seven-day trial needs no payment.',
+  doorReady: 'Your board opens with this read. The seven-day trial needs no payment.',
+  readLabel: (product: string) => `First impression of ${product}`,
+  readOn: 'Read on',
+  findingLabel: { 'Strength': 'Strength', 'In the way': 'In the way', 'Next customer move': 'Next customer move' },
+  nextTitle: 'What happens next',
+  nextBoardWithApp: (product: string) => `Your board opens on this read of ${product}’s website. A passkey is the only step.`,
+  nextBoardWithoutApp: (product: string) => `Your board starts with a fresh read of ${product}’s website.`,
+  nextSearch: 'Choose a customer search. Traction shows you potential matches, why each might fit and a draft email. You decide who to contact.',
+  signed: (_product: string) => 'My invitation to you was drafted in Traction, the way your board will draft yours.',
+  reply: 'Prefer to talk it through? Reply to Yann’s email.',
+  continueLink: 'How Traction continues after the trial →',
+  failedTitle: (host: string) => `The first read of ${host} could not be completed.`,
+  checkAgain: 'Check again',
+  blocked: (host: string) => `${host} didn’t let us read it just now. Your board reads it again when it opens.`,
+  unfinished: 'We couldn’t finish the read just now. Your board makes it again when it opens.',
+  pagesRead: (host: string) => `Pages read on ${host}`,
+  reading: 'Reading',
+  ready: (product: string) => `First impression of ${product} ready.`,
+};
+
+const fr: typeof en = {
+  htmlTitle: 'Invitation à Traction',
+  description: 'La prochaine étape avec Traction.',
+  eyebrow: (product) => `Traction · pour ${product}`,
+  title: (firstName, product, audience) => audience
+    ? `${firstName}, aider ${product} à atteindre ${audience}.`
+    : `${firstName}, trouver les prochains utilisateurs de ${product}.`,
+  leadLive: (product) => `Le premier avis regarde le site de ${product} avec les yeux d’un nouveau client : ce qui fonctionne, ce qui peut le faire hésiter et la piste à essayer en premier.`,
+  leadRead: (product, on) => `Nous avons lu le site de ${product} le ${on}. Voici ce qui fonctionne, ce qui peut freiner un client et la piste que nous essaierions ensuite.`,
+  leadNone: (product) => `Traction lit le site de ${product}, puis peut chercher des clients potentiels et préparer un premier e-mail à relire.`,
+  open: (product) => `Ouvrir le tableau de ${product} →`,
+  doorWithApp: (product) => `Le tableau de ${product} s’ouvre avec une clé d’accès. Essai de sept jours, sans paiement.`,
+  doorWithoutApp: 'Il s’ouvre comme tableau d’essai. Nom, site et e-mail, puis une clé d’accès. Essai de sept jours, sans paiement.',
+  doorReady: 'Le tableau s’ouvre avec ce premier avis. Essai de sept jours, sans paiement.',
+  readLabel: (product) => `Premier avis sur ${product}`,
+  readOn: 'Lu sur',
+  findingLabel: { 'Strength': 'Point fort', 'In the way': 'Frein', 'Next customer move': 'Prochaine action commerciale' },
+  nextTitle: 'La suite',
+  nextBoardWithApp: (product) => `Le tableau s’ouvre sur ce premier avis du site de ${product}. Une clé d’accès suffit.`,
+  nextBoardWithoutApp: (product) => `Le tableau commence par un nouveau premier avis sur le site de ${product}.`,
+  nextSearch: 'Ensuite, une recherche de clients : Traction propose des contacts possibles, la raison de chacun et un brouillon d’e-mail. Personne n’est contacté sans accord.',
+  signed: (product) => `J’ai préparé cette invitation dans Traction, comme le tableau préparera celles de ${product}.`,
+  reply: 'Pour en parler directement, il suffit de répondre à l’e-mail de Yann.',
+  continueLink: 'Traction après l’essai →',
+  failedTitle: (host) => `Le premier avis sur ${host} n’a pas pu aboutir.`,
+  checkAgain: 'Réessayer',
+  blocked: (host) => `${host} n’a pas pu être lu pour le moment. Le tableau le relira à son ouverture.`,
+  unfinished: 'La lecture n’a pas pu aboutir pour le moment. Le tableau la refera à son ouverture.',
+  pagesRead: (host) => `Pages lues sur ${host}`,
+  reading: 'Lecture en cours',
+  ready: (product) => `Premier avis sur ${product} prêt.`,
+};
+
+export type InvitationWords = typeof en;
+export const invitationWords = (language: InvitationLanguage = 'en'): InvitationWords => language === 'fr' ? fr : en;
