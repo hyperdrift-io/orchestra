@@ -1654,11 +1654,11 @@
     "order": 27
   },
   {
-    "slug": "one-file-in-five-moved-the-score",
-    "title": "One file in five moved the score",
+    "slug": "measure-the-file-before-you-cut-it",
+    "title": "Measure the file before you cut it",
     "seoTitle": "What is each CLAUDE.md or AGENTS.md file worth? We measured ours",
-    "excerpt": "We removed each always-loaded file from our agents in turn and reran the evals: one of five moved a score. With the method to run on your own CLAUDE.md or AGENTS.md, a harness search accepted on unseen questions and a test that has no verdict yet.",
-    "shareLine": "We removed our agents’ always-loaded files one at a time. One of five moved a score.",
+    "excerpt": "We took each always-loaded file away from our agents and reran two small evals. Most changed no score, and the evals don’t test what one is for. With the method.",
+    "shareLine": "We took our agents’ always-loaded files away one at a time. Most changed no score, and our evals turned out not to test what one of them is for.",
     "topic": "Traction · Part five",
     "example": "Harness tests",
     "tags": [
@@ -1679,14 +1679,14 @@
     },
     "media": null,
     "image": {
-      "src": "/articles/mesh/one-file-in-five-moved-the-score.svg",
+      "src": "/articles/mesh/measure-the-file-before-you-cut-it.svg",
       "alt": "Connected wireframe symbols (scales, checklist, magnifier).",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
     },
     "headerImage": {
-      "src": "/articles/mesh/one-file-in-five-moved-the-score.svg",
+      "src": "/articles/mesh/measure-the-file-before-you-cut-it.svg",
       "alt": "Connected wireframe symbols (scales, checklist, magnifier).",
       "width": 1200,
       "height": 160

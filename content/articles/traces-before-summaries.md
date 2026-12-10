@@ -2,7 +2,7 @@ A language model works inside a harness: its prompt, its tools, what it is shown
 
 We’re adopting the method and installing nothing. Show the improving agent the raw record of what happened. Keep its edits small and structural. Accept an edit only after it passes cases the agent has never seen, graded by something it can’t reach. If you run agents and keep the records of their runs, you can start the same way this week.
 
-Two papers were read in full for this piece, Meta-Harness and the ETH Zurich study of AGENTS.md files; the others are cited from their abstracts, or from the table or appendix named, and for LangChain’s report on its own product we found no independent reproduction.
+Two papers were read in full for this piece, Meta-Harness and the ETH Zurich study of AGENTS.md files; the others are cited from their abstracts, or from the section, table or appendix named, and for LangChain’s report on its own product we found no independent reproduction.
 
 ## What is a meta-harness?
 
@@ -26,13 +26,13 @@ Practitioners describe the same habit: Hamel Husain and Shreya Shankar’s [eval
 
 On TerminalBench-2, Meta-Harness’s first six rounds all scored below the 64.4% it started from. The first two had bundled prompt rewrites with their fixes. The seventh only added something. It ran one shell command before the first model call and showed the model a snapshot of its environment. That was the best version of the run.
 
-Agentic Harness Engineering reports ten rounds taking the same benchmark from 69.7% to 77.0%. Its abstract places the gain in tools, middleware and long-term memory, not in the system prompt. Each edit carries a prediction, checked against the next round. The predictions tracked what an edit would fix and missed most of what it would break.
+Agentic Harness Engineering reports ten rounds taking the same benchmark from 69.7% to 77.0%. Its abstract places the gain in tools, middleware and long-term memory, not in the system prompt. Each edit carries a prediction, checked against the next round. The predictions were noisy on what an edit would fix and missed most of what it would break (section 4.4).
 
-Whether such gains travel is still contested. [RRSI](https://arxiv.org/html/2609.24972v3), which shares an author with Meta-Harness, ran both methods as baselines. On benchmarks the search never saw, Meta-Harness added 0.9 points on average and Agentic Harness Engineering finished below the harness it started from (Table 1).
+Whether such gains travel is still contested. [RRSI](https://arxiv.org/html/2609.24972v3), which shares an author with Meta-Harness, ran both methods as baselines. On benchmarks the search never saw, Meta-Harness added 0.9 points on average and Agentic Harness Engineering finished below its starting harness on average (Table 1).
 
 ## Big rewrites learn the test
 
-RRSI’s abstract names the cause: unrestricted harness evolution memorises its training tasks. Capping how many edits one candidate may bundle, and screening out benchmark-specific ones, gave up to 4.3 points on five benchmarks the search never saw.
+RRSI’s abstract names a likely cause: recursive harness evolution may overfit by memorising its training tasks. Capping how many edits one candidate may bundle, and screening out benchmark-specific ones, gave up to 4.3 points on five benchmarks the search never saw.
 
 Three more abstracts agree. [Self-Harness](https://arxiv.org/html/2606.09498v3) accepts an edit only after regression tests and reports held-out gains in all nine of its model and benchmark pairs. A [framework paper](https://arxiv.org/html/2611.22299v1) from November 2026 reports that full-harness rewrites overfit or break across modules, where small gated patches generalise. [ACE](https://arxiv.org/html/2510.04618v3) had made a similar point about contexts: repeated rewriting erodes detail, so it grows a playbook by small additions.
 
@@ -46,7 +46,7 @@ In [Too much eval is evil](/articles/too-much-eval-is-evil) I wrote that an accu
 
 ## Where Hyperdrift stands
 
-We have run one harness iteration by hand. Traction’s Growth Manager is the part of Traction a founder talks to. One version of it opens with an index and reads a full item only when it needs one. On 9 December we ran that version and the one before it on the live engine, with the same model. Median supported claims rose from 1 to 12 and median cost fell by about a quarter at list price, with one wrong claim in 96. It also took longer, a median of 62.5 seconds against 38.5.
+Before 10 December we had run one harness iteration by hand. Traction’s Growth Manager is the part of Traction a founder talks to. One version of it opens with an index and reads a full item only when it needs one. On 9 December we ran that version and the one before it on the live engine, with the same model. Median supported claims rose from 1 to 12 and median cost fell by about a quarter at list price, with one wrong claim in 96. It also took longer, a median of 62.5 seconds against 38.5.
 
 What we lacked was the record. Until 10 December our eval results didn’t say which revision of a spec they had tested, so there was no folder of versions and scores for an agent to read.
 
@@ -54,7 +54,7 @@ What we lacked was the record. Until 10 December our eval results didn’t say w
 
 The Meta-Harness code as published fits a team with a benchmark of its own and a sandbox where an agent with write access can work for hours. One evaluation can produce up to 10 million tokens of diagnostics. We took the part a small team can use: a folder of versions, scores and traces, and an agent that searches it.
 
-[GEPA](https://arxiv.org/html/2507.19457v2), or DSPy’s optimisers, suit a task you repeat, with a numeric measure of success and plenty of labelled examples. We have few labelled examples and held-out sets are scarce, and on 7 December a tuned prompt overfitted the ones we had. A narrow task with a number would change our answer.
+[GEPA](https://arxiv.org/html/2507.19457v2), or DSPy’s optimisers, suit a task you repeat, with a numeric measure of success and enough labelled examples to hold some back. We have few labelled examples and held-out sets are scarce, and on 7 December a prompt tuned on our practice requests overfitted them. A narrow task with a number would change our answer.
 
 Letting an agent modify itself with nobody watching fits a sandbox, where a wrong change costs a rerun. Our Growth Manager talks to founders, so an agent may propose a patch and a person decides. The proposing agent never edits a grader or a test case in the same change, never reads held-out cases and never deploys. A patch goes live only on my decision.
 
@@ -66,4 +66,4 @@ In [part three](/articles/too-much-eval-is-evil) I said one way to test guidance
 
 Put last week’s failing runs in a folder with their full traces. Give two fresh agents the same cases and the same task: three edits at most, no growth in the size of the spec, and a prediction of what each edit will change. One works from your summary of the runs and the other from the traces. Score both once on cases neither has seen.
 
-Ours will be scored on ten newly labelled requests. If the traces don’t win there, we’d have no evidence that the paper’s result holds at our scale. Part five reports what we ran.
+Ours waits on ten newly labelled requests. If the traces don’t win there, we’d have no evidence that the paper’s result holds at our scale. Part five reports what we ran.
