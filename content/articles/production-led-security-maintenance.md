@@ -50,7 +50,7 @@ What is usually missing is the agreement between them: who maintains the live se
 
 ## Where we stand
 
-We checked our platform against these rules. Its maintenance configuration includes a daily dependency audit. The outside monitor is scheduled every five minutes for enabled apps in the registry; the scheduler can delay a run. Applying a dependency patch remains an authorised decision. The complete repair, carry-back and regression-gate sequence above is a proposed operating model, part of our work on [running a client's app on Orchestra OS](/articles/app-operations-after-launch).
+We checked our platform against these rules. A daily health check audits the dependencies of every live app. Since 5 December an hourly job on our server also scans dependencies in production and applies a compatible, lockfile-only repair itself for the apps we enrolled: we authorised that scope in advance. A person checks each repair before it goes back into the source code. Every build also refuses a dependency flagged as malicious. An outside check asks each app for its home page every five minutes from the founder's Mac, so only while that Mac is awake. We haven't yet shown the complete loop working, regression gate included: it remains a proposed operating model, part of our work on [running a live app with its founder](/articles/app-operations-after-launch).
 
 ## Start with one service
 

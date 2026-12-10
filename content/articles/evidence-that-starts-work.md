@@ -1,6 +1,6 @@
 A useful AI daily brief ranks the next actions using an agreed priority rule and shows the source record behind each recommendation. It should distinguish people waiting for help from routine activity and let the reader correct its judgement. Standup demonstrates this with public GitHub issues and pull requests.
 
-[Standup](https://standup.hyperdrift.io) works this way. Give it a GitHub handle and it reads public repository activity, then prepares a short set of recommended next actions with the evidence it used.
+[Standup](https://github.com/hyperdrift-io/standup), a public project on GitHub, works this way. From a GitHub handle it reads public repository activity, then prepares a short set of recommended next actions with the evidence it used.
 
 We built it for the Agents for Humans Hackathon using the Strands Agents SDK. The example is small enough to inspect and familiar enough to recognise in other kinds of work.
 
@@ -28,7 +28,7 @@ The Bridge applies a related idea to our fleet: collect evidence, identify the n
 
 These examples suggest a practical starting point for a client workflow. Pick a recurring question that already has an owner: which support cases need intervention, which handovers are incomplete, or which delivery exceptions deserve attention? These are possible applications, not claimed deployments.
 
-Then agree the ordering rule with that owner. Read the permitted sources. Show the supporting record beside each recommendation. Give people a way to correct the conclusion before adding authority to act on it. [The First Officer](/articles/the-first-officer) turns this kind of brief into a conversation that ends in a decision.
+Then agree the ordering rule with that owner. Read the permitted sources. Show the supporting record beside each recommendation. Give people a way to correct the conclusion before adding authority to act on it. [The First Officer](/articles/the-first-officer), our voice prototype for running our apps, turns this kind of brief into a conversation that ends in a decision.
 
 Generating a summary is easy now. A useful service still needs a clear definition of what deserves attention. Compare one proposed brief with the decisions your team actually makes; disagreements show where the context or ordering needs work.
 

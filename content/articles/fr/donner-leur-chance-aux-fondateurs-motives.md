@@ -8,7 +8,7 @@ C’est pour combler ce manque que j’ai créé Traction : donner aux fondateu
 
 ## Qu’est-ce qui éloigne les fondateurs de leur vision ?
 
-En [près de trente / plus de vingt-cinq ans : à confirmer par Yann] de métier, j’ai vu revenir quelques travers qui sapent cet effort.
+En près de trente ans de métier, j’ai vu revenir quelques travers qui sapent cet effort.
 
 Le premier, c’est une communication défaillante. Des gens travaillent sur des initiatives sans compréhension commune de la façon dont elles servent la vision du fondateur. Une décision technique, un échange commercial et une évolution du produit peuvent chacun se justifier isolément, tout en tirant l’entreprise dans des directions différentes. Chaque initiative doit être clairement reliée à ce que nous cherchons à accomplir.
 

@@ -34,7 +34,7 @@
     "updatedAt": "2026-11-15T20:52:00Z",
     "image": {
       "src": "/articles/mesh/delegation-with-boundaries.svg",
-      "alt": "Connected wireframe flag, shield, checklist forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe flag, shield, checklist forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
@@ -65,7 +65,7 @@
     },
     "headerImage": {
       "src": "/articles/mesh/delegation-with-boundaries.svg",
-      "alt": "Connected wireframe flag, shield, checklist forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe flag, shield, checklist forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -100,9 +100,9 @@
       "What did we read?"
     ],
     "proof": {
-      "description": "Standup turns public GitHub activity into a brief with evidence beside each recommendation.",
-      "url": "https://standup.hyperdrift.io",
-      "label": "Try Standup"
+      "description": "Standup turns public GitHub activity into a brief with evidence beside each recommendation. The code and a recorded run are on GitHub.",
+      "url": "https://github.com/hyperdrift-io/standup",
+      "label": "See Standup on GitHub"
     },
     "media": {
       "kind": "image",
@@ -114,7 +114,7 @@
     "updatedAt": "2026-11-15T21:15:44Z",
     "image": {
       "src": "/articles/mesh/evidence-that-starts-work.svg",
-      "alt": "Connected wireframe magnifier, signpost, target forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe magnifier, signpost, target forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
@@ -125,8 +125,8 @@
       "description": "Five illustrative items for one maintainer: a bug report with a reproduction asked five days ago, a first-time contributor’s pull request awaiting review for two days, the maintainer’s own note to tidy labels, a dependency bot update from an hour ago and a passing build from twenty minutes ago. Ordered newest first, the build and the bot lead. Ordered with people waiting first, the two people who asked for help lead, longest wait first, and automated and routine work follows. Each line shows the record behind it so the reader can correct the order. Modelled on Standup’s ordering rule; the items are illustrative, not real repository data.",
       "sources": [
         {
-          "label": "Standup",
-          "url": "https://standup.hyperdrift.io"
+          "label": "Standup on GitHub",
+          "url": "https://github.com/hyperdrift-io/standup"
         },
         {
           "label": "Standup recorded run",
@@ -137,7 +137,7 @@
     },
     "headerImage": {
       "src": "/articles/mesh/evidence-that-starts-work.svg",
-      "alt": "Connected wireframe magnifier, signpost, target forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe magnifier, signpost, target forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -182,14 +182,14 @@
     "updatedAt": "2026-11-18T00:00:00Z",
     "image": {
       "src": "/articles/mesh/lakebase-vs-document-databases.svg",
-      "alt": "Connected wireframe library, coins, shield forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe library, coins, shield forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
     },
     "headerImage": {
       "src": "/articles/mesh/lakebase-vs-document-databases.svg",
-      "alt": "Connected wireframe library, coins, shield forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe library, coins, shield forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -262,14 +262,14 @@
     "updatedAt": "2026-11-15T16:51:00Z",
     "image": {
       "src": "/articles/mesh/langchain-databricks-appkit-sse.svg",
-      "alt": "Connected wireframe response, shield, checklist forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe response, shield, checklist forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
     },
     "headerImage": {
       "src": "/articles/mesh/langchain-databricks-appkit-sse.svg",
-      "alt": "Connected wireframe response, shield, checklist forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe response, shield, checklist forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -340,14 +340,14 @@
     "publishedAt": "2026-09-30T00:00:00Z",
     "image": {
       "src": "/articles/mesh/the-first-officer.svg",
-      "alt": "Connected wireframe conversation, signpost, decision forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe conversation, signpost, decision forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
     },
     "headerImage": {
       "src": "/articles/mesh/the-first-officer.svg",
-      "alt": "Connected wireframe conversation, signpost, decision forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe conversation, signpost, decision forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -388,14 +388,14 @@
     "media": null,
     "image": {
       "src": "/articles/mesh/is-ui-holding-us-back.svg",
-      "alt": "Connected wireframe eye, signpost, checklist forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe eye, signpost, checklist forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
     },
     "headerImage": {
       "src": "/articles/mesh/is-ui-holding-us-back.svg",
-      "alt": "Connected wireframe eye, signpost, checklist forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe eye, signpost, checklist forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -452,14 +452,14 @@
     "media": null,
     "image": {
       "src": "/articles/mesh/web-accessibility-can-people-finish.svg",
-      "alt": "Connected wireframe gate, eye, checklist forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe gate, eye, checklist forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
     },
     "headerImage": {
       "src": "/articles/mesh/web-accessibility-can-people-finish.svg",
-      "alt": "Connected wireframe gate, eye, checklist forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe gate, eye, checklist forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -517,14 +517,14 @@
     "media": null,
     "image": {
       "src": "/articles/mesh/webmcp-actions-on-the-page.svg",
-      "alt": "Connected wireframe gate, conversation, shield forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe gate, conversation, shield forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
     },
     "headerImage": {
       "src": "/articles/mesh/webmcp-actions-on-the-page.svg",
-      "alt": "Connected wireframe gate, conversation, shield forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe gate, conversation, shield forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -644,14 +644,14 @@
     },
     "image": {
       "src": "/articles/mesh/hands-free-app-control.svg",
-      "alt": "Connected wireframe conversation, eye, response forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe conversation, eye, response forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
     },
     "headerImage": {
       "src": "/articles/mesh/hands-free-app-control.svg",
-      "alt": "Connected wireframe conversation, eye, response forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe conversation, eye, response forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -705,14 +705,14 @@
     "media": null,
     "image": {
       "src": "/articles/mesh/voice-through-mcp.svg",
-      "alt": "Connected wireframe conversation, shield, signpost forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe conversation, shield, signpost forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
     },
     "headerImage": {
       "src": "/articles/mesh/voice-through-mcp.svg",
-      "alt": "Connected wireframe conversation, shield, signpost forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe conversation, shield, signpost forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -766,14 +766,14 @@
     "media": null,
     "image": {
       "src": "/articles/mesh/future-ui-keep-your-place.svg",
-      "alt": "Connected wireframe book, eye, decision forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe book, eye, decision forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
     },
     "headerImage": {
       "src": "/articles/mesh/future-ui-keep-your-place.svg",
-      "alt": "Connected wireframe book, eye, decision forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe book, eye, decision forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -832,14 +832,14 @@
     "media": null,
     "image": {
       "src": "/articles/mesh/production-led-security-maintenance.svg",
-      "alt": "Connected wireframe shield, wrench, clock forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe shield, wrench, clock forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
     },
     "headerImage": {
       "src": "/articles/mesh/production-led-security-maintenance.svg",
-      "alt": "Connected wireframe shield, wrench, clock forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe shield, wrench, clock forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -926,14 +926,14 @@
     "media": null,
     "image": {
       "src": "/articles/mesh/app-operations-after-launch.svg",
-      "alt": "Connected wireframe gate, shield, chart forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe gate, shield, chart forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
     },
     "headerImage": {
       "src": "/articles/mesh/app-operations-after-launch.svg",
-      "alt": "Connected wireframe gate, shield, chart forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe gate, shield, chart forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -1063,7 +1063,7 @@
     "media": null,
     "image": {
       "src": "/articles/mesh/dspy-reasoning-continuity.svg",
-      "alt": "Connected wireframe conversation, book, signpost forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe conversation, book, signpost forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
@@ -1072,7 +1072,7 @@
     "publishedAt": "2026-11-18",
     "headerImage": {
       "src": "/articles/mesh/dspy-reasoning-continuity.svg",
-      "alt": "Connected wireframe conversation, book, signpost forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe conversation, book, signpost forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -1139,7 +1139,7 @@
     "media": null,
     "image": {
       "src": "/articles/mesh/opentelemetry-genai-conversation-id.svg",
-      "alt": "Connected wireframe conversation, magnifier, gift forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe conversation, magnifier, gift forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
@@ -1246,7 +1246,7 @@
     "publishedAt": "2026-10-31T14:00:00Z",
     "headerImage": {
       "src": "/articles/mesh/opentelemetry-genai-conversation-id.svg",
-      "alt": "Connected wireframe conversation, magnifier, gift forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe conversation, magnifier, gift forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -1287,7 +1287,7 @@
     "media": null,
     "image": {
       "src": "/articles/mesh/give-motivated-founders-a-fair-chance.svg",
-      "alt": "Connected wireframe target, conversation, chart forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe target, conversation, chart forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
@@ -1312,7 +1312,7 @@
     "publishedAt": "2026-11-12",
     "headerImage": {
       "src": "/articles/mesh/give-motivated-founders-a-fair-chance.svg",
-      "alt": "Connected wireframe target, conversation, chart forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe target, conversation, chart forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -1406,7 +1406,7 @@
     "media": null,
     "image": {
       "src": "/articles/mesh/open-agent-orchestration-upstream.svg",
-      "alt": "Connected wireframe checklist, book and magnifier in Orchestra's mesh style.",
+      "alt": "Connected wireframe checklist, book and magnifier in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · the workflow, its record and its traces."
@@ -1420,7 +1420,7 @@
     "publishedAt": "2026-11-27T01:10:00Z",
     "headerImage": {
       "src": "/articles/mesh/open-agent-orchestration-upstream.svg",
-      "alt": "Connected wireframe checklist, book and magnifier in Orchestra's mesh style.",
+      "alt": "Connected wireframe checklist, book and magnifier in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },

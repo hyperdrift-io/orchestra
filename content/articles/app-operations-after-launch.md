@@ -36,7 +36,7 @@ A signal can then lead to scoped work, with its result recorded in [Traction](/t
 
 ## What runs today, and what we are still proving
 
-We use the platform for our own apps, with one founder working alongside agents. The outside uptime workflow is configured to check enabled apps every five minutes; its scheduler can delay runs. Daily health checks and launch-readiness checks provide further evidence.
+We use the platform for our own apps, with one founder working alongside agents. An outside check asks every live app for its home page every five minutes. It runs on the founder's Mac, so it only checks while that Mac is awake. Daily health checks, which include a dependency audit, and launch-readiness checks provide further evidence.
 
 Shared tooling gives us a way to reuse an improvement across apps. A deployment check or recovery procedure can be maintained in one place and applied where it fits. Each app needs a check that the improvement works in its own environment.
 

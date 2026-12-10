@@ -69,7 +69,7 @@
       ],
       "reviewed": "10 octobre 2026"
     },
-    "publishedAt": null
+    "publishedAt": "2026-12-11"
   },
   {
     "slug": "maintenance-securite-pilotee-par-la-production",
@@ -162,7 +162,7 @@
         "reviewed": "13 octobre 2026"
       }
     ],
-    "publishedAt": null
+    "publishedAt": "2026-12-11"
   },
   {
     "slug": "exploitation-application-apres-lancement",
@@ -231,7 +231,7 @@
       "download": "/articles/orchestra-os/operating-week.png",
       "reviewed": "13 octobre 2026"
     },
-    "publishedAt": null
+    "publishedAt": "2026-12-11"
   },
   {
     "slug": "interface-informe-agents-agissent",
@@ -353,7 +353,7 @@
       "reviewed": "11 novembre 2026",
       "evidenceLabel": "La façon de travailler proposée par le fondateur."
     },
-    "publishedAt": null
+    "publishedAt": "2026-12-11"
   },
   {
     "slug": "evaluations-avant-les-regles",
@@ -400,7 +400,7 @@
       "height": 900
     },
     "shareArtworkOnly": true,
-    "publishedAt": null
+    "publishedAt": "2026-12-11"
   },
   {
     "slug": "trop-d-evaluations-tue-l-evaluation",
@@ -447,6 +447,6 @@
       "height": 900
     },
     "shareArtworkOnly": true,
-    "publishedAt": null
+    "publishedAt": "2026-12-11"
   }
 ]
