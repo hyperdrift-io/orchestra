@@ -1,9 +1,10 @@
 import { readdir, readFile, stat } from 'node:fs/promises';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { boardHref, continueHref, freeBoard, partnershipHref, services, startHref, waysOn } from './traction-offer';
 import { after, dayOne, featuresIntro, howItWorks, howItWorksHref, steps, tiers, tractionPages } from './traction-features';
 import {tractionHtml} from '@/site/traction/render';
 import { tour } from './traction-tour';
+import { invitationWords } from './traction-invitation-copy';
 
 const source = (path: string) => readFile(new URL(path, import.meta.url), 'utf8');
 const words = [freeBoard.text, freeBoard.market, freeBoard.after, ...waysOn.flatMap((way) => [way.name, way.text]), ...services.map((service) => service.text)].join('\n');
@@ -21,7 +22,7 @@ describe('how Traction continues', () => {
   });
 
   it('never says free: the trial implies it (founder, 11 November 2026)', async () => {
-    const pages = ['./traction-features.ts', './traction-offer.ts', './situations.ts', '../components/Traction.tsx', '../components/TractionPartnership.tsx', '../components/TractionInvitation.tsx', '../components/TractionDoor.tsx', '../components/Proof.tsx', '../app/(site)/traction/page.tsx', '../app/llms.txt/route.ts'];
+    const pages = ['./traction-features.ts', './traction-offer.ts', './situations.ts', '../components/Traction.tsx', '../components/TractionPartnership.tsx', '../components/TractionInvitation.tsx', './traction-invitation-copy.ts', '../components/TractionDoor.tsx', '../components/Proof.tsx', '../app/(site)/traction/page.tsx', '../app/llms.txt/route.ts'];
     for (const path of pages) {
       const strings = [...(await source(path)).matchAll(/'([^'\n]*)'|>([^<{}\n]+)</g)].map((match) => match[1] ?? match[2] ?? '').join('\n');
       expect(strings, path).not.toMatch(/\bfree\b/i);
@@ -99,13 +100,56 @@ describe('how Traction continues', () => {
   });
 
   it('opens an invited founder’s own board, on the read made as they landed', async () => {
+    // The page's words live in the invitation copy; the component speaks them and still carries the live read.
     const invitation = await source('../components/TractionInvitation.tsx');
-    expect(invitation).toMatch(/Open \$\{product\}’s board →/);
-    expect(invitation).toMatch(/Open your \$\{product\} board with a passkey\. Your seven-day trial needs no payment\./);
-    expect(invitation).not.toMatch(/Start free/);
+    expect(invitation).toMatch(/invitationWords\(language\)/);
     expect(invitation).toMatch(/<TractionLiveRead /);
-    expect(await source('../app/(reading)/traction/invitation/[token]/page.tsx')).toMatch(/await liveRead\(invitation\.url\)/);
+    expect(invitation).not.toMatch(/Start free/);
     expect(await source('../app/api/traction/read/route.ts')).toMatch(/tractionInvitation\(/);
+
+    // The invited page itself: the founder lands, the read starts on the invitation's own address, in its language,
+    // and the page opens on that founder's board.
+    vi.resetModules();
+    const entry = { firstName: 'Ada', product: 'VenueBook', welcome: 'Older welcome text.', url: 'https://venuebook.co/', ref: 'c-f1a7fa4e' };
+    const ready = { state: 'ready', read: { findings: ['Strength', 'In the way', 'Next customer move'].map((label) => ({ headline: `${label} headline`, detail: `${label} detail`, sources: [] })) } };
+    const read = vi.fn(async () => ready);
+    vi.doMock('@/lib/traction-invitations', async (actual) => ({ ...(await actual<object>()), tractionInvitation: async (token: string) => {
+      const { parseInvitation } = await actual<typeof import('@/lib/traction-invitations')>();
+      return token === 'fr' ? parseInvitation({ ...entry, language: 'fr' }) : parseInvitation(entry);
+    } }));
+    vi.doMock('@/lib/traction-read', async (actual) => ({ ...(await actual<object>()), liveRead: read }));
+    const { default: InvitationPage } = await import('../app/(invitation)/traction/invitation/[token]/page');
+    const { renderToStaticMarkup } = await import('react-dom/server');
+    try {
+      const english = renderToStaticMarkup(await InvitationPage({ params: Promise.resolve({ token: 'en' }) }));
+      expect(read).toHaveBeenLastCalledWith('https://venuebook.co/', false, undefined);
+      const french = renderToStaticMarkup(await InvitationPage({ params: Promise.resolve({ token: 'fr' }) }));
+      expect(read).toHaveBeenLastCalledWith('https://venuebook.co/', false, 'fr');
+
+      // An entry without a language gets the English page as it was: these words, from the copy, and no language
+      // passed on to sign-up or marked on the page.
+      const t = invitationWords();
+      expect(t).toBe(invitationWords('en'));
+      expect(t.open('VenueBook')).toBe('Open VenueBook’s board →');
+      expect(t.doorWithApp('VenueBook')).toBe('Open your VenueBook board with a passkey. Your seven-day trial needs no payment.');
+      const text = (html: string) => html.replace(/<[^>]+>/g, '\n').replace(/&#x27;/g, '\'').replace(/&amp;/g, '&');
+      for (const words of [t.title('Ada', 'VenueBook'), t.leadLive('VenueBook'), t.open('VenueBook'), t.doorWithApp('VenueBook'), t.nextTitle, t.nextBoardWithApp('VenueBook'), t.nextSearch, t.reply, t.continueLink, ...Object.values(t.findingLabel)])
+        expect(text(english)).toContain(words);
+      expect(english).not.toMatch(/\blang=|data-invitation-language|Ouvrir le tableau/);
+      // The door is the founder's own board: their reference and app ride along, never their name.
+      const door = new URL(english.match(/<a [^>]*href="([^"]+)"[^>]*>Open VenueBook/)![1].replace(/&amp;/g, '&'));
+      expect(Object.fromEntries(door.searchParams)).toEqual({ from: 'c-f1a7fa4e', app: 'https://venuebook.co/', product: 'VenueBook' });
+
+      // The same entry in French is wholly French, and its door asks sign-up for French.
+      expect(text(french)).toContain(invitationWords('fr').open('VenueBook'));
+      expect(text(french)).not.toContain(t.open('VenueBook'));
+      expect(french).toMatch(/lang="fr"/);
+      expect(new URL(french.match(/<a [^>]*href="([^"]+)"[^>]*>Ouvrir/)![1].replace(/&amp;/g, '&')).searchParams.get('lang')).toBe('fr');
+    } finally {
+      vi.doUnmock('@/lib/traction-invitations');
+      vi.doUnmock('@/lib/traction-read');
+      vi.resetModules();
+    }
   });
 
   it('tells the film’s story: the team, outreach as one example, Orchestra OS, then the trial offer', async () => {
