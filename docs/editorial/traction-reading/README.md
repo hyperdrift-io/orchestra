@@ -1,0 +1,39 @@
+# Traction reading list and French articles
+
+Yann chose on 10 December 2026 to keep HD articles at their current URLs, end /traction with the articles about Traction ("All of them related to traction") and serve French translations. Branch `feat/traction-reading-fr-articles`, cut from the live tag `release/orchestra-fr-indexing-20261210`. Nothing is released; the list and the French texts wait for his review.
+
+## For Yann's review
+
+New words on the Traction pages (`src/site/traction/messages.json`, `tractionReadingTitle`):
+
+| English | French |
+|---|---|
+| Field notes on Traction | Articles autour de Traction |
+
+The list itself repeats each article's own title and summary. On /fr/traction an article without a published translation keeps its English title, marked « (en anglais) ».
+
+French article pages reuse the English page with French labels: `articleText.fr`, `shareLabels.fr` and `articleLabelsFr` in `src/lib/article-language.ts` (for example « Sur cette page », « Partager l’article ↓ », « À lire ensuite », « ← Tous les articles autour de Traction », « Illustration, pas un résultat client. »).
+
+The seven translations come from the reviewed drafts in `.local/translations-fr/` (questions in its `REVIEW.md`). What the preview still shows in English or as a placeholder:
+
+| French article | Still to settle |
+|---|---|
+| donner-leur-chance-aux-fondateurs-motives | « [près de trente / plus de vingt-cinq ans : à confirmer par Yann] » in the body |
+| interface-informe-agents-agissent | Being reworked: proof description and link, example status and the figure takeaway are still the English ones |
+| briefing-quotidien-ia-priorites | Recorded demo caption |
+| maintenance-securite-pilotee-par-la-production | Source labels stay English (English sources) |
+| All with an interactive figure | The interactive scenes stay in English, marked `lang="en"`; their captions are French |
+
+## How a translation goes live
+
+1. `node scripts/import-french-article.mjs <draft>.fr.md` writes the entry in `src/data/articles.fr.json` and the body in `content/articles/fr/`. It keeps an existing `publishedAt` and lists the fields still in English.
+2. Set `publishedAt` once Yann has approved the text. The page leaves `noindex`, joins the sitemap with its English pair, and the English article gains its `hreflang` links and the header's « Français » link. /traction and /fr/traction take the newest publication date in the sitemap.
+3. An indexing-review receipt for its `/fr/articles/<slug>` URL. The French catalogue is content, so publishing never moves the shared template fingerprint.
+
+## Decisions taken in the build
+
+- `whyArticle` is not on the live tag; it arrives with the held commit `f53411d` on main. `articleLink(slug, lang)` replaces the hard-coded agent-driven link and its language marker; `whyArticle` switches to it when that commit lands.
+- French articles have their own root layout (`src/app/(fr-reading)`), because the French site layout's stylesheet restyles article elements.
+- The header already switches language on paired pages, so English articles get no second « Lire en français » link.
+- hands-free-app-control and voice-through-mcp are not in the list: Traction is not their subject.
+- The French closing invitation opens /fr/contact with the English article slug, which the form records as context.
