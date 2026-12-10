@@ -12,7 +12,7 @@ PostHog remains project 206943 (EU). The public site retains `app=orchestra` and
 
 ## Public pages
 
-The approved rebrand is integrated without redesign. `/traction`, `/traction/how-it-works`, `/traction/partnership` and `/os` each have a standalone canonical. `/how-it-works?view=business` retains the organisation illustration. `/about`, `/work` and `/workflows` are real pages. `/contact` accepts article, campaign, workflow and legacy HD source context; `/enquire` preserves its query in a redirect. `/articles` is a searchable mosaic of the published articles, with a link to the separate earlier writing archive. There is no merged `/blog` reader or legacy HD service implementation in this app. The private workflow case is not published.
+`/traction`, `/traction/how-it-works`, `/traction/partnership` and `/os` each have a standalone canonical. `/how-it-works?view=business` retains the organisation illustration. There is no merged `/blog` reader or legacy HD service implementation in this app. The private workflow case is not published.
 
 Every animated scene keeps pause, reduced motion, a static fallback and readable controls.
 
