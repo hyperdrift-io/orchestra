@@ -1,0 +1,452 @@
+[
+  {
+    "slug": "briefing-quotidien-ia-priorites",
+    "translationOf": "evidence-that-starts-work",
+    "title": "Briefing quotidien par IA : faire de l’activité des priorités utiles",
+    "seoTitle": "Briefing quotidien par IA : sources et priorités",
+    "excerpt": "Standup fait passer les personnes qui attendent un mainteneur avant le travail courant. Son exemple enregistré et des vérifications ultérieures de sa version MCP montrent pourquoi chaque recommandation a besoin d’une source que le lecteur peut consulter.",
+    "shareLine": "Les personnes qui attendent un mainteneur passent avant ce que le mainteneur peut faire seul.",
+    "order": 2,
+    "topic": "Priorités",
+    "example": "Standup",
+    "tags": [
+      "operations",
+      "agents"
+    ],
+    "exampleStatus": "Projet public",
+    "ctaLabel": "Parler du briefing quotidien de votre équipe",
+    "invite": "Apportez la question qui revient chaque jour et les sources que lit votre équipe. Nous définirons ce qui doit passer en premier et comment le vérifier.",
+    "steps": [
+      "Qui attend ?",
+      "Sur quoi s’appuyer ?",
+      "Quelle action sera utile ?",
+      "Qu’avons-nous lu ?"
+    ],
+    "proof": {
+      "description": "Standup transforme l’activité publique de GitHub en un briefing, avec les éléments à côté de chaque recommandation. Le code et une exécution enregistrée sont sur GitHub.",
+      "url": "https://github.com/hyperdrift-io/standup",
+      "label": "Voir Standup sur GitHub"
+    },
+    "media": {
+      "kind": "image",
+      "src": "/articles/standup.jpg",
+      "alt": "The opening frame of the recorded Standup demonstration.",
+      "caption": "Standup is a public project. Its historical example output is linked in the article."
+    },
+    "image": {
+      "src": "/articles/mesh/evidence-that-starts-work.svg",
+      "alt": "Formes filaires reliées : une loupe, un panneau indicateur et une cible.",
+      "width": 1200,
+      "height": 160,
+      "caption": "Illustration en maillage."
+    },
+    "headerImage": {
+      "src": "/articles/mesh/evidence-that-starts-work.svg",
+      "alt": "Formes filaires reliées : une loupe, un panneau indicateur et une cible.",
+      "width": 1200,
+      "height": 160
+    },
+    "heroImage": {
+      "src": "/articles/orchestra/brief-v1.jpg",
+      "alt": "Une demande issue d’une conversation s’élève au-dessus de l’activité courante, toujours reliée aux éléments qui la justifient.",
+      "width": 1600,
+      "height": 900
+    },
+    "shareArtworkOnly": true,
+    "visualization": {
+      "kind": "brief",
+      "takeaway": "La règle de priorité, c’est le produit : les personnes qui attendent de l’aide passent avant le travail courant.",
+      "description": "Cinq éléments fictifs pour un mainteneur : un rapport de bug avec reproduction, envoyé il y a cinq jours ; la pull request d’un nouveau contributeur, en attente de revue depuis deux jours ; la note du mainteneur pour ranger les étiquettes ; une mise à jour de dépendance par un bot, il y a une heure ; un build réussi, il y a vingt minutes. Classés du plus récent au plus ancien, le build et le bot passent en tête. Quand les personnes qui attendent passent d’abord, les deux qui ont demandé de l’aide arrivent en tête, la plus longue attente en premier ; le travail automatisé et le travail courant suivent. Chaque ligne montre l’élément qui la justifie, pour que le lecteur puisse corriger l’ordre. Inspiré de la règle de priorité de Standup ; les éléments sont fictifs, pas des données réelles. Figure en anglais.",
+      "sources": [
+        {
+          "label": "Standup sur GitHub",
+          "url": "https://github.com/hyperdrift-io/standup"
+        },
+        {
+          "label": "Exécution enregistrée de Standup",
+          "url": "https://github.com/hyperdrift-io/standup#real-output"
+        }
+      ],
+      "reviewed": "10 octobre 2026"
+    },
+    "publishedAt": null
+  },
+  {
+    "slug": "maintenance-securite-pilotee-par-la-production",
+    "translationOf": "production-led-security-maintenance",
+    "title": "Un correctif de sécurité doit-il attendre les prochaines fonctionnalités ?",
+    "seoTitle": "Maintenance de sécurité pilotée par la production : corriger une application en ligne entre deux versions",
+    "excerpt": "Une application terminée a toujours besoin de réparations. Corrigez-la à partir de la production, réintégrez le correctif en développement, et refusez toute version ultérieure qui l’annulerait.",
+    "shareLine": "Un correctif de sécurité est terminé quand il survit à la version suivante.",
+    "order": 12,
+    "topic": "Maintenance de sécurité",
+    "example": "HD OS",
+    "tags": [
+      "operations",
+      "permissions"
+    ],
+    "exampleStatus": "Modèle de référence proposé",
+    "ctaLabel": "Parler de votre maintenance de sécurité",
+    "invite": "Apportez votre processus de déploiement, qui applique les correctifs aujourd’hui et ce qui vous permet de dire qu’une réparation est terminée. Nous verrons quelle maintenance peut tourner seule et quelles décisions restent à votre équipe.",
+    "steps": [
+      "Inventorier ce qui tourne",
+      "Réparer depuis la production",
+      "Réintégrer en développement",
+      "Refuser la régression"
+    ],
+    "proof": {
+      "heading": "La réparation survivra-t-elle à la prochaine version ?",
+      "description": "Une API de réservation fictive : la production est réparée à partir de sa propre version, un build de fonctionnalité plus récent embarque toujours l’ancien parseur, et le contrôle de déploiement décide si le correctif survit.",
+      "url": "/fr/os",
+      "label": "Voir comment HD OS accompagne une application en production"
+    },
+    "media": null,
+    "image": {
+      "src": "/articles/mesh/production-led-security-maintenance.svg",
+      "alt": "Formes filaires reliées : un bouclier, une clé et une horloge.",
+      "width": 1200,
+      "height": 160,
+      "caption": "Illustration en maillage."
+    },
+    "headerImage": {
+      "src": "/articles/mesh/production-led-security-maintenance.svg",
+      "alt": "Formes filaires reliées : un bouclier, une clé et une horloge.",
+      "width": 1200,
+      "height": 160
+    },
+    "heroImage": {
+      "src": "/articles/orchestra/lasting-security-fix-v1.jpg",
+      "alt": "Le même composant réparé apparaît dans un serveur en service et dans son prochain assemblage.",
+      "width": 1600,
+      "height": 900
+    },
+    "shareArtworkOnly": true,
+    "visualization": {
+      "kind": "repair",
+      "takeaway": "Un correctif de sécurité est terminé quand il survit à la version suivante.",
+      "description": "Un exemple avec une API de réservation fictive. La production fait tourner la version A pendant que le développement est passé à la branche B. Quand le parseur HTTP embarqué a besoin d’un correctif de sécurité, la maintenance construit A + correctif à partir de la production et le fait passer par le contrôle de déploiement, qui enregistre ce correctif comme exigé. Un build ultérieur issu de B est plus récent et passe ses tests, mais embarque toujours l’ancien parseur. Un contrôle qui vérifie les correctifs exigés le refuse et charge un responsable de réintégrer le correctif dans B. Un contrôle qui ne regarde que l’ordre des versions le laisse passer, et la production fait de nouveau tourner le parseur vulnérable. Figure en anglais.",
+      "sources": [
+        {
+          "label": "Git: merging fixes upwards",
+          "url": "https://git-scm.com/docs/gitworkflows#_merging_upwards"
+        },
+        {
+          "label": "GitLab: deployment safety",
+          "url": "https://docs.gitlab.com/ci/environments/deployment_safety/"
+        },
+        {
+          "label": "Red Hat: backporting security fixes",
+          "url": "https://access.redhat.com/security/updates/backporting"
+        }
+      ],
+      "download": "/articles/orchestra-os/repair-survival.png",
+      "reviewed": "13 octobre 2026"
+    },
+    "figures": [
+      {
+        "kind": "effort",
+        "title": "Où va l’effort ?",
+        "takeaway": "Analysez ce que les clients utilisent. Réparez-le là d’abord.",
+        "description": "Un même avis de sécurité sur le parseur HTTP de l’API de réservation suit deux circuits, au même rythme. Dans la boucle de développement, des scanners sur quatre environnements lèvent quatre alertes, dont trois sur des serveurs qu’aucun client ne touche, et le correctif passe six étapes manuelles, dont la relecture, la validation en préproduction et une approbation de changement qui attend la fenêtre de livraison : la production est protégée à l’étape 8 sur 8. Dans le circuit piloté par la production, l’analyse porte sur ce qui est en ligne, lève un seul constat avec un seul responsable, répare la version en service selon la politique convenue et la vérifie en production : la production est protégée à l’étape 4 sur 5, le correctif est ensuite réintégré en développement et la CI garde ses contrôles avant livraison. Figure en anglais.",
+        "sources": [
+          {
+            "label": "DORA: streamlining change approval",
+            "url": "https://dora.dev/capabilities/streamlining-change-approval/"
+          },
+          {
+            "label": "Amazon Inspector: rescanning images for new vulnerabilities",
+            "url": "https://docs.aws.amazon.com/inspector/latest/user/scanning-ecr.html"
+          }
+        ],
+        "download": "/articles/orchestra-os/effort-flow.png",
+        "reviewed": "13 octobre 2026"
+      }
+    ],
+    "publishedAt": null
+  },
+  {
+    "slug": "exploitation-application-apres-lancement",
+    "translationOf": "app-operations-after-launch",
+    "title": "Votre application fonctionne. Qui s’en occupe maintenant ?",
+    "seoTitle": "Exploitation d’une application après le lancement : ce qu’il faut confier, ce qu’il faut garder",
+    "excerpt": "Une application en production crée cinq tâches chaque semaine. Donnez-leur des responsables désignés, des agents encadrés et des preuves, et gardez les décisions. À quoi cela ressemble, et les questions à poser à ceux qui font tourner votre application.",
+    "shareLine": "Après le lancement, gardez les décisions et confiez les tâches.",
+    "order": 13,
+    "topic": "Exploitation d’une application",
+    "example": "HD OS",
+    "tags": [
+      "operations",
+      "agents"
+    ],
+    "exampleStatus": "Utilisé d’abord pour nos propres applications",
+    "ctaLabel": "Présenter votre application",
+    "invite": "Parlez-nous de votre application, de qui la fait tourner aujourd’hui et de la tâche que vous confieriez en premier. Nous conviendrons de ce qu’il faut connecter, de qui en est responsable et des preuves qui montrent que ça fonctionne.",
+    "steps": [
+      "Désigner les responsables",
+      "Connecter les cinq tâches",
+      "Vérifier chaque connexion",
+      "Garder les décisions"
+    ],
+    "proof": {
+      "heading": "Qui prend en charge la semaine ?",
+      "description": "Nous utilisons HD OS pour faire tourner nos propres applications. L’exemple montre comment une application de réservation pourrait connecter les cinq tâches, avec un responsable désigné et une vérification pour chacune.",
+      "url": "/fr/os",
+      "label": "Découvrir HD OS"
+    },
+    "media": null,
+    "image": {
+      "src": "/articles/mesh/app-operations-after-launch.svg",
+      "alt": "Formes filaires reliées : un portail, un bouclier et un graphique.",
+      "width": 1200,
+      "height": 160,
+      "caption": "Illustration en maillage."
+    },
+    "headerImage": {
+      "src": "/articles/mesh/app-operations-after-launch.svg",
+      "alt": "Formes filaires reliées : un portail, un bouclier et un graphique.",
+      "width": 1200,
+      "height": 160
+    },
+    "heroImage": {
+      "src": "/articles/orchestra/app-operations-v1.jpg",
+      "alt": "Une application en état de marche repose sur un support de maintenance, avec un composant accessible, une cartouche de sauvegarde et un cadran de contrôle.",
+      "width": 1600,
+      "height": 900
+    },
+    "shareArtworkOnly": true,
+    "visualization": {
+      "kind": "operating-week",
+      "takeaway": "Gardez les décisions. Confiez les tâches.",
+      "description": "Une semaine fictive d’une application de réservation en production : un avis de sécurité le lundi, un client qui ne parvient pas à terminer sa réservation le mardi, une livraison le mercredi, une baisse des inscriptions le jeudi et une panne à 2 h 10 le samedi. Quand le fondateur fait tout lui-même, les cinq tâches lui reviennent, et la trace reste dans une boîte mail, un onglet ou sa mémoire. Dans l’exemple HD OS, un agent prend en charge le travail courant, un responsable désigné répond de chaque tâche et le registre d’exploitation montre le résultat. Seules deux décisions remontent, avec leurs éléments : rembourser ou non le client, et revenir à l’ancien formulaire d’inscription ou corriger le nouveau. Figure en anglais.",
+      "sources": [
+        {
+          "label": "Comment une application rejoint HD OS",
+          "url": "/fr/os"
+        },
+        {
+          "label": "Maintenance de sécurité pilotée par la production",
+          "url": "/fr/articles/maintenance-securite-pilotee-par-la-production"
+        }
+      ],
+      "download": "/articles/orchestra-os/operating-week.png",
+      "reviewed": "13 octobre 2026"
+    },
+    "publishedAt": null
+  },
+  {
+    "slug": "interface-informe-agents-agissent",
+    "translationOf": "agent-driven-ui-intelligence-and-action",
+    "title": "La nouvelle donne : l’interface informe, les agents agissent",
+    "seoTitle": "L’interface informe, les agents agissent : un aperçu de Traction",
+    "excerpt": "Un aperçu de Traction tel qu’il tourne aujourd’hui : le tableau montre ce que font le Growth Manager et le Builder, et ce qu’ils ont livré. Les agents font le travail. Nous décidons de ce qui sera fait.",
+    "shareLine": "L’interface informe. Les agents agissent.",
+    "order": 14,
+    "topic": "Un aperçu de Traction",
+    "example": "Traction",
+    "tags": [
+      "agents",
+      "ui",
+      "operations"
+    ],
+    "exampleStatus": "Our Orchestra board · 24 October 2026",
+    "ctaLabel": "Présenter votre application",
+    "invite": "Dites-nous ce que vous faites tourner et ce qui demande encore votre attention. Nous vous montrerons ce que votre tableau et ses agents prendraient en charge.",
+    "steps": [],
+    "proof": {
+      "description": "Real screenshots of our Orchestra board in Traction on 24 October 2026: the Growth Manager composer, a request queued and picked up, and the Builder’s verified result.",
+      "url": "/articles/traction-peek/gm-working.webp",
+      "label": "Enregistrer la capture",
+      "heading": "Un aperçu de Traction"
+    },
+    "media": null,
+    "image": {
+      "src": "/articles/mesh/agent-driven-ui-intelligence-and-action.svg",
+      "alt": "Formes filaires reliées : un œil, une clé et un livre ouvert.",
+      "width": 1200,
+      "height": 160,
+      "caption": "Illustration en maillage."
+    },
+    "headerImage": {
+      "src": "/articles/mesh/agent-driven-ui-intelligence-and-action.svg",
+      "alt": "Formes filaires reliées : un œil, une clé et un livre ouvert.",
+      "width": 1200,
+      "height": 160
+    },
+    "heroImage": {
+      "src": "/articles/orchestra/intel-and-action-v1.jpg",
+      "alt": "Un tableau d’observation montre le travail qui avance dans un mécanisme, à côté d’une commande d’approbation manuelle.",
+      "width": 1600,
+      "height": 900
+    },
+    "shareArtworkOnly": true,
+    "visualization": {
+      "kind": "traction-peek",
+      "title": "Un aperçu de Traction",
+      "takeaway": "The agents at work on our Orchestra board. Screenshots from 24 October 2026: a request saved at 04:45, the Growth Manager working at 04:47, and an earlier Builder result at 04:30.",
+      "description": "Captures du tableau Hyperdrift, celui de notre propre site, dans Traction. La conversation du Growth Manager reste à côté du tableau d’une vue à l’autre. Dans la zone de saisie, une question ouvre une analyse et une demande de travail autorise une action. Une proposition attend une décision, avec « Valider et lancer », « Modifier » et « Refuser ». Un résultat du Builder revient avec ses vérifications. Rien n’est mis en scène : les captures sont recadrées, pas retouchées, et les coordonnées de contacts sont masquées.",
+      "sources": [],
+      "download": "/articles/traction-peek/gm-working.webp",
+      "reviewed": "24 octobre 2026",
+      "evidenceLabel": "Captures du tableau Hyperdrift dans Traction · recadrées, pas retouchées."
+    },
+    "publishedAt": null
+  },
+  {
+    "slug": "donner-leur-chance-aux-fondateurs-motives",
+    "translationOf": "give-motivated-founders-a-fair-chance",
+    "title": "Donner leur chance aux fondateurs motivés",
+    "seoTitle": "Motivation des fondateurs : pourquoi j’ai créé Traction",
+    "excerpt": "Pourquoi j’ai créé Traction : donner aux fondateurs motivés une aide continue pour transformer leur vision en croissance.",
+    "shareLine": "Le potentiel d’un fondateur mérite d’être jugé sur autre chose que son aisance à pitcher ou son carnet d’adresses.",
+    "order": 21,
+    "topic": "Traction · Partie un",
+    "example": "Motivation",
+    "tags": [
+      "agents",
+      "operations"
+    ],
+    "exampleStatus": "Le point de vue du fondateur",
+    "ctaLabel": "Présenter votre application",
+    "invite": "Parlez-nous de votre application, des personnes qu’elle pourrait aider et de ce qui vous freine. Nous verrons où Traction peut vous être utile.",
+    "steps": [],
+    "proof": {
+      "heading": "Relier le travail à votre vision",
+      "description": "Découvrir Traction et sa façon d’aider une application à grandir.",
+      "url": "https://hyperdrift.io/fr/traction",
+      "label": "Découvrir Traction"
+    },
+    "media": null,
+    "image": {
+      "src": "/articles/mesh/give-motivated-founders-a-fair-chance.svg",
+      "alt": "Formes filaires reliées : une cible, une bulle de conversation et un graphique.",
+      "width": 1200,
+      "height": 160,
+      "caption": "Illustration en maillage."
+    },
+    "headerImage": {
+      "src": "/articles/mesh/give-motivated-founders-a-fair-chance.svg",
+      "alt": "Formes filaires reliées : une cible, une bulle de conversation et un graphique.",
+      "width": 1200,
+      "height": 160
+    },
+    "heroImage": {
+      "src": "/articles/orchestra/founder-fair-chance-v1.jpg",
+      "alt": "Un produit inachevé repose dans une structure de soutien, entre des outils de construction et des conversations avec des clients.",
+      "width": 1600,
+      "height": 900
+    },
+    "shareArtworkOnly": true,
+    "visualization": {
+      "kind": "editorial",
+      "title": "Relier le travail à la vision",
+      "image": "/articles/traction-motivation/vision-work-learning.svg",
+      "alt": "La vision du fondateur oriente le choix des initiatives qui valent la peine. L’équipe agit et vérifie ce qui a changé pour les clients. Ces éléments éclairent l’action suivante.",
+      "takeaway": "La vision du fondateur donne une direction au travail ; ce qu’on observe chez les clients éclaire l’action suivante.",
+      "description": "Une vue d’ensemble de l’argument de cet article. Choisir un travail qui sert la vision, le mener à terme et examiner ce qui a changé pour les clients avant de choisir l’initiative suivante. Elle décrit une façon de travailler, pas un résultat de croissance mesuré. Figure en anglais.",
+      "sources": [
+        {
+          "label": "Traction : comment ça marche",
+          "url": "https://hyperdrift.io/fr/traction/how-it-works"
+        }
+      ],
+      "download": "/articles/traction-motivation/vision-work-learning.png",
+      "reviewed": "11 novembre 2026",
+      "evidenceLabel": "La façon de travailler proposée par le fondateur."
+    },
+    "publishedAt": null
+  },
+  {
+    "slug": "evaluations-avant-les-regles",
+    "translationOf": "alignment-before-rules",
+    "title": "Des évaluations avant les règles : ce que nos agents m’ont appris sur l’alignement",
+    "seoTitle": "Évaluer avant d’ajouter des règles : aligner des agents IA",
+    "excerpt": "Ce que quatorze jours de sessions de nos propres agents IA m’ont appris sur l’alignement, et pourquoi une équipe humaine apprend la même leçon.",
+    "shareLine": "Près de la moitié des conversations d’un des deux outils n’ont ouvert aucune des méthodes que nous avions écrites. Aucune règle n’y remédie.",
+    "order": 22,
+    "topic": "Traction · Partie deux",
+    "example": "Alignment",
+    "tags": [
+      "agents",
+      "operations"
+    ],
+    "exampleStatus": "Mesuré sur nos propres agents",
+    "ctaLabel": "Présenter votre application",
+    "invite": "Parlez-nous de votre application, des personnes qu’elle pourrait aider et de ce qui vous freine. Nous verrons où Traction peut vous être utile.",
+    "steps": [],
+    "proof": {
+      "heading": "Découvrir le fonctionnement de Traction",
+      "description": "Découvrir Traction et sa façon d’aider une application à grandir.",
+      "url": "https://hyperdrift.io/fr/traction",
+      "label": "Découvrir Traction"
+    },
+    "media": null,
+    "image": {
+      "src": "/articles/mesh/alignment-before-rules.svg",
+      "alt": "Formes filaires reliées : une cible, une bulle de conversation et un graphique.",
+      "width": 1200,
+      "height": 160,
+      "caption": "Illustration en maillage."
+    },
+    "headerImage": {
+      "src": "/articles/mesh/alignment-before-rules.svg",
+      "alt": "Formes filaires reliées : une cible, une bulle de conversation et un graphique.",
+      "width": 1200,
+      "height": 160
+    },
+    "heroImage": {
+      "src": "/articles/traction-alignment/evals-lens-v1.jpg",
+      "alt": "Une haute pile de fiches de papier se dresse à côté d’un petit bloc ivoire qu’une loupe dorée examine sous un faisceau de lumière chaude.",
+      "width": 1600,
+      "height": 900
+    },
+    "shareArtworkOnly": true,
+    "publishedAt": null
+  },
+  {
+    "slug": "trop-d-evaluations-tue-l-evaluation",
+    "translationOf": "too-much-eval-is-evil",
+    "title": "Trop d’évaluations tue l’évaluation",
+    "seoTitle": "Trop d’évaluations tue l’évaluation : aligner des agents IA avec une philosophie commune",
+    "excerpt": "Quand chaque erreur vaut à un agent une règle et une vérification de plus, il peut toutes les passer et manquer quand même l’essentiel. Chez Hyperdrift, nous donnons aux agents une philosophie commune, chargeons des skills quand le travail l’exige et demandons ce que chaque évaluation nous apprend sur le résultat.",
+    "shareLine": "Un agent peut respecter chaque règle, passer chaque vérification et manquer quand même l’essentiel.",
+    "order": 24,
+    "topic": "Traction · Partie trois",
+    "example": "Evals",
+    "tags": [
+      "agents",
+      "operations"
+    ],
+    "exampleStatus": "Travaux de recherche et nos propres agents",
+    "ctaLabel": "Présenter votre application",
+    "invite": "Parlez-nous de votre application, des personnes qu’elle pourrait aider et de ce qui vous freine. Nous verrons où Traction peut vous être utile.",
+    "steps": [],
+    "proof": {
+      "heading": "Découvrir le fonctionnement de Traction",
+      "description": "Découvrir Traction et sa façon d’aider une application à grandir.",
+      "url": "https://hyperdrift.io/fr/traction",
+      "label": "Découvrir Traction"
+    },
+    "media": null,
+    "image": {
+      "src": "/articles/mesh/too-much-eval-is-evil.svg",
+      "alt": "Formes filaires reliées : une cible, une bulle de conversation et un graphique.",
+      "width": 1200,
+      "height": 160,
+      "caption": "Illustration en maillage."
+    },
+    "headerImage": {
+      "src": "/articles/mesh/too-much-eval-is-evil.svg",
+      "alt": "Formes filaires reliées : une cible, une bulle de conversation et un graphique.",
+      "width": 1200,
+      "height": 160
+    },
+    "heroImage": {
+      "src": "/articles/traction-alignment/evals-probes-v1.jpg",
+      "alt": "Quatre fines sondes dorées pointent vers un bloc ivoire en escalier, tenu dans un support de test doré ; leurs pointes brillent d’un vert menthe.",
+      "width": 1600,
+      "height": 900
+    },
+    "shareArtworkOnly": true,
+    "publishedAt": null
+  }
+]

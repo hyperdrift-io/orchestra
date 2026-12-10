@@ -189,3 +189,12 @@
 .app-read-result li strong { color: var(--cream); font-weight: 500; line-height: 1.4; }
 .app-read-result .button { justify-self: start; margin: 0; }
 .app-read-result .small { margin: 0; }
+
+/* The reading list after the trial: every article related to Traction, in the page's language where one exists. */
+.traction-reading { display: grid; grid-template-columns: 1fr 1.15fr; gap: 1.25rem 36px; align-items: start; border-top: 1px solid var(--line); border-bottom: 0; }
+.traction-reading h2 { margin: 0; }
+.traction-reading-list { display: grid; gap: 1.1rem; margin: 0; padding: 0; list-style: none; }
+.traction-reading-list a { color: var(--cream); font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.15rem; line-height: 1.25; text-decoration-color: var(--line); }
+.traction-reading-list a:hover { color: var(--gold); }
+.traction-reading-list p { margin: .3rem 0 0; font-size: .9rem; }
+@media (max-width: 800px) { .traction-reading { grid-template-columns: 1fr; } }

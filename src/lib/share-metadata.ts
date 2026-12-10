@@ -31,10 +31,12 @@ export const brandShareImage = {
   alt: brandAlt,
 };
 
-export function articleShareImage(article: ArticleSummary) {
+/** A French article shares its own card at /fr/articles/<slug>/opengraph-image, branded by the English article it translates. */
+export function articleShareImage(article: ArticleSummary & { translationOf?: string }, lang: 'en' | 'fr' = 'en') {
+  const brandSlug = article.translationOf ?? article.slug;
   const artwork = article.heroImage ? article.topic + JSON.stringify(article.heroImage) + readFileSync(join(process.cwd(), 'public', article.heroImage.src)).toString('base64') : '';
-  const version = digest(identity + (isTractionArticle(article.slug) ? tractionIdentity : '') + JSON.stringify(['article-card-v3', article.shareArtworkOnly, article.title, article.shareLine, article.steps, article.example, article.exampleStatus]) + artwork);
-  const url = `https://hyperdrift.io/articles/${article.slug}/opengraph-image?v=${version}`;
+  const version = digest(identity + (isTractionArticle(brandSlug) ? tractionIdentity : '') + JSON.stringify(['article-card-v3', article.shareArtworkOnly, article.title, article.shareLine, article.steps, article.example, article.exampleStatus]) + artwork);
+  const url = `https://hyperdrift.io${lang === 'fr' ? '/fr' : ''}/articles/${article.slug}/opengraph-image?v=${version}`;
   return { url, secureUrl: url, width: 1200, height: 630, type: 'image/png', alt: `${article.title}. ${article.heroImage?.alt ?? article.shareLine}` };
 }
 

@@ -3,12 +3,15 @@ import {allArticles} from '@/site/catalogue';
 import {enquiryCopy} from '@/data/enquiry-copy';
 import {metadataCopy} from '@/site/traction/page-copy';
 import {panels,frenchHref,type Panel} from '@/site/traction/routes';
+import {visibleFrenchArticles} from '@/lib/article-translations';
 
 const french=[
   ...(Object.keys(panels) as Panel[]).map(panel=>[...metadataCopy[panel].fr,frenchHref(panels[panel])]),
   [enquiryCopy.fr.title,enquiryCopy.fr.description,'/fr/contact'],
   ['Confidentialité','Ce site fonctionne sans cookies. Les pages vues sont comptées à chaque chargement avec PostHog, hébergé dans l’Union européenne. Aucune session n’est enregistrée.','/fr/confidentialite'],
 ];
+// Published French articles only, like the English list below.
+const frenchArticles=()=>visibleFrenchArticles().filter(a=>a.publishedAt&&Date.parse(a.publishedAt)<=Date.now()).map(a=>[a.title,a.excerpt,'/fr/articles/'+a.slug]);
 export const revalidate=60;
 export function GET(){return new Response(`# Hyperdrift
 
@@ -29,7 +32,7 @@ export function GET(){return new Response(`# Hyperdrift
 
 ## En français
 
-${french.map(([title,description,path])=>`- [${title}](https://hyperdrift.io${path}): ${description}`).join('\n')}
+${[...french,...frenchArticles()].map(([title,description,path])=>`- [${title}](https://hyperdrift.io${path}): ${description}`).join('\n')}
 
 ## Published articles
 

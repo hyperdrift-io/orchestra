@@ -23,7 +23,7 @@ export function TractionPage({panel,lang}: {panel:Panel;lang:Language}) {
   const [name,description]=metadataCopy[panel][lang];
   return <>
     <PageJsonLd path={lang==='fr'?frenchHref(panels[panel]):panels[panel]} lang={lang} name={name} description={description}/>
-    <link rel="stylesheet" href="/assets/traction-page.css?v=10"/>
+    <link rel="stylesheet" href="/assets/traction-page.css?v=11"/>
     <div dangerouslySetInnerHTML={{__html:tractionHtml(panel,lang)}}/>
     <Script src="/assets/traction-page.js?v=9" strategy="afterInteractive"/>
     <Script src="/assets/traction-site-read.js?v=4" strategy="afterInteractive"/>

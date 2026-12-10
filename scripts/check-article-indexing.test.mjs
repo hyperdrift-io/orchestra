@@ -153,3 +153,30 @@ test('unsetting the preview flag and resealing preserves the compiled preview ho
   f.write('.next/required-server-files.json', { config: { env: {} } });
   assert.throws(() => seal(f.root, { now }), /missing from the actual build/);
 });
+test('a French article is its own page at /fr/articles/<slug>, reviewed apart from the shared templates', t => {
+  const f = fixture(t);
+  f.approve();
+  const before = inventory(f.root);
+  const french = { slug: 'reponse-utile', translationOf: 'example', title: 'Une réponse utile', publishedAt: null };
+  f.write('src/data/articles.fr.json', [french]); f.write('content/articles/fr/reponse-utile.md', '# Une réponse utile');
+  const after = inventory(f.root);
+  // The French catalogue is content: adding or editing it leaves every English review current.
+  assert.equal(after.template_sha256, before.template_sha256);
+  assert.ok(!Object.keys(after.template_files).includes('src/data/articles.fr.json'));
+  assert.deepEqual(after.articles.map(article => article.url), ['https://hyperdrift.io/articles/example', 'https://hyperdrift.io/fr/articles/reponse-utile']);
+  assert.ok(Object.keys(after.articles[1].material.files).includes('content/articles/fr/reponse-utile.md'));
+  assert.deepEqual(check(f.root, { now }).findings, []);
+  // Dated, it needs its own receipt like any article.
+  f.write('src/data/articles.fr.json', [{ ...french, publishedAt: '2026-12-02T09:00:00Z' }]);
+  assert.deepEqual(check(f.root, { now }).findings, ['reponse-utile: indexing review missing or stale (content, metadata, assets or templates changed)']);
+});
+test('slugs are unique per URL, and a translation names an existing English article', t => {
+  const f = fixture(t);
+  f.write('content/articles/fr/example.md', '# Même slug');
+  f.write('src/data/articles.fr.json', [{ slug: 'example', translationOf: 'example', publishedAt: null }]);
+  assert.equal(inventory(f.root).articles[1].url, 'https://hyperdrift.io/fr/articles/example');
+  f.write('src/data/articles.fr.json', [{ slug: 'exemple', translationOf: 'example', publishedAt: null }, { slug: 'exemple', translationOf: 'example', publishedAt: null }]);
+  assert.throws(() => inventory(f.root), /duplicate article slug: exemple/);
+  f.write('src/data/articles.fr.json', [{ slug: 'exemple', translationOf: 'missing', publishedAt: null }]);
+  assert.throws(() => inventory(f.root), /Translation of an unknown article: fr\/articles\/exemple/);
+});

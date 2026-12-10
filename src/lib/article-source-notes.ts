@@ -1,4 +1,5 @@
 import { visibleArticles } from './article-catalogue';
+import { visibleFrenchArticles } from './article-translations';
 
 export type { SourceNote } from './article-experience/model';
 import type { SourceNote } from './article-experience/model';
@@ -111,6 +112,8 @@ const notes: Record<string, SourceNote> = {
 };
 
 export function articleSourceNote(url: string): SourceNote | undefined { if (notes[url]) return notes[url];
+  const french = url.startsWith('/fr/articles/') && visibleFrenchArticles().find((item) => `/fr/articles/${item.slug}` === url);
+  if (french) return { title: french.title, by: french.publishedAt ? 'Hyperdrift · article lié' : 'Hyperdrift · aperçu éditorial' };
   const article = url.startsWith('/articles/') && visibleArticles().find((item) => `/articles/${item.slug}` === url);
   return article ? { title: article.title, by: article.publishedAt ? 'Hyperdrift · related article' : 'Hyperdrift · editorial preview' } : undefined; }
 

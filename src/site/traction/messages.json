@@ -790,5 +790,9 @@
   "seeWhatYouGetInTheTractionTrial": {
     "en": "See what you get in the Traction trial →",
     "fr": "Voir ce que comprend l’essai Traction →"
+  },
+  "tractionReadingTitle": {
+    "en": "Field notes on Traction",
+    "fr": "Articles autour de Traction"
   }
 }

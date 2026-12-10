@@ -5,6 +5,7 @@ import { LinkPreview } from '@/components/LinkPreview';
 
 import { useEffect, useState } from 'react';
 import type { ArticleSummary, ArticleVisual } from '@/lib/article-catalogue';
+import { articleText, readingLabels, type ArticleLanguage } from '@/lib/article-language';
 import { InterfaceFigure } from '@/components/InterfaceFigure';
 import type { FigureSvg } from '@/lib/ui-accessibility-figure-svg';
 import { RepairSurvival } from '@/components/visuals/RepairSurvival';
@@ -129,13 +130,16 @@ function BriefOrder() {
 const visuals = { transaction: TransactionMap, streaming: StreamingSequence, authority: AuthorityMap, brief: BriefOrder, repair: RepairSurvival, 'operating-week': OperatingWeek, effort: EffortFlow, fleet: FleetCompound, 'traction-peek': TractionPeek, 'conversation-trace': ConversationTrace, 'conventions-reach': ConventionsReach, 'review-timeline': ReviewTimeline, 'mermaid-comparison': MermaidComparison, 'clear-mermaid-editor': ClearMermaidEditor } as const;
 
 /** The article's main visual by default; a body figure when `visual` and `id` are given. */
-export function ArticleVisualization({ article, figureSvg, visual = article.visualization, id = 'article-proof' }: { article: ArticleSummary; figureSvg?: FigureSvg; visual?: ArticleVisual; id?: string }) {
+export function ArticleVisualization({ article, figureSvg, visual = article.visualization, id = 'article-proof', lang = 'en' }: { article: ArticleSummary; figureSvg?: FigureSvg; visual?: ArticleVisual; id?: string; lang?: ArticleLanguage }) {
   if (!visual) return null;
   if (visual.kind === 'ui-accessibility') return <InterfaceFigure article={article} svg={figureSvg} />;
   const Visual = visual.kind === 'editorial' ? null : visuals[visual.kind];
+  const t = articleText[lang];
+  // The interactive figures exist in English only; a French page says so to assistive technology.
+  const figure = Visual && (lang === 'fr' ? <div lang="en" style={{ display: 'contents' }}><Visual /></div> : <Visual />);
   return <figure id={id} data-article-visual="" aria-label={id === 'article-proof' ? article.proof.heading ?? visual.takeaway : visual.title ?? visual.takeaway}>
-    {Visual ? <Visual /> : <img src={visual.image} alt={visual.alt ?? visual.description} loading="lazy" style={{ width: '100%', height: 'auto' }} />}
-    <figcaption>{visual.takeaway}{visual.download && <> <a href={visual.download} download>Save the visual ↓</a></>}</figcaption>
-    <details><summary>{visual.sources.length ? 'Explanation and primary sources' : 'Test details'}</summary><p>{visual.description}</p><ul>{visual.sources.map((source) => <li key={source.url}><LinkPreview citation href={source.url}>{source.label}</LinkPreview></li>)}</ul><small>Reviewed {visual.reviewed ?? '22 September 2026'} · {visual.evidenceLabel ?? 'Illustrative design, not a client result.'}</small></details>
+    {figure || <img src={visual.image} alt={visual.alt ?? visual.description} loading="lazy" style={{ width: '100%', height: 'auto' }} />}
+    <figcaption>{visual.takeaway}{visual.download && <> <a href={visual.download} download>{t.saveVisual}</a></>}</figcaption>
+    <details><summary>{visual.sources.length ? t.sources : t.testDetails}</summary><p>{visual.description}</p><ul>{visual.sources.map((source) => <li key={source.url}><LinkPreview citation href={source.url} labels={readingLabels(lang)}>{source.label}</LinkPreview></li>)}</ul><small>{t.reviewed} {visual.reviewed ?? '22 September 2026'} · {visual.evidenceLabel ?? t.illustrative}</small></details>
   </figure>;
 }

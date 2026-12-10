@@ -1,5 +1,6 @@
 import { ImageResponse } from 'next/og';
-import { visibleArticles } from '@/lib/article-catalogue';
+import { visibleArticles, type ArticleSummary } from '@/lib/article-catalogue';
+import { visibleFrenchArticles } from '@/lib/article-translations';
 import { isTractionArticle } from '@/lib/traction-brand';
 import { meshLogoImage } from '@/lib/share-brand';
 import { readFile } from 'node:fs/promises';
@@ -14,7 +15,19 @@ export default async function Image({ params }: { params: Promise<{ slug: string
   const slug = (await params).slug;
   const entry = visibleArticles().find((item) => item.slug === slug);
   if (!entry) return new Response('Not found', { status: 404 });
-  const traction = isTractionArticle(slug);
+  return articleCard(entry, slug);
+}
+
+/** A French article's card: its own words, with the brand of the English article it translates. */
+export async function FrenchImage({ params }: { params: Promise<{ slug: string }> }) {
+  const slug = (await params).slug;
+  const entry = visibleFrenchArticles().find((item) => item.slug === slug);
+  if (!entry) return new Response('Not found', { status: 404 });
+  return articleCard(entry, entry.translationOf);
+}
+
+async function articleCard(entry: ArticleSummary, brandSlug: string) {
+  const traction = isTractionArticle(brandSlug);
   const logo = traction ? `data:image/png;base64,${(await readFile(join(process.cwd(), 'public/brand/traction/lockup-share.png'))).toString('base64')}` : await meshLogoImage();
   if (entry.heroImage) {
     const artwork = await readFile(join(process.cwd(), 'public', entry.heroImage.src));

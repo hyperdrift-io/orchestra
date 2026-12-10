@@ -1,12 +1,8 @@
-import type { ArticleShareLabels } from './article-experience/components';
+import { articleText, shareLabels, type ArticleLanguage } from './article-language';
 
-const labels: ArticleShareLabels = {
-  share: 'Share', heading: 'Share this article', copy: 'Copy link', more: 'More options', close: 'Close sharing',
-  copied: 'Link copied.', manualCopy: 'Select and copy this link.', linkField: 'Article link',
-};
-export function articleShareView(title: string, text: string, canonical: string, imagePath?: string, slug?: string) {
-  return { title, text, canonical, labels, actions: [
+export function articleShareView(title: string, text: string, canonical: string, imagePath?: string, slug?: string, lang: ArticleLanguage = 'en') {
+  return { title, text, canonical, labels: shareLabels[lang], actions: [
     { id: 'linkedin', label: 'LinkedIn', href: `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(canonical)}` },
-    ...(imagePath && slug ? [{ id: 'card', label: 'Download card', href: imagePath, download: `${slug}.png` }] : []),
+    ...(imagePath && slug ? [{ id: 'card', label: articleText[lang].shareCard, href: imagePath, download: `${slug}.png` }] : []),
   ] };
 }

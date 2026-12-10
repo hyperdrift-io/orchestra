@@ -28,6 +28,8 @@ body > header.preview-header { position: relative; display: flex; justify-conten
 @media (min-width: 761px) {
   #article:has([data-article-hero]) > header:has(> small:not([data-reviewed])) { grid-template-areas: "crumb crumb" "status status" "topic art" "heading art" "summary art" "meta meta" "tags review"; }
   #article:has([data-article-hero]):has([data-article-brand]) > header { grid-template-areas: "crumb crumb" "topic art" "brand art" "heading art" "summary art" "meta meta" "tags review"; }
+  /* A Traction draft shows both its preview status and the Traction lockup. */
+  #article:has([data-article-hero]):has([data-article-brand]) > header:has(> small:not([data-reviewed])) { grid-template-areas: "crumb crumb" "status status" "topic art" "brand art" "heading art" "summary art" "meta meta" "tags review"; }
 }
 #article > header > [data-article-brand] { grid-area: brand; justify-self: start; margin: 0; min-height: 0; border-bottom: 0; }
 #article > header > [data-article-brand] img { width: 160px; height: auto; }

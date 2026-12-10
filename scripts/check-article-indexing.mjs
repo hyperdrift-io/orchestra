@@ -61,29 +61,37 @@ function localAsset(root, value) {
   const target = safePath(root, path);
   return existsSync(target) && !lstatSync(target).isDirectory() ? [path] : [];
 }
+// Each catalogue serves its articles under its own prefix; its entries are content, not shared templates.
+const catalogues = [['src/data/articles.json', 'articles', 'content/articles'], ['src/data/articles.fr.json', 'fr/articles', 'content/articles/fr']];
 export function inventory(siteRoot) {
   const root = realpathSync(siteRoot);
   const extensions = new Set(['.ts', '.tsx', '.js', '.jsx', '.css', '.json']);
   const templates = ['src', 'app', 'components', 'lib'].flatMap(dir => walk(root, dir))
-    .filter(path => extensions.has(extname(path)) && path !== 'src/data/articles.json');
+    .filter(path => extensions.has(extname(path)) && !catalogues.some(([file]) => file === path));
   templates.push(...readdirSync(root).filter(path => /^(?:next|astro)\.config\./.test(path) || ['package.json', 'package-lock.json'].includes(path)));
   for (const path of ['public/robots.txt', 'public/llms.txt']) if (existsSync(safePath(root, path))) templates.push(path);
   templates.push(...walk(root, 'public/fonts'));
   for (const path of ['public/assets/hyperdrift-logo.svg', 'public/brand/traction/lockup-share.png', 'public/brand/traction/og-dark.jpg']) if (existsSync(safePath(root, path))) templates.push(path);
   const template_files = fileMap(root, templates), template_sha256 = digest(template_files);
-  const catalogue = JSON.parse(readFileSync(safePath(root, 'src/data/articles.json'), 'utf8'));
-  if (!Array.isArray(catalogue)) throw new Error('Article catalogue must be an array');
-  const slugs = new Set();
-  const articles = catalogue.map(metadata => {
-    const slug = metadata.slug;
-    if (typeof slug !== 'string' || !/^[a-zA-Z0-9][a-zA-Z0-9_-]*$/.test(slug) || slugs.has(slug)) throw new Error(`Invalid or duplicate article slug: ${slug}`);
-    slugs.add(slug);
-    const bodyPath = `content/articles/${slug}.md`, bodyFile = safePath(root, bodyPath);
+  const urls = new Set(), english = new Set();
+  const articles = catalogues.flatMap(([file, prefix, content], index) => {
+    // The English catalogue is required; a translated catalogue joins when it exists.
+    if (index > 0 && !existsSync(safePath(root, file))) return [];
+    const catalogue = JSON.parse(readFileSync(safePath(root, file), 'utf8'));
+    if (!Array.isArray(catalogue)) throw new Error(`Article catalogue must be an array: ${file}`);
+    return catalogue.map(metadata => {
+    const slug = metadata.slug, url = `${origin}/${prefix}/${slug}`;
+    if (typeof slug !== 'string' || !/^[a-zA-Z0-9][a-zA-Z0-9_-]*$/.test(slug) || urls.has(url)) throw new Error(`Invalid or duplicate article slug: ${slug}`);
+    if (index === 0) english.add(slug);
+    else if (!english.has(metadata.translationOf)) throw new Error(`Translation of an unknown article: ${prefix}/${slug}`);
+    urls.add(url);
+    const bodyPath = `${content}/${slug}.md`, bodyFile = safePath(root, bodyPath);
     const body = existsSync(bodyFile) ? readFileSync(bodyFile, 'utf8') : '';
     const bodyAssets = [...body.matchAll(/(?:\]\(|[\s(="'])(\/[^/\s)<>"']+)/g)].map(match => match[1]);
     const paths = [bodyPath, ...[...strings(metadata), ...bodyAssets].flatMap(value => localAsset(root, value))];
     const material = { metadata, files: fileMap(root, paths) };
-    return { slug, url: `${origin}/articles/${slug}`, published_at: metadata.publishedAt, material, content_sha256: digest(material), template_sha256 };
+    return { slug, url, published_at: metadata.publishedAt, material, content_sha256: digest(material), template_sha256 };
+    });
   });
   return { schema_version: 1, destination: 'hyperdrift', origin, template_files, template_sha256, articles };
 }
