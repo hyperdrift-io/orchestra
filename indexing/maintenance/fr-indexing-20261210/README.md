@@ -1,0 +1,11 @@
+# French indexing metadata — 10 December 2026
+
+The same 20 already-public articles remain classified as existing_public. No readiness receipt was added and no new content was approved.
+
+Installed source: `a957a0a4daa689c1cdb4bef484d6d37ec0107df4`. Candidate: `779ca88ec9c5e80ef2b2f2c5c860038e3098f225`. The translated pages (Traction, how it works, partnership, HD OS, contact and privacy, in both languages) now declare English as `x-default` beside their `en` and `fr` alternates, name their other Open Graph locale and carry WebPage JSON-LD with `inLanguage` and the page they translate. The sitemap lists both languages for each pair and dates the French pages to 9 December. `llms.txt` lists the French pages with their reviewed titles and descriptions. An IndexNow key file is served from the site root. No visible copy changes. Ten shared rendering files changed, so the shared fingerprint moved. All article text, catalogue metadata and referenced assets are byte-identical. [Source comparison](source-preservation.json).
+
+A local production-mode Next build with ARTICLE_PREVIEW=true was served on loopback and compared with the public pages using the unchanged HD growth.indexer public_fingerprint implementation. All 20 responses returned HTTP 200 and all 20 semantic fingerprints match the public responses exactly, with no normalisation. [Rendered comparison](render-preservation.json). The preview artifact still fails production verification and will not be released.
+
+The baseline keeps its original observations, evidence and source revisions. A dated maintenance entry records this change and the prior template fingerprint. The ready registry remains empty. Previous baseline SHA-256: `36bafc404132885fe300bf7482ae5b2c56836b83960075e71da45778095a6b6f`. Amended baseline SHA-256: `1c410e45f153de004d00bba2083fd6b6fdd1b09e590507b09c60be861e223743`. The validator's trusted baseline constant and infra's pinned validator digest change together before activation.
+
+Yann asked on 10 December 2026 for the French landing page to be indexed properly on French engines; this release carries only the metadata and indexing changes. After activation, the release check reads the new live source and the 20 public pages again. This preserves earlier publication; it does not establish editorial quality, search-engine indexing or customer outcomes.
