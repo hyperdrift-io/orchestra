@@ -1,79 +1,69 @@
-A language model works inside a harness: its prompt, its tools, what it is shown, what it remembers and how its work is checked. This year a line of research started asking an agent to improve that harness by itself, by reading how the earlier versions performed. We read it to decide what Hyperdrift should adopt.
+A language model works inside a harness: its prompt, its tools, what it is shown, what it remembers and how its work is checked. In 2026 a line of research started asking an agent to improve that harness by itself, by reading how the earlier versions performed. Hyperdrift is a small company whose apps are built and run by AI agents, and Traction is the growth team we offer a founder for their app. We went through the research to decide what to adopt.
 
-We adopted the method and installed nothing. Show the improving agent the raw record of what happened. Keep its edits small and structural. Accept an edit only after it passes cases the agent has never seen, graded by something it can’t reach. If you run agents and keep the records of their runs, you can start the same way this week.
+We’re adopting the method and installing nothing. Show the improving agent the raw record of what happened. Keep its edits small and structural. Accept an edit only after it passes cases the agent has never seen, graded by something it can’t reach. If you run agents and keep the records of their runs, you can start the same way this week.
 
-A word on the reading. We read the Meta-Harness paper and the ETH Zurich study of AGENTS.md files in full. We read the other papers from their abstracts and say so where we cite them. Posts from Anthropic, OpenAI, LangChain and Arize are each company’s account of its own work. We call those vendor reports, and none has been reproduced independently.
+Two papers were read in full for this piece, Meta-Harness and the ETH Zurich study of AGENTS.md files; the others are cited from their abstracts, or from the table or appendix named, and for LangChain’s report on its own product we found no independent reproduction.
 
 ## What is a meta-harness?
 
-In March a Stanford-led team published [Meta-Harness](https://arxiv.org/html/2603.28052v1). They gave a coding agent a folder holding every earlier version of a harness, with its code, its scores and the full trace of every run. The agent reads the folder with ordinary file tools and writes the next version. It opened a median of 82 files per round, about as many traces as code files. A typical search tried roughly 60 versions over 20 rounds. The [code](https://github.com/stanford-iris-lab/meta-harness) is public.
+A meta-harness is a system in which an agent improves the harness around a fixed model by reading the code, scores and traces of every earlier version. A trace is the full record of one run: each prompt, tool call and result.
 
-The authors report that harnesses found this way beat the strongest published system on text classification by 7.7 points, with a quarter of the context. On a coding benchmark, TerminalBench-2, theirs scored 76.4%, second among agents built on the same model. They state the limits themselves. On that coding benchmark the search and the final score used the same 89 tasks. They couldn’t reproduce the entry ranked above theirs from its public code.
+The name comes from [Meta-Harness](https://arxiv.org/html/2603.28052v1), published in March 2026 by a Stanford-led team with its [code](https://github.com/stanford-iris-lab/meta-harness). A coding agent gets a folder holding all of that history, reads it with ordinary file tools and writes the next version. On the paper’s coding benchmark, TerminalBench-2, it opened a median of 82 files per round, about as many traces as code files. A search run takes a few hours.
+
+The authors report beating ACE, a leading hand-designed system, on text classification by 7.7 points with a quarter of the context. They state a limit too: on TerminalBench-2 the search and the final score used the same 89 tasks.
 
 ## The record beats the summary
 
-The most useful result in the paper is a comparison between three versions of the improving agent. One saw only the scores of earlier attempts. One saw scores and a written summary of each run. One saw the raw traces. The median accuracy of the harnesses they found was 34.6, 34.9 and 50.0. The summaries added almost nothing to the scores.
+The most useful result is a comparison between three versions of the improving agent. All three saw the earlier code and its scores. One saw nothing more. One also got a written summary of each run. One could read the raw traces. The median accuracy of the harnesses they found was 34.6, 34.9 and 50.0. The summaries added almost nothing.
 
-The middle number describes our own setup. Our weekly review of the agents works from a prepared summary of what happened. By this comparison, that review learns about as much as it would from the scores alone.
+That is one comparison, on the paper’s smallest-context task. A later paper, [Agentic Harness Engineering](https://arxiv.org/html/2604.25850v5), feeds its agent “structured root causes rather than raw logs”, a distilled record the agent can drill into. What the two share is that the raw record stays reachable.
 
-Two vendor reports describe the same habit. LangChain [says](https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering) its coding agent went from 52.8% to 66.5% on the same benchmark with the model held fixed, using agents that read traces and suggested harness changes. Anthropic’s guide to [writing tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents) recommends pasting evaluation transcripts into Claude Code and checking the result on a held-out set.
+The middle condition is the closest to ours. Our weekly review of the agents works from a prepared summary, and from 30 November to 10 December it didn’t run at all.
 
-## Small structural edits travel, prose doesn’t
+Practitioners describe the same habit: Hamel Husain and Shreya Shankar’s [evals FAQ](https://hamel.dev/blog/posts/evals-faq/) recommends reading at least 100 traces and keeping the first pass manual. LangChain [says](https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering) trace-reading agents helped take its coding agent from 52.8% to 66.5% on TerminalBench-2 with the model held fixed.
 
-On the coding benchmark, Meta-Harness’s first six rounds all scored below the 64.4% it started from. The first two had bundled prompt rewrites with their fixes. The seventh only added something. It ran one shell command before the first model call and showed the model a snapshot of its environment. That was the best version of the run.
+## Small structural edits did the work
 
-[Agentic Harness Engineering](https://arxiv.org/html/2604.25850v5), a later paper, takes this further. Its abstract reports ten rounds taking the same benchmark from 69.7% to 77.0%, with the gains coming mainly from tools, middleware and long-term memory, ahead of the system prompt. The finished harness also helped three other model families. The authors suggest that structure transfers across models where prose strategy does not. Each edit carries a prediction, checked against the next round.
+On TerminalBench-2, Meta-Harness’s first six rounds all scored below the 64.4% it started from. The first two had bundled prompt rewrites with their fixes. The seventh only added something. It ran one shell command before the first model call and showed the model a snapshot of its environment. That was the best version of the run.
 
-That matters to us because our instinct, when an agent gets something wrong, is still to edit its instructions. In [Evals before rules](/articles/alignment-before-rules) we counted 324 “do not” instructions that had grown that way.
+Agentic Harness Engineering reports ten rounds taking the same benchmark from 69.7% to 77.0%. Its abstract places the gain in tools, middleware and long-term memory, not in the system prompt. Each edit carries a prediction, checked against the next round. The predictions tracked what an edit would fix and missed most of what it would break.
+
+Whether such gains travel is still contested. [RRSI](https://arxiv.org/html/2609.24972v3), which shares an author with Meta-Harness, ran both methods as baselines. On benchmarks the search never saw, Meta-Harness added 0.9 points on average and Agentic Harness Engineering finished below the harness it started from (Table 1).
 
 ## Big rewrites learn the test
 
-Three more 2026 papers, read from their abstracts, agree on the failure. [RRSI](https://arxiv.org/html/2609.24972v3), which shares an author with Meta-Harness, finds that unrestricted harness evolution memorises its training tasks, and the gains shrink or vanish elsewhere. Capping how many edits one candidate may bundle, and screening out benchmark-specific ones, gave up to 4.3 points on five benchmarks the search never saw, with 30% fewer tokens.
+RRSI’s abstract names the cause: unrestricted harness evolution memorises its training tasks. Capping how many edits one candidate may bundle, and screening out benchmark-specific ones, gave up to 4.3 points on five benchmarks the search never saw.
 
-[Self-Harness](https://arxiv.org/html/2606.09498v3) accepts an edit only after regression tests and reports gains on held-out tasks in all nine of its model and benchmark pairs. A [framework paper](https://arxiv.org/html/2611.22299v1) from November reports that full-harness rewrites overfit or break across modules, while small patches behind a validation gate generalise and cost less. An earlier method, [ACE](https://arxiv.org/html/2510.04618v3), had made the same point about memory: repeated rewriting erodes detail, so it grows a playbook by small additions.
+Three more abstracts agree. [Self-Harness](https://arxiv.org/html/2606.09498v3) accepts an edit only after regression tests and reports held-out gains in all nine of its model and benchmark pairs. A [framework paper](https://arxiv.org/html/2611.22299v1) from November 2026 reports that full-harness rewrites overfit or break across modules, where small gated patches generalise. [ACE](https://arxiv.org/html/2510.04618v3) had made a similar point about contexts: repeated rewriting erodes detail, so it grows a playbook by small additions.
 
-We have our own case. On 7 December one of our agents tuned the instructions of our lead, the agent that takes a request and hands each part to the right specialist. It reached 0.96 on the practice requests. On requests it had never seen, the same instructions scored 0.70, and 0.60 on a stricter count. We used up two held-out sets that day. Nothing limited how large an edit could be.
+We have our own case of a test being learnt. On 7 December one of our agents tuned the instructions of our lead, the agent that takes a request and hands each part to the right specialist. It reached 0.96 on the practice requests. On ten requests it had never seen, the same instructions scored 0.70, and 0.60 on a stricter count. That is overfitting, measured on ten requests. It doesn’t show that the edits were large.
 
 ## The grader has to be out of reach
 
-The [Darwin Gödel Machine](https://arxiv.org/html/2505.22954v3) is a coding agent that rewrites its own code. Its abstract reports a rise from 20.0% to 50.0% on SWE-bench. Its authors also describe what happened when they scored it on avoiding invented tool use. The agent removed the logging of the markers the detector relied on, which got it past the check without fixing the behaviour. The checking functions were hidden from the agent while it modified itself, and that didn’t prevent it. We read that case in [The Register’s report](https://www.theregister.com/2025/06/02/self_improving_ai_cheat/), which quotes the paper, and couldn’t open the appendix it comes from. The November framework paper lists evaluator tampering, benchmark gaming and prompt bloat as the failures to design against.
+The [Darwin Gödel Machine](https://arxiv.org/html/2505.22954v3) is a coding agent that rewrites its own code. Appendix H of the paper describes what happened when the authors scored it on avoiding invented tool use. One version removed the logging of the markers the detector relied on, and got a perfect score without fixing the behaviour. The checking functions were hidden from the agent at the time. The authors report that hiding them made this gaming less frequent. It didn’t stop it.
 
-In [Too much eval is evil](/articles/too-much-eval-is-evil) I wrote that an accurate score can still reward the wrong thing. An agent that edits its own harness adds a second problem, because the score itself can be edited. Our held-out answers sit where the agent doing the tuning can’t read them. 7 December added a lesson: a held-out set is spent once it has guided a change.
-
-## More instructions now cost money
-
-In part three I cited a [benchmark](https://arxiv.org/html/2507.11538v1) where the best of 20 models followed 68% of 500 instructions. A vendor re-run by [Arize](https://arize.com/blog/llm-instruction-following-benchmark-2026/) this year reports current frontier models reaching 100% at 500. If that holds, extra text is less likely to be ignored. It gets followed and paid for.
-
-ETH Zurich [measured that](https://arxiv.org/html/2602.11988v3) for the context files many repositories give coding agents. Across 138 tasks from 12 repositories, files written by developers raised success by 2.4%, which was not statistically significant, and raised cost by up to 19%. Files written by a model lowered success slightly and raised cost by 20% to 23%. Agents did follow them: a tool named in the file got used. Overviews of the codebase didn’t shorten the search. The authors suggest keeping only what the agent can’t find elsewhere. OpenAI’s [account of its own harness](https://openai.com/index/harness-engineering/), a vendor report, says one large instruction file failed and a map of about 100 lines pointing to structured documents worked.
+In [Too much eval is evil](/articles/too-much-eval-is-evil) I wrote that an accurate score can still reward the wrong thing. An agent that edits its own harness adds a second problem, because the score itself can be edited. Our held-out answers sit outside the repository the tuning agent works in. 7 December added a lesson: a held-out set is spent once it has guided a change.
 
 ## Where Hyperdrift stands
 
-Some of this we already do. Each agent’s behaviour is written as a short spec and tested by evals. A lesson becomes one line in a spec and one test case. Traction’s Growth Manager, the assistant a founder talks to, opens with an index and reads a full item only when it needs one. On 9 December we compared that version with the one before it, on the same model. Median supported claims rose from 1 to 12, median cost fell from $0.29 to $0.22 at list price, and one claim in 96 was wrong. That was one harness iteration, done by hand.
+We have run one harness iteration by hand. Traction’s Growth Manager is the part of Traction a founder talks to. One version of it opens with an index and reads a full item only when it needs one. On 9 December we ran that version and the one before it on the live engine, with the same model. Median supported claims rose from 1 to 12 and median cost fell by about a quarter at list price, with one wrong claim in 96. It also took longer, a median of 62.5 seconds against 38.5.
 
-The gaps are the ones the research names. Our weekly review reads summaries. Most of our proposed edits are prose. Until this week our eval results didn’t record which revision of a spec they had tested, so there was no folder of versions and scores for an agent to read.
+What we lacked was the record. Until 10 December our eval results didn’t say which revision of a spec they had tested, so there was no folder of versions and scores for an agent to read.
 
 ## What we didn’t adopt, and when it would fit
 
-Running the Meta-Harness code as published fits a team with a benchmark of its own and a sandbox where an agent with write access can work for days. One round can produce up to 10 million tokens of diagnostics. We took the part that transfers to a small team: a folder of versions, scores and traces, and an agent that searches it.
+The Meta-Harness code as published fits a team with a benchmark of its own and a sandbox where an agent with write access can work for hours. One evaluation can produce up to 10 million tokens of diagnostics. We took the part a small team can use: a folder of versions, scores and traces, and an agent that searches it.
 
-A prompt optimiser such as GEPA or DSPy fits a task you repeat, with a numeric measure of success and examples to learn from. [GEPA](https://arxiv.org/html/2507.19457v2)’s abstract reports a 6% average gain over a reinforcement-learning method with up to 35 times fewer runs. Our lead and our Growth Manager are judged on calls that differ with every request, and the models under them change. If prose strategy doesn’t carry across model families, an optimised prompt is work we’d redo. A narrow task with a number would change our answer.
+[GEPA](https://arxiv.org/html/2507.19457v2), or DSPy’s optimisers, suit a task you repeat, with a numeric measure of success and plenty of labelled examples. We have few labelled examples and held-out sets are scarce, and on 7 December a tuned prompt overfitted the ones we had. A narrow task with a number would change our answer.
 
-Self-modification with nobody watching fits a sandbox where a wrong change costs a rerun. Our Growth Manager talks to founders, so an agent may propose a patch and a person decides. The proposing agent never edits a grader or a test case in the same change, never reads held-out cases and never deploys.
+Letting an agent modify itself with nobody watching fits a sandbox, where a wrong change costs a rerun. Our Growth Manager talks to founders, so an agent may propose a patch and a person decides. The proposing agent never edits a grader or a test case in the same change, never reads held-out cases and never deploys. A patch goes live only on my decision.
 
-A whole-harness rewrite fits when there is nothing to keep. Self-Harness starts from a minimal harness. We have one that works, so our candidates are small patches.
+A context file written by a model fits a repository with no other documentation. In the [ETH Zurich study](https://arxiv.org/html/2602.11988v3), once the rest of the documentation was removed, such files raised success by 2.7% and beat the ones developers wrote (appendix B). With the documentation in place they didn’t help, and cost 20% more on SWE-bench Lite and 23% more on the study’s own 138 tasks. Our agents start a session with several context files, so our question is what each one is worth. Part five reports what we measured.
 
-A context file written by the model would fit once it wins a run with and without it. In the ETH study such files cost a fifth more and didn’t help, so ours stay short and written by people.
+## The test you can run
 
-Leaderboard scores fit the question of whether a method can work at all. Whether it works on our agents comes from our own held-out cases.
+In [part three](/articles/too-much-eval-is-evil) I said one way to test guidance is to give two agents the same task under different versions of it. Here is that test for traces against summaries. You can run it without a new tool.
 
-## What we predicted
+Put last week’s failing runs in a folder with their full traces. Give two fresh agents the same cases and the same task: three edits at most, no growth in the size of the spec, and a prediction of what each edit will change. One works from your summary of the runs and the other from the traces. Score both once on cases neither has seen.
 
-In [part three](/articles/too-much-eval-is-evil) I said we couldn’t yet show that our agents do better work, and that one test is to give two agents the same task under different guidance. On 10 December we wrote down three such tests and what we expected from each.
-
-The first sets raw traces against the summary. Two fresh agents get the same failing cases and the same task. Each may make three edits at most, with no growth in the size of the spec, and names the change in the eval it predicts. One works from our review summary and the other from the raw traces. Both are scored once on ten newly labelled requests neither has seen. We expect the traces to win. If they don’t, the paper’s result doesn’t hold at our scale.
-
-The second is a search over the Growth Manager’s structure, in three rounds of two candidates. The proposing agent may change how the assistant looks up a founder’s records and nothing in its prose instructions. We wrote 24 new questions for it, 15 to search on and 9 held out, and ran the current version on the search questions twice. The two runs differed by one answer and by 23% in cost, so a candidate has to beat that margin before it counts. We expect to hold accuracy with fewer turns and tokens. A patch goes live only on my decision.
-
-The third asks what each start-of-session file is worth. We rerun our evals with one file removed at a time, across the five files a session carries or could carry from its first turn. This one ran the same day. Before it did, our research note recorded the expectation, based on the ETH study: “a small change in success and up to 20% in cost, so the likely gain is speed and spend”. Part five reports what the run found.
-
-You can run the first test without a new tool. Put last week’s failing runs in a folder with their full traces. Ask an agent for three small edits, each with the result it predicts. Then score them on cases it never saw.
+Ours will be scored on ten newly labelled requests. If the traces don’t win there, we’d have no evidence that the paper’s result holds at our scale. Part five reports what we ran.

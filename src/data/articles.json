@@ -1614,9 +1614,9 @@
   {
     "slug": "traces-before-summaries",
     "title": "Traces before summaries",
-    "seoTitle": "Meta-harness research: what to adopt for self-improving agents",
-    "excerpt": "Research on agents that improve their own harness agrees on a few habits: raw traces, small structural edits, unseen test cases and a grader out of reach. What Hyperdrift adopted, what we left and when each would fit, with the sources.",
-    "shareLine": "In the Meta-Harness study, an improving agent learned almost nothing from summaries. Raw traces made the difference.",
+    "seoTitle": "Traces before summaries: what meta-harness research says to adopt",
+    "excerpt": "What 2026 research on self-improving agent harnesses says to adopt: raw traces, small structural edits, unseen test cases and a grader out of reach.",
+    "shareLine": "In one study, an improving agent learned almost nothing from summaries of its runs. Raw traces made the difference.",
     "topic": "Traction · Part four",
     "example": "Harness research",
     "tags": [
@@ -1652,5 +1652,47 @@
     "shareArtworkOnly": true,
     "publishedAt": null,
     "order": 27
+  },
+  {
+    "slug": "one-file-in-five-moved-the-score",
+    "title": "One file in five moved the score",
+    "seoTitle": "What is each CLAUDE.md or AGENTS.md file worth? We measured ours",
+    "excerpt": "We removed each always-loaded file from our agents in turn and reran the evals: one of five moved a score. With the method to run on your own CLAUDE.md or AGENTS.md, a harness search accepted on unseen questions and a test that has no verdict yet.",
+    "shareLine": "We removed our agents’ always-loaded files one at a time. One of five moved a score.",
+    "topic": "Traction · Part five",
+    "example": "Harness tests",
+    "tags": [
+      "agents",
+      "operations"
+    ],
+    "exampleStatus": "Measured on our own agents, 10 December 2026",
+    "ctaLabel": "Discuss your app",
+    "situation": "traction",
+    "invite": "Tell us about your app, the people it could help and what is getting in the way. We’ll explore where Traction could help.",
+    "readNext": "traces-before-summaries",
+    "steps": [],
+    "proof": {
+      "heading": "See how Traction works",
+      "description": "Explore Traction and its approach to app growth.",
+      "url": "https://hyperdrift.io/traction",
+      "label": "Explore Traction"
+    },
+    "media": null,
+    "image": {
+      "src": "/articles/mesh/one-file-in-five-moved-the-score.svg",
+      "alt": "Connected wireframe symbols (scales, checklist, magnifier).",
+      "width": 1200,
+      "height": 160,
+      "caption": "Editorial mesh illustration · Explore the workflow in the article."
+    },
+    "headerImage": {
+      "src": "/articles/mesh/one-file-in-five-moved-the-score.svg",
+      "alt": "Connected wireframe symbols (scales, checklist, magnifier).",
+      "width": 1200,
+      "height": 160
+    },
+    "shareArtworkOnly": true,
+    "publishedAt": null,
+    "order": 28
   }
 ]

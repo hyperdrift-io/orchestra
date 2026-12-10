@@ -133,5 +133,10 @@
     "magnifier",
     "steps",
     "gate"
+  ],
+  "one-file-in-five-moved-the-score": [
+    "scales",
+    "checklist",
+    "magnifier"
   ]
 }
