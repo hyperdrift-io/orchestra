@@ -103,14 +103,14 @@
     "media": null,
     "image": {
       "src": "/articles/mesh/production-led-security-maintenance.svg",
-      "alt": "Formes filaires reliées : un bouclier, une clé et une horloge.",
+      "alt": "Formes filaires reliées : un bouclier, une clé à molette et une horloge.",
       "width": 1200,
       "height": 160,
       "caption": "Illustration en maillage."
     },
     "headerImage": {
       "src": "/articles/mesh/production-led-security-maintenance.svg",
-      "alt": "Formes filaires reliées : un bouclier, une clé et une horloge.",
+      "alt": "Formes filaires reliées : un bouclier, une clé à molette et une horloge.",
       "width": 1200,
       "height": 160
     },
@@ -261,14 +261,14 @@
     "media": null,
     "image": {
       "src": "/articles/mesh/agent-driven-ui-intelligence-and-action.svg",
-      "alt": "Formes filaires reliées : un œil, une clé et un livre ouvert.",
+      "alt": "Formes filaires reliées : un œil, une clé à molette et un livre ouvert.",
       "width": 1200,
       "height": 160,
       "caption": "Illustration en maillage."
     },
     "headerImage": {
       "src": "/articles/mesh/agent-driven-ui-intelligence-and-action.svg",
-      "alt": "Formes filaires reliées : un œil, une clé et un livre ouvert.",
+      "alt": "Formes filaires reliées : un œil, une clé à molette et un livre ouvert.",
       "width": 1200,
       "height": 160
     },
@@ -374,7 +374,7 @@
     "invite": "Parlez-nous de votre application, des personnes qu’elle pourrait aider et de ce qui vous freine. Nous verrons où Traction peut vous être utile.",
     "steps": [],
     "proof": {
-      "heading": "Découvrir le fonctionnement de Traction",
+      "heading": "Voir comment fonctionne Traction",
       "description": "Découvrir Traction et sa façon d’aider une application à grandir.",
       "url": "https://hyperdrift.io/fr/traction",
       "label": "Découvrir Traction"
@@ -407,7 +407,7 @@
     "translationOf": "too-much-eval-is-evil",
     "title": "Trop d’évaluations tue l’évaluation",
     "seoTitle": "Trop d’évaluations tue l’évaluation : aligner des agents IA avec une philosophie commune",
-    "excerpt": "Quand chaque erreur vaut à un agent une règle et une vérification de plus, il peut toutes les passer et manquer quand même l’essentiel. Chez Hyperdrift, nous donnons aux agents une philosophie commune, chargeons des skills quand le travail l’exige et demandons ce que chaque évaluation nous apprend sur le résultat.",
+    "excerpt": "Quand chaque erreur vaut à un agent une règle et une vérification de plus, il peut toutes les satisfaire et manquer quand même l’essentiel. Chez Hyperdrift, nous donnons aux agents une philosophie commune, chargeons des skills quand le travail l’exige et demandons ce que chaque évaluation nous apprend sur le résultat.",
     "shareLine": "Un agent peut respecter chaque règle, passer chaque vérification et manquer quand même l’essentiel.",
     "order": 24,
     "topic": "Traction · Partie trois",
@@ -421,7 +421,7 @@
     "invite": "Parlez-nous de votre application, des personnes qu’elle pourrait aider et de ce qui vous freine. Nous verrons où Traction peut vous être utile.",
     "steps": [],
     "proof": {
-      "heading": "Découvrir le fonctionnement de Traction",
+      "heading": "Voir comment fonctionne Traction",
       "description": "Découvrir Traction et sa façon d’aider une application à grandir.",
       "url": "https://hyperdrift.io/fr/traction",
       "label": "Découvrir Traction"

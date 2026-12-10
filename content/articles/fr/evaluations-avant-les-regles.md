@@ -1,14 +1,14 @@
 Cette semaine, j’ai demandé à l’un de nos agents de désencombrer une page. J’ai cité deux sections. Il a corrigé ces deux-là et laissé le même problème dans la section d’à côté.
 
-J’ai donc demandé qu’on améliore ses consignes, et l’agent a ajouté des règles à cinq endroits. L’une d’elles a fait passer la philosophie de l’entreprise, le document dont part chaque agent, au-delà de la limite de chargement en début de session. Elle y est restée trois minutes, jusqu’au correctif suivant. Une consigne censée garder les agents sur la mission avait évincé la mission. J’ai arrêté de demander des règles et j’ai demandé une évaluation à la place.
+J’ai donc demandé qu’on améliore les consignes, et l’agent a ajouté des règles à cinq endroits. L’une d’elles a fait passer la philosophie de l’entreprise, le document dont part chaque agent, au-delà de la limite de chargement en début de session. Elle y est restée trois minutes, jusqu’au correctif suivant. Une consigne censée garder les agents centrés sur la mission avait évincé la mission. J’ai arrêté de demander des règles et j’ai demandé une évaluation à la place.
 
 ## Ce que l’évaluation a montré
 
-Hyperdrift fonctionne avec des agents. Ils développent, livrent, écrivent et assurent le suivi sur nos applications. Leurs consignes avaient grossi une correction à la fois. Une fois comptées, elles contenaient 324 interdictions distinctes, réparties dans 67 fichiers.
+Hyperdrift fonctionne avec des agents. Ils développent, livrent, écrivent et assurent le suivi sur nos applications. Leurs consignes avaient grossi correction après correction. Une fois comptées, elles contenaient 324 interdictions distinctes, réparties dans 67 fichiers.
 
 Une règle dit à un agent quoi faire. Une évaluation me dit ce qu’il a fait. Avant d’écrire quoi que ce soit de nouveau, nous avons donc vérifié si les consignes existantes étaient ouvertes. Nous avons lu quatorze jours de sessions sur une même machine, avec les deux outils au travail dans le même dépôt.
 
-Dans les conversations ouvertes, Claude a ouvert l’une de nos méthodes écrites dans 167 sessions sur 307, et Codex dans 39 sur 41. Les 30 routines planifiées de Codex et ses 77 sessions de sous-agents en ont toutes ouvert une aussi. Nous n’avons pas compté les sous-agents de Claude.
+Dans les conversations interactives, Claude a ouvert l’une de nos méthodes écrites dans 167 sessions sur 307, et Codex dans 39 sur 41. Les 30 routines planifiées de Codex et ses 77 sessions de sous-agents en ont toutes ouvert une aussi. Nous n’avons pas compté les sous-agents de Claude.
 
 Le travail lui-même disait la même chose. Quand une conversation Claude modifiait l’interface d’une page, elle avait ouvert une méthode de design dans 23 sessions sur 48. Avant une livraison, elle avait ouvert la méthode de livraison dans 27 sur 78.
 
@@ -22,7 +22,7 @@ Ces 324 règles s’étaient accumulées en réponse à des erreurs. Ensemble, e
 
 Nous avons gardé une règle quand elle désignait un fait précis ou une décision que j’avais prise. Nous l’avons retirée quand elle décrivait un trait de caractère, parce que le caractère relève de la mission. Trente-sept interdictions sont parties d’abord, puis cinq fichiers entiers et une cinquantaine de lignes de plus.
 
-Mon pari, c’est qu’un agent qui connaît la mission a besoin de moins de règles, et décide mieux quand les règles ne disent rien. Je ne l’ai pas encore mesuré. C’est le rôle des évaluations : les mêmes comptages entrent désormais dans notre revue hebdomadaire, et chaque échec qu’elle signale devient une raison d’affiner la mission avant que quiconque écrive une règle. La [partie trois](/fr/articles/trop-d-evaluations-tue-l-evaluation) explique comment nous les menons.
+Mon pari, c’est qu’un agent qui connaît la mission a besoin de moins de règles, et décide mieux quand les règles ne disent rien. Je ne l’ai pas encore mesuré. C’est le rôle des évaluations : les mêmes comptages entrent désormais dans notre revue hebdomadaire, et chaque échec qu’elle signale devient une raison d’affiner la mission avant que quiconque écrive une règle. La [troisième partie](/fr/articles/trop-d-evaluations-tue-l-evaluation) explique comment nous les menons.
 
 ## La même leçon dans une équipe humaine
 
