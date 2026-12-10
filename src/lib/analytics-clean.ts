@@ -20,12 +20,26 @@ export const analyticsOptions = {
   defaults: '2026-01-30',
   advanced_disable_flags: true,
   persistence: 'memory', person_profiles: 'never',
-  autocapture: false, capture_dead_clicks: false, capture_exceptions: false,
+  // Uncaught errors and rejections are captured, so a failed enquiry or invitation door reads as our failure rather
+  // than the visitor's choice. Their text goes through `cleanProperties` like every other property.
+  autocapture: false, capture_dead_clicks: false, capture_exceptions: true,
   disable_session_recording: true, capture_pageview: 'history_change',
 } as const;
 
+/** An address someone typed can surface in an error's text; it never leaves the page. */
+const EMAIL = /[^\s@<>"'(),;:]+@[^\s@<>"'(),;:]+\.[a-z]{2,}/gi;
+const clean = (text: string) => text.replace(INVITATION, '/traction/invitation').replace(EMAIL, '[email]');
+
 /** URL queries can contain personal information. Keep paths and bounded campaign tags only. */
 export function cleanProperties(properties: Record<string, unknown>) {
+  if (Array.isArray(properties)) {
+    // An exception arrives as a list of errors, each with its own message and stack frames.
+    properties.forEach((item, index) => {
+      if (typeof item === 'string') properties[index] = clean(item);
+      else if (item && typeof item === 'object') cleanProperties(item as Record<string, unknown>);
+    });
+    return properties;
+  }
   for (const key of Object.keys(properties)) {
     const value = properties[key];
     if (/url|referrer/i.test(key) && typeof value === 'string') {
@@ -36,8 +50,8 @@ export function cleanProperties(properties: Record<string, unknown>) {
     if (/pathname/i.test(key) && typeof value === 'string') properties[key] = analyticsPath(value);
     // Whatever name a later version of the script gives a property, an invitation's address never leaves whole.
     const kept = properties[key];
-    if (typeof kept === 'string') properties[key] = kept.replace(INVITATION, '/traction/invitation');
-    else if (kept && typeof kept === 'object' && !Array.isArray(kept)) cleanProperties(kept as Record<string, unknown>);
+    if (typeof kept === 'string') properties[key] = clean(kept);
+    else if (kept && typeof kept === 'object') cleanProperties(kept as Record<string, unknown>);
   }
   return properties;
 }

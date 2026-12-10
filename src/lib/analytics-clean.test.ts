@@ -39,6 +39,15 @@ describe('what PostHog may receive from a personal invitation', () => {
     expect(sent.$some_new_property).toBe('seen at https://orchestra.hyperdrift.io/traction/invitation?x=1');
   });
 
+  it('cleans an exception’s messages and frames, and never sends a typed address', () => {
+    const sent = cleanProperties({ $exception_list: [{ type: 'TypeError', value: `Failed for ada@example.com at ${page}`,
+      stacktrace: { frames: [{ filename: `${page}`, function: 'submit', lineno: 3 }] } }] });
+    expect(JSON.stringify(sent)).not.toContain(token);
+    expect(JSON.stringify(sent)).not.toContain('ada@example.com');
+    expect((sent.$exception_list as { value: string }[])[0].value).toBe('Failed for [email] at https://orchestra.hyperdrift.io/traction/invitation');
+    expect(analyticsOptions.capture_exceptions).toBe(true);
+  });
+
   it('keeps other pages’ paths and drops their queries', () => {
     expect(cleanProperties({ $current_url: 'https://orchestra.hyperdrift.io/traction?from=olatti&email=ada@example.com', $pathname: '/traction' }))
       .toEqual({ $current_url: 'https://orchestra.hyperdrift.io/traction', $pathname: '/traction' });
