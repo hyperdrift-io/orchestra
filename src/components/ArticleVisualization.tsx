@@ -135,8 +135,8 @@ export function ArticleVisualization({ article, figureSvg, visual = article.visu
   if (visual.kind === 'ui-accessibility') return <InterfaceFigure article={article} svg={figureSvg} />;
   const Visual = visual.kind === 'editorial' ? null : visuals[visual.kind];
   const t = articleText[lang];
-  // The interactive figures exist in English only; a French page says so to assistive technology.
-  const figure = Visual && (lang === 'fr' ? <div lang="en" style={{ display: 'contents' }}><Visual /></div> : <Visual />);
+  // TractionPeek carries both languages. The other interactive figures exist in English only; a French page says so to assistive technology.
+  const figure = visual.kind === 'traction-peek' ? <TractionPeek lang={lang} /> : Visual && (lang === 'fr' ? <div lang="en" style={{ display: 'contents' }}><Visual /></div> : <Visual />);
   return <figure id={id} data-article-visual="" aria-label={id === 'article-proof' ? article.proof.heading ?? visual.takeaway : visual.title ?? visual.takeaway}>
     {figure || <img src={visual.image} alt={visual.alt ?? visual.description} loading="lazy" style={{ width: '100%', height: 'auto' }} />}
     <figcaption>{visual.takeaway}{visual.download && <> <a href={visual.download} download>{t.saveVisual}</a></>}</figcaption>

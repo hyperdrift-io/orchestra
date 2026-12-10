@@ -1,0 +1,128 @@
+{
+  "en": {
+    "label": "A peek into Traction: the Hyperdrift board",
+    "railLabel": "Screenshots from the Hyperdrift board",
+    "host": "traction.hyperdrift.io",
+    "stage": { "width": 1440, "height": 900 },
+    "steps": [
+      {
+        "id": "board",
+        "rail": "The board",
+        "note": "Overview",
+        "path": "/app/hyperdrift",
+        "src": "/articles/traction-peek/en/board.webp",
+        "width": 1440,
+        "height": 900,
+        "alt": "PLACEHOLDER. The Hyperdrift board in Traction, Overview view: the left navigation lists Overview, Initiatives, Schedule, CRM, Marketing, Analytics and Intel; the Growth Manager conversation is open beside the board. Contact names and emails are masked.",
+        "text": "PLACEHOLDER. The board with every view in the navigation and the Growth Manager conversation open beside it."
+      },
+      {
+        "id": "composer",
+        "rail": "The composer",
+        "note": "Ask or request",
+        "path": "/app/hyperdrift",
+        "src": "/articles/traction-peek/en/composer.webp",
+        "width": 1440,
+        "height": 900,
+        "alt": "PLACEHOLDER. The Growth Manager composer with its two choices, Ask GM and Request work, and the note: Questions investigate. Proposals come back for review. Work requests authorise action.",
+        "text": "PLACEHOLDER. One box for the Growth Manager. You choose between a question and a work request; the note says what each one authorises."
+      },
+      {
+        "id": "proposal",
+        "rail": "A proposal",
+        "note": "Your decision",
+        "path": "/app/hyperdrift",
+        "src": "/articles/traction-peek/en/proposal.webp",
+        "width": 1440,
+        "height": 900,
+        "alt": "PLACEHOLDER. A real proposal from the Growth Manager waiting for a decision, with Approve and start, Edit and Reject.",
+        "text": "PLACEHOLDER. A proposal waits for a decision: Approve and start, Edit or Reject."
+      },
+      {
+        "id": "request",
+        "rail": "A request",
+        "note": "Its status",
+        "path": "/app/hyperdrift",
+        "src": "/articles/traction-peek/en/request.webp",
+        "width": 1440,
+        "height": 900,
+        "alt": "PLACEHOLDER. A real request in the Growth Manager conversation, showing where it stands.",
+        "text": "PLACEHOLDER. A request in the conversation, with its status in view."
+      },
+      {
+        "id": "result",
+        "rail": "A Builder result",
+        "note": "With its checks",
+        "path": "/app/hyperdrift/initiatives",
+        "src": "/articles/traction-peek/en/result.webp",
+        "width": 1440,
+        "height": 900,
+        "alt": "PLACEHOLDER. Builder work on the board, Maintain fleet production security, opened with its checks and the latest server observation. Host details are masked.",
+        "text": "PLACEHOLDER. The Builder's security maintenance work, opened on the board with its checks."
+      }
+    ]
+  },
+  "fr": {
+    "label": "Un aperçu de Traction : le tableau Hyperdrift",
+    "railLabel": "Captures du tableau Hyperdrift",
+    "host": "traction.hyperdrift.io",
+    "stage": { "width": 1440, "height": 900 },
+    "steps": [
+      {
+        "id": "board",
+        "rail": "Le tableau",
+        "note": "Vue d’ensemble",
+        "path": "/app/hyperdrift",
+        "src": "/articles/traction-peek/fr/board.webp",
+        "width": 1440,
+        "height": 900,
+        "alt": "À FINALISER. Le tableau Hyperdrift dans Traction, vue d’ensemble : la navigation à gauche liste Vue d’ensemble, Initiatives, Calendrier, CRM, Marketing, Statistiques et Intel ; la conversation du responsable croissance est ouverte à côté du tableau. Noms et adresses des contacts masqués.",
+        "text": "À FINALISER. Le tableau avec toutes ses vues dans la navigation et la conversation du Growth Manager ouverte à côté."
+      },
+      {
+        "id": "composer",
+        "rail": "La zone de saisie",
+        "note": "Question ou demande",
+        "path": "/app/hyperdrift",
+        "src": "/articles/traction-peek/fr/composer.webp",
+        "width": 1440,
+        "height": 900,
+        "alt": "À FINALISER. La zone de saisie du responsable croissance avec ses deux choix, « Question au responsable » et « Demande de travail », et la note : « Une question ouvre une analyse. Une proposition attend une validation. Une demande de travail autorise une action. »",
+        "text": "À FINALISER. Une seule zone de saisie pour le Growth Manager. On choisit entre une question et une demande de travail ; la note dit ce que chacune autorise."
+      },
+      {
+        "id": "proposal",
+        "rail": "Une proposition",
+        "note": "Votre décision",
+        "path": "/app/hyperdrift",
+        "src": "/articles/traction-peek/fr/proposal.webp",
+        "width": 1440,
+        "height": 900,
+        "alt": "À FINALISER. Une vraie proposition du Growth Manager en attente de décision, avec « Valider et lancer », « Modifier » et « Refuser ».",
+        "text": "À FINALISER. Une proposition attend une décision : « Valider et lancer », « Modifier » ou « Refuser »."
+      },
+      {
+        "id": "request",
+        "rail": "Une demande",
+        "note": "Son état",
+        "path": "/app/hyperdrift",
+        "src": "/articles/traction-peek/fr/request.webp",
+        "width": 1440,
+        "height": 900,
+        "alt": "À FINALISER. Une vraie demande dans la conversation du responsable croissance, avec son état.",
+        "text": "À FINALISER. Une demande dans la conversation, avec son état visible."
+      },
+      {
+        "id": "result",
+        "rail": "Un résultat du Builder",
+        "note": "Avec ses vérifications",
+        "path": "/app/hyperdrift/initiatives",
+        "src": "/articles/traction-peek/fr/result.webp",
+        "width": 1440,
+        "height": 900,
+        "alt": "À FINALISER. Le travail du Builder sur le tableau, « Maintain fleet production security », ouvert avec ses vérifications et la dernière observation du serveur. Détails de l’hôte masqués.",
+        "text": "À FINALISER. Le travail de maintenance de sécurité du Builder, ouvert sur le tableau avec ses vérifications."
+      }
+    ]
+  }
+}

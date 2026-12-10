@@ -1,32 +1,24 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
+import type { ArticleLanguage } from '@/lib/article-language';
+import peek from '@/data/traction-peek.json';
 
 /*
- * A peek into Traction: real screenshots from our own Orchestra board, 24 October 2026,
- * showing a queued request and an earlier Builder result from that morning.
+ * A peek into Traction: real screenshots of the Hyperdrift board, one set per language.
+ * Images, captions, alt texts and board paths live in src/data/traction-peek.json.
  * Server render and no-JS readers get the first step with every step listed; with motion
  * allowed the steps advance while the figure is on screen, and stop on any choice.
  */
 
-const steps = [
-  { id: 'ask', rail: 'You ask', time: 'One box', src: '/articles/traction-peek/ask.webp', width: 1480, height: 460,
-    alt: 'Traction’s Growth Manager composer: Your message, What should we focus on, and what evidence supports it? Send as Question, Ask GM. Questions investigate. Proposals come back for review. Work requests authorise action.',
-    text: 'A question investigates without authorising work. A proposal comes back for review. A work request authorises action.' },
-  { id: 'queued', rail: 'Saved', time: '04:45', src: '/articles/traction-peek/queued.webp', width: 1512, height: 788,
-    alt: 'The Orchestra board in Traction. Growth Manager, current activity: Queued for GM. Message saved is lit; GM working, Builder handoff, Builder working and Result ready wait.',
-    text: '04:45. The request is saved on the board before anything runs. Everyone looking at the app sees the same state.' },
-  { id: 'working', rail: 'GM working', time: '04:47', src: '/articles/traction-peek/gm-working.webp', width: 1512, height: 788,
-    alt: 'The same board two minutes later: GM is working. New messages join the queue. Message saved is ticked and GM working is lit.',
-    text: '04:47. The Growth Manager reads the app’s evidence and decides. The strip moves on its own while the page is open.' },
-  { id: 'result', rail: 'Earlier result', time: '04:30', src: '/articles/traction-peek/result.webp', width: 1480, height: 300,
-    alt: 'A completed Builder result on the board: Completed, Builder, 24 October 04:30. Repair Integrated Fleet internal links and canonical sitemap target. Delivered and independently verified 24 October 2026, with the release, checks and links it verified.',
-    text: 'Earlier that morning, at 04:30, a Builder result landed on the same board with its evidence in the receipt. It repaired the links pointing to this article.' },
-] as const;
+export type PeekStep = { id: string; rail: string; note: string; path: string; src: string; width: number; height: number; alt: string; text: string };
+export type PeekSet = { label: string; railLabel: string; host: string; stage: { width: number; height: number }; steps: PeekStep[] };
+export const peekSets: Record<ArticleLanguage, PeekSet> = peek;
 
 const BEAT = 5200;
 
-export function TractionPeek() {
+export function TractionPeek({ lang = 'en' }: { lang?: ArticleLanguage }) {
+  const { label, railLabel, host, stage, steps } = peekSets[lang];
   const root = useRef<HTMLElement>(null);
   const [active, setActive] = useState(0);
   const [chosen, setChosen] = useState(false);
@@ -49,23 +41,24 @@ export function TractionPeek() {
     if (!playing) return;
     const timer = setInterval(() => setActive((current) => (current + 1) % steps.length), BEAT);
     return () => clearInterval(timer);
-  }, [playing]);
+  }, [playing, steps.length]);
 
   const step = steps[active];
-  return <section ref={root} data-visual="traction-peek" data-step={step.id} data-playing={playing || undefined} aria-label="A peek into Traction: requests and results on our Orchestra board">
-    <ol data-peek-rail="" role="tablist" aria-label="Screenshots from our Orchestra board">
+  if (!step) return null;
+  return <section ref={root} lang={lang} data-visual="traction-peek" data-step={step.id} data-playing={playing || undefined} aria-label={label} style={{ '--peek-steps': steps.length } as CSSProperties}>
+    <ol data-peek-rail="" role="tablist" aria-label={railLabel}>
       {steps.map((item, index) => <li key={item.id} data-state={index < active ? 'done' : index === active ? 'now' : 'next'}>
         <button type="button" role="tab" aria-selected={index === active} aria-controls="peek-shot" onClick={() => { setActive(index); setChosen(true); }}>
           <span data-mark="" aria-hidden="true">{index < active ? '✓' : ''}</span>
           <strong>{item.rail}</strong>
-          <small>{item.time}</small>
+          <small>{item.note}</small>
         </button>
       </li>)}
     </ol>
 
     <div data-peek-window="" id="peek-shot" role="tabpanel">
-      <div data-peek-bar="" aria-hidden="true"><i /><i /><i /><span>traction.hyperdrift.io/app/orchestra</span></div>
-      <div data-peek-stage="" style={{ aspectRatio: '1512 / 788' }}>
+      <div data-peek-bar="" aria-hidden="true"><i /><i /><i /><span>{host}{step.path}</span></div>
+      <div data-peek-stage="" style={{ aspectRatio: `${stage.width} / ${stage.height}` }}>
         {steps.map((item, index) => <img key={item.id} src={item.src} width={item.width} height={item.height} alt={index === active ? item.alt : ''} aria-hidden={index === active ? undefined : true}
           data-shot={item.id} data-on={index === active || undefined} loading={index === 0 ? 'eager' : 'lazy'} decoding="async" />)}
       </div>
