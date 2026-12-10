@@ -128,5 +128,10 @@
     "chart",
     "wrench",
     "signpost"
+  ],
+  "traces-before-summaries": [
+    "magnifier",
+    "steps",
+    "gate"
   ]
 }

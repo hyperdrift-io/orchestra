@@ -1610,5 +1610,47 @@
       "height": 160,
       "caption": "Editorial mesh illustration."
     }
+  },
+  {
+    "slug": "traces-before-summaries",
+    "title": "Traces before summaries",
+    "seoTitle": "Meta-harness research: what to adopt for self-improving agents",
+    "excerpt": "Research on agents that improve their own harness agrees on a few habits: raw traces, small structural edits, unseen test cases and a grader out of reach. What Hyperdrift adopted, what we left and when each would fit, with the sources.",
+    "shareLine": "In the Meta-Harness study, an improving agent learned almost nothing from summaries. Raw traces made the difference.",
+    "topic": "Traction · Part four",
+    "example": "Harness research",
+    "tags": [
+      "agents",
+      "operations"
+    ],
+    "exampleStatus": "Field research, read 10 December 2026",
+    "ctaLabel": "Discuss your app",
+    "situation": "traction",
+    "invite": "Tell us about your app, the people it could help and what is getting in the way. We’ll explore where Traction could help.",
+    "readNext": "too-much-eval-is-evil",
+    "steps": [],
+    "proof": {
+      "heading": "See how Traction works",
+      "description": "Explore Traction and its approach to app growth.",
+      "url": "https://hyperdrift.io/traction",
+      "label": "Explore Traction"
+    },
+    "media": null,
+    "image": {
+      "src": "/articles/mesh/traces-before-summaries.svg",
+      "alt": "Connected wireframe symbols (magnifier, steps, gate).",
+      "width": 1200,
+      "height": 160,
+      "caption": "Editorial mesh illustration · Explore the workflow in the article."
+    },
+    "headerImage": {
+      "src": "/articles/mesh/traces-before-summaries.svg",
+      "alt": "Connected wireframe symbols (magnifier, steps, gate).",
+      "width": 1200,
+      "height": 160
+    },
+    "shareArtworkOnly": true,
+    "publishedAt": null,
+    "order": 27
   }
 ]

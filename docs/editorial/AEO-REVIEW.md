@@ -69,3 +69,7 @@ Both remain unpublished and noindex. Series evidence, voice and refresh requirem
 ## Traction: motivation — 11 November 2026
 
 `give-motivated-founders-a-fair-chance` answers why Yann built Traction and what contribution remains with the founder. It is a personal position, grounded in his supplied experience and reviewed wording. No search-volume, ranking, independent adoption or growth claim. See [series record](traction-series/README.md). Discovery and commercial outcomes remain unmeasured until the authorised release and subsequent evidence.
+
+## Traction part four: Traces before summaries — draft, 10 December 2026
+
+`traces-before-summaries` answers what the 2026 research on self-improving agent harnesses says to adopt and when each tool fits. Answer: give the improving agent raw traces, keep edits small and structural, accept them on unseen cases and keep the grader out of reach; prompt optimisers, the published code, unattended self-modification, full rewrites and model-written context files each fit a stated condition. Evidence: two papers read in full, eight from abstracts, four vendor reports labelled as such, and Hyperdrift's own runs of 7, 9 and 10 December. Scope: the three tests are stated with their expectations; results belong to part five. Search demand and citations are unmeasured. See [series record](traction-series/README.md); `publishedAt` remains null.
