@@ -9,8 +9,10 @@ const languages=new Map(translatedPages.flatMap(([en,fr])=>{
   const alternates={alternates:{languages:{en:origin+en,fr:origin+fr,'x-default':origin+en}}};
   return [[en,alternates],[fr,alternates]];
 }));
+// A page's date moves when its content changes; the rest keep the 17 November apex launch.
+const changed:Record<string,string>={'/traction/partnership':'2026-12-09'};
 export default function sitemap():MetadataRoute.Sitemap{return [
- ...['/','/articles','/about','/work','/workflows','/os','/traction','/traction/how-it-works','/traction/partnership','/how-it-works?view=business','/contact','/privacy','/articles/ui-accessibility','/articles/traction-from-zero'].map(path=>({url:origin+path,lastModified:new Date('2026-11-17'),...languages.get(path)})),
+ ...['/','/articles','/about','/work','/workflows','/os','/traction','/traction/how-it-works','/traction/partnership','/how-it-works?view=business','/contact','/privacy','/articles/ui-accessibility','/articles/traction-from-zero'].map(path=>({url:origin+path,lastModified:new Date(changed[path]??'2026-11-17'),...languages.get(path)})),
  // The French pages went live with their reviewed copy on 9 December 2026.
  ...translatedPages.map(([,fr])=>({url:origin+fr,lastModified:new Date('2026-12-09'),...languages.get(fr)})),
  ...indexableTags().map(tag=>({url:tagUrl(tag.slug)})),
