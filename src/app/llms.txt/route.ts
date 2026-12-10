@@ -1,5 +1,14 @@
 import {archiveOrigin} from '@/site/archive';
 import {allArticles} from '@/site/catalogue';
+import {enquiryCopy} from '@/data/enquiry-copy';
+import {metadataCopy} from '@/site/traction/page-copy';
+import {panels,frenchHref,type Panel} from '@/site/traction/routes';
+
+const french=[
+  ...(Object.keys(panels) as Panel[]).map(panel=>[...metadataCopy[panel].fr,frenchHref(panels[panel])]),
+  [enquiryCopy.fr.title,enquiryCopy.fr.description,'/fr/contact'],
+  ['Confidentialité','Ce site fonctionne sans cookies. Les pages vues sont comptées à chaque chargement avec PostHog, hébergé dans l’Union européenne. Aucune session n’est enregistrée.','/fr/confidentialite'],
+];
 export const revalidate=60;
 export function GET(){return new Response(`# Hyperdrift
 
@@ -17,6 +26,10 @@ export function GET(){return new Response(`# Hyperdrift
 - [Contact](https://hyperdrift.io/contact)
 - [Projects & writing](${archiveOrigin}): earlier projects and articles.
 - [Blog](https://hyperdrift.io/articles) · [RSS](https://hyperdrift.io/articles/feed.xml) · [JSON Feed](https://hyperdrift.io/feed.json)
+
+## En français
+
+${french.map(([title,description,path])=>`- [${title}](https://hyperdrift.io${path}): ${description}`).join('\n')}
 
 ## Published articles
 

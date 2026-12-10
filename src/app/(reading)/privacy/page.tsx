@@ -1,12 +1,14 @@
 import type { Metadata } from 'next';
 import { websiteOpenGraph } from '@/lib/share-metadata';
+import { PageJsonLd } from '@/site/PageJsonLd';
+import { languageAlternates, ogLocale, otherLocale } from '@/site/traction/routes';
 
 const description = 'This site runs without cookies. Page views are counted per page load with PostHog, hosted in the EU. No session is recorded.';
 
-export const metadata: Metadata = {title:'Privacy',description,alternates:{canonical:'/privacy',languages:{en:'/privacy',fr:'/fr/confidentialite'}},openGraph:{...websiteOpenGraph,title:'Privacy',description,url:'https://hyperdrift.io/privacy'}};
+export const metadata: Metadata = {title:'Privacy',description,alternates:languageAlternates('/privacy','en'),openGraph:{...websiteOpenGraph,title:'Privacy',description,url:'https://hyperdrift.io/privacy',locale:ogLocale.en,alternateLocale:otherLocale('en')}};
 
 /** Each sentence states a flow verified in this app's code: PostHog init, session storage, the contact relay and its records. */
-export default function PrivacyPage(){return <><article id="privacy" aria-labelledby="privacy-title">
+export default function PrivacyPage(){return <><PageJsonLd path="/privacy" lang="en" name="Privacy" description={description}/><article id="privacy" aria-labelledby="privacy-title">
   <h1 id="privacy-title">Privacy</h1>
   <p>This site runs without cookies. Page views are counted per page load with PostHog, hosted in the EU. No session is recorded.</p>
   <p>While your tab is open, the site holds a random token and remembers which campaign link or Hyperdrift page brought you, so the pages you read count as one visit and an enquiry can say where it came from. Both live in session storage and go when the tab closes; nothing links one visit to the next.</p>
