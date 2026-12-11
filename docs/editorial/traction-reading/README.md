@@ -37,3 +37,16 @@ The seven translations come from the reviewed drafts in `.local/translations-fr/
 - The header already switches language on paired pages, so English articles get no second « Lire en français » link.
 - hands-free-app-control and voice-through-mcp are not in the list: Traction is not their subject.
 - The French closing invitation opens /fr/contact with the English article slug, which the form records as context.
+
+## Indexing gate, 11 December 2026
+
+Branch `feat/traction-fr-articles-texts` (`b0dd2fa`) carries the writer's release-ready texts on top of `94c2b84`: the six French articles dated 11 December and the English corrections (Standup on GitHub and the First Officer clause, the outside check on the founder's Mac, what runs since 5 December in the security article, "Hyperdrift's mesh style" in the alt texts). agent-driven stays held in both languages, its alt text included. The texts move no shared template, so the baseline and the validator pin stay as they are.
+
+They need 23 ready receipts: 17 edited English articles and 6 French ones. The preview audit at 00:00 UTC passed the technical check for 22 of them; `web-accessibility-can-people-finish` already fails it, with a source prose block that is not verbatim in the rendered page. The first full review, the French give-motivated (Archon run `5a1a811e`), came back blocked on four checks:
+
+- **visual:** `view_image` cannot read SVG, and every public article's card and header image is an SVG, so no article can pass this check as the workflow stands.
+- **discovery:** the preview scope stops at `/articles/` and `/fr/articles/`, so the reviewer cannot see the /fr/traction reading list that leads to a French page.
+- **sources:** primary studies the article leans on were not opened.
+- **semantic:** "almost thirty years" against the mission's 25.
+
+No receipt has ever come back ready. The other 22 reviews were not run: the visual check would block each of them. Releasing these texts needs a decision on the gate first. Evidence: root `.growth/indexing/2026-12-11/` (manifest, audit, briefs, cases, the receipt).
