@@ -236,7 +236,7 @@
   {
     "slug": "interface-informe-agents-agissent",
     "translationOf": "agent-driven-ui-intelligence-and-action",
-    "title": "La nouvelle donne : l’interface informe, les agents agissent",
+    "title": "L’interface informe, les agents agissent",
     "seoTitle": "L’interface informe, les agents agissent : un aperçu de Traction",
     "excerpt": "Un aperçu de Traction tel qu’il tourne aujourd’hui : le tableau montre ce que font le Growth Manager et le Builder, et ce qu’ils ont livré. Les agents font le travail. Nous décidons de ce qui sera fait.",
     "shareLine": "L’interface informe. Les agents agissent.",
@@ -248,12 +248,12 @@
       "ui",
       "operations"
     ],
-    "exampleStatus": "Our Orchestra board · 24 October 2026",
+    "exampleStatus": "Notre propre tableau · 11 décembre 2026",
     "ctaLabel": "Présenter votre application",
     "invite": "Dites-nous ce que vous faites tourner et ce qui demande encore votre attention. Nous vous montrerons ce que votre tableau et ses agents prendraient en charge.",
     "steps": [],
     "proof": {
-      "description": "Real screenshots of our Orchestra board in Traction on 24 October 2026: the Growth Manager composer, a request queued and picked up, and the Builder’s verified result.",
+      "description": "Captures du tableau Hyperdrift dans Traction, en français, le 11 décembre 2026 : la conversation du Growth Manager à côté du tableau, sa zone de saisie, une proposition en attente de décision, une demande confiée au Builder et un travail réalisé par le Builder.",
       "url": "/articles/traction-peek/fr/composer.webp",
       "label": "Enregistrer la capture",
       "heading": "Un aperçu de Traction"
@@ -282,11 +282,11 @@
     "visualization": {
       "kind": "traction-peek",
       "title": "Un aperçu de Traction",
-      "takeaway": "The agents at work on our Orchestra board. Screenshots from 24 October 2026: a request saved at 04:45, the Growth Manager working at 04:47, and an earlier Builder result at 04:30.",
-      "description": "Captures du tableau Hyperdrift, celui de notre propre site, dans Traction. La conversation du Growth Manager reste à côté du tableau d’une vue à l’autre. Dans la zone de saisie, une question ouvre une analyse et une demande de travail autorise une action. Une proposition attend une décision, avec « Valider et lancer », « Modifier » et « Refuser ». Un résultat du Builder revient avec ses vérifications. Rien n’est mis en scène : les captures sont recadrées, pas retouchées, et les coordonnées de contacts sont masquées.",
+      "takeaway": "Les agents au travail sur notre propre tableau. Captures du 11 décembre 2026.",
+      "description": "Captures du tableau Hyperdrift, celui de notre propre site, dans Traction. La conversation du Growth Manager reste à côté du tableau d’une vue à l’autre, avec une seule zone de saisie pour lui donner un résultat ou la prochaine étape. Une proposition attend une décision, avec « Valider et lancer », « Retour à Growth Manager », « Modifier » et « Refuser ». Une demande indique qu’elle a été confiée au Builder, avec le travail lié. Un travail réalisé par le Builder affiche son périmètre et sa vérification. Les textes rédigés par nos agents restent en anglais, comme quelques libellés, par exemple « Builder (AI agent) ». Rien n’est mis en scène : les captures sont recadrées, pas retouchées, et aucune coordonnée de contact n’y figure.",
       "sources": [],
       "download": "/articles/traction-peek/fr/composer.webp",
-      "reviewed": "24 octobre 2026",
+      "reviewed": "11 décembre 2026",
       "evidenceLabel": "Captures du tableau Hyperdrift dans Traction · recadrées, pas retouchées."
     },
     "publishedAt": null

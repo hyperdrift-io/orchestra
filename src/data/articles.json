@@ -969,9 +969,9 @@
   },
   {
     "slug": "agent-driven-ui-intelligence-and-action",
-    "title": "Here’s the new deal. UI is for intel. Agents are for operating.",
+    "title": "UI is for intel, agents are for operating",
     "seoTitle": "UI is for intel. Agents are for operating. A peek into Traction",
-    "excerpt": "A peek into Traction’s 24 October release: the board shows what the Growth Manager and Builder are doing and what they delivered. The agents do the work. We decide what becomes work.",
+    "excerpt": "A peek into Traction as it runs today: the board shows what the Growth Manager and Builder are doing and what they delivered. The agents do the work. We decide what becomes work.",
     "shareLine": "UI is for intel. Agents are for operating.",
     "order": 14,
     "topic": "A peek into Traction",
@@ -981,14 +981,14 @@
       "ui",
       "operations"
     ],
-    "exampleStatus": "Our Orchestra board · 24 October 2026",
+    "exampleStatus": "Our own board · 11 December 2026",
     "ctaLabel": "Discuss your app",
     "invite": "Tell us what you run and what still needs your attention. We’ll show you what your board and its agents would take on.",
     "situation": "workflow",
     "readNext": "app-operations-after-launch",
     "steps": [],
     "proof": {
-      "description": "Real screenshots of our Orchestra board in Traction on 24 October 2026: the Growth Manager composer, a request queued and picked up, and the Builder’s verified result.",
+      "description": "Screenshots of the Hyperdrift board in Traction on 11 December 2026: the Growth Manager beside the board, its message box, a proposal awaiting a decision, a request handed to the Builder and a completed Builder result.",
       "url": "/articles/traction-peek/en/composer.webp",
       "label": "Save the screenshot",
       "heading": "A peek into Traction"
@@ -997,7 +997,7 @@
     "publishedAt": "2026-10-24T02:11:00Z",
     "image": {
       "src": "/articles/mesh/agent-driven-ui-intelligence-and-action.svg",
-      "alt": "Connected wireframe eye, wrench, book forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe eye, wrench, book forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
@@ -1005,16 +1005,16 @@
     "visualization": {
       "kind": "traction-peek",
       "title": "A peek into Traction",
-      "takeaway": "The agents at work on our Orchestra board. Screenshots from 24 October 2026: a request saved at 04:45, the Growth Manager working at 04:47, and an earlier Builder result at 04:30.",
-      "description": "Four screenshots from our own Orchestra board in Traction, taken on 24 October 2026. The composer, where a question investigates, a proposal comes back for review and a work request authorises action. A request saved at 04:45 and picked up by the Growth Manager at 04:47, shown by the board's own progress strip. The Builder's result from 04:30 the same morning, delivered and independently verified, which repaired the links pointing to this article. Nothing is staged: the screenshots are cropped, not edited.",
+      "takeaway": "The agents at work on our own board. Screenshots from 11 December 2026.",
+      "description": "Screenshots of the Hyperdrift board, the one for this site, in Traction. The Growth Manager's conversation stays beside the board across views, with one box to tell it what happened or ask what comes next. A proposal waits for a decision, with Approve and start, Back to Growth Manager, Edit and Reject. A request comes back with its Builder handoff and the linked work. A completed Builder result shows its scope and verification. Nothing is staged: the screenshots are cropped, not edited, and no contact details are in frame.",
       "sources": [],
       "download": "/articles/traction-peek/en/composer.webp",
-      "reviewed": "24 October 2026",
-      "evidenceLabel": "Screenshots from our Orchestra board in Traction · cropped, not edited."
+      "reviewed": "11 December 2026",
+      "evidenceLabel": "Screenshots from the Hyperdrift board in Traction · cropped, not edited."
     },
     "headerImage": {
       "src": "/articles/mesh/agent-driven-ui-intelligence-and-action.svg",
-      "alt": "Connected wireframe eye, wrench, book forms in Orchestra's mesh style.",
+      "alt": "Connected wireframe eye, wrench, book forms in Hyperdrift's mesh style.",
       "width": 1200,
       "height": 160
     },
@@ -1025,7 +1025,7 @@
       "height": 900
     },
     "shareArtworkOnly": true,
-    "updatedAt": "2026-11-15T21:15:44Z"
+    "updatedAt": "2026-12-11T18:02:31Z"
   },
   {
     "slug": "dspy-reasoning-continuity",
