@@ -35,6 +35,9 @@ const config: NextConfig = {
       { source: '/ingest/:path*', destination: 'https://eu.i.posthog.com/:path*' },
     ];
   },
+  // The release is read-only to the app, so a revalidated page can't be written back to .next/server.
+  // Keep it in Next's memory cache instead of trying the disk on every revalidation.
+  experimental: { isrFlushToDisk: false },
   poweredByHeader: false,
   typedRoutes: true,
   distDir: process.env.NEXT_OUTPUT_DIR || '.next',
