@@ -1,0 +1,692 @@
+{
+ "observed_at": "2026-12-11T01:08:00.972515+00:00",
+ "mode": "public_live_vs_loopback_preview",
+ "candidate_revision": "31689b25c85594057f2db13d3a7929baaa3073f5",
+ "preview_origin": "http://127.0.0.1:4338",
+ "method": "unmodified growth.indexer.public_fingerprint from root origin/main",
+ "method_sha256": "ccdcb62b4923311fdf98f3adb5b3874a46b2441cf134296f02e798b384687ed5",
+ "normalisations": [],
+ "all_equal": true,
+ "articles": [
+  {
+   "url": "https://hyperdrift.io/articles/delegation-with-boundaries",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/delegation-with-boundaries",
+    "canonical": [
+     "https://hyperdrift.io/articles/delegation-with-boundaries"
+    ],
+    "title": [
+     "AI agent permissions and human oversight \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "76da0c4f4f24696686ec33e46303c6a00507647f723b1603c7badca5becfac57",
+    "body_sha256": "1a4ca116f4cfff9e5353fe660b2cbef1bd9db5d34d61bae02dd29caee469e9f6"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/delegation-with-boundaries",
+    "canonical": [
+     "https://hyperdrift.io/articles/delegation-with-boundaries"
+    ],
+    "title": [
+     "AI agent permissions and human oversight \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "76da0c4f4f24696686ec33e46303c6a00507647f723b1603c7badca5becfac57",
+    "body_sha256": "e7a38e79b7b036318a4d922849115ef8935ba1c8dd3e8209f87439f3d2272a10"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/evidence-that-starts-work",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/evidence-that-starts-work",
+    "canonical": [
+     "https://hyperdrift.io/articles/evidence-that-starts-work"
+    ],
+    "title": [
+     "AI daily briefs: evidence and priorities \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "621fef65d46ccdeea59d51cec0d319a4ac2af8c595fb4de77d3be31b137d20de",
+    "body_sha256": "7584a604e7c6e74e16d2e418c99260fd44153e1479cd61eaae5a7c7e7001e6d6"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/evidence-that-starts-work",
+    "canonical": [
+     "https://hyperdrift.io/articles/evidence-that-starts-work"
+    ],
+    "title": [
+     "AI daily briefs: evidence and priorities \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "621fef65d46ccdeea59d51cec0d319a4ac2af8c595fb4de77d3be31b137d20de",
+    "body_sha256": "dfe8f07e40147a1f7c641a8c628eb24b0af7c97a4e37cbdf621a7a0481ce95b2"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/lakebase-vs-document-databases",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/lakebase-vs-document-databases",
+    "canonical": [
+     "https://hyperdrift.io/articles/lakebase-vs-document-databases"
+    ],
+    "title": [
+     "Lakebase vs MongoDB and Cosmos DB: key differences \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "bbe5c2f6a3751d16b07303ebb8bf3c9378e9d0d4e8f353074c315a59abec9f1d",
+    "body_sha256": "5016889d15b248175718dc41a2f99406c24a687df9d7d7b7f09f3da11f276f70"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/lakebase-vs-document-databases",
+    "canonical": [
+     "https://hyperdrift.io/articles/lakebase-vs-document-databases"
+    ],
+    "title": [
+     "Lakebase vs MongoDB and Cosmos DB: key differences \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "bbe5c2f6a3751d16b07303ebb8bf3c9378e9d0d4e8f353074c315a59abec9f1d",
+    "body_sha256": "b7f9c54673084a8ad79a699e1367ec9b4727c6005cb973a75c1ff411e3e953f9"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse",
+    "canonical": [
+     "https://hyperdrift.io/articles/langchain-databricks-appkit-sse"
+    ],
+    "title": [
+     "LangChain vs Databricks AppKit: streaming and SSE \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "1907d947c83525e404df8df2212a783679b349b2ca6174566bc18d1115bd6360",
+    "body_sha256": "0104aa2795137b525366102a015da133ab525a11dd9600c0765f9e475c8d76ea"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse",
+    "canonical": [
+     "https://hyperdrift.io/articles/langchain-databricks-appkit-sse"
+    ],
+    "title": [
+     "LangChain vs Databricks AppKit: streaming and SSE \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "1907d947c83525e404df8df2212a783679b349b2ca6174566bc18d1115bd6360",
+    "body_sha256": "e28bc64461504242b7ed13db98b97f33af60e3e02d4ddfd38152b09493a87190"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/the-first-officer",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/the-first-officer",
+    "canonical": [
+     "https://hyperdrift.io/articles/the-first-officer"
+    ],
+    "title": [
+     "Voice-first operations: a first officer that reports to you \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "6caae78e410d89d9c1f573e34e3c2ce23cab9137a8155d042122d8a59c118082",
+    "body_sha256": "d57877ad2202bc69b2011d9697b75c5ff5c23dab0e78dc65cfba65db2131f905"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/the-first-officer",
+    "canonical": [
+     "https://hyperdrift.io/articles/the-first-officer"
+    ],
+    "title": [
+     "Voice-first operations: a first officer that reports to you \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "6caae78e410d89d9c1f573e34e3c2ce23cab9137a8155d042122d8a59c118082",
+    "body_sha256": "ca40a18c046ad71d6ac06df5bbf218b5e5bfce1d5660258506fcdf6f0d27d033"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/is-ui-holding-us-back",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/is-ui-holding-us-back",
+    "canonical": [
+     "https://hyperdrift.io/articles/is-ui-holding-us-back"
+    ],
+    "title": [
+     "The future of UI: is the interface holding users back? \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "d9481723368faa61efd2dc3fd015dec33e64de09f668b11b577f853eaba56ec7",
+    "body_sha256": "e7ef56a983192673a0f9cb98b410b8043fa32aaaa61d97bb4dc5758352e52d15"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/is-ui-holding-us-back",
+    "canonical": [
+     "https://hyperdrift.io/articles/is-ui-holding-us-back"
+    ],
+    "title": [
+     "The future of UI: is the interface holding users back? \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "d9481723368faa61efd2dc3fd015dec33e64de09f668b11b577f853eaba56ec7",
+    "body_sha256": "12797c37479f5621fca4e7e6ac62f9a3fd50b408ed690efc7c223d85c0c99a57"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish",
+    "canonical": [
+     "https://hyperdrift.io/articles/web-accessibility-can-people-finish"
+    ],
+    "title": [
+     "Web accessibility in 2026: barriers, voice and independent completion \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "b272e85a407b17b871c59fe703d84628dee8ab187790d5b1f21e622d8b835828",
+    "body_sha256": "edef219be45a442a41e5788aa3754110035a250734b951fcbecf535d8b7a98e8"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish",
+    "canonical": [
+     "https://hyperdrift.io/articles/web-accessibility-can-people-finish"
+    ],
+    "title": [
+     "Web accessibility in 2026: barriers, voice and independent completion \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "b272e85a407b17b871c59fe703d84628dee8ab187790d5b1f21e622d8b835828",
+    "body_sha256": "d7e4527d35f35b358bf7acbca6c365182c5146c69db7b7141b386a14381c53ca"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page",
+    "canonical": [
+     "https://hyperdrift.io/articles/webmcp-actions-on-the-page"
+    ],
+    "title": [
+     "WebMCP vs MCP, APIs and CLI: actions on the page \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "db597302d56c1ca2668e6556e0cd7b0d800c1a7d3e7cf72bcdaee444798ed80c",
+    "body_sha256": "6f5c501987c14528c438ef849795a617c9ca410d301d5ada1ffc63ba354069d4"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page",
+    "canonical": [
+     "https://hyperdrift.io/articles/webmcp-actions-on-the-page"
+    ],
+    "title": [
+     "WebMCP vs MCP, APIs and CLI: actions on the page \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "db597302d56c1ca2668e6556e0cd7b0d800c1a7d3e7cf72bcdaee444798ed80c",
+    "body_sha256": "7b0bf2508b6797fbdf7c738c7ca4f4a224a2fd7d43997f780402bf9cf893bf52"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/hands-free-app-control",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/hands-free-app-control",
+    "canonical": [
+     "https://hyperdrift.io/articles/hands-free-app-control"
+    ],
+    "title": [
+     "Hands-free app control: what Traction and First Officer demonstrate \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "290597195308488831a8c7da861f698fabce9b69d3fa69e8d831b31c6ce96604",
+    "body_sha256": "a318621de268a84b603f0c1a767bc4d0087301723d561c0eb41afad0ec39524a"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/hands-free-app-control",
+    "canonical": [
+     "https://hyperdrift.io/articles/hands-free-app-control"
+    ],
+    "title": [
+     "Hands-free app control: what Traction and First Officer demonstrate \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "290597195308488831a8c7da861f698fabce9b69d3fa69e8d831b31c6ce96604",
+    "body_sha256": "3708ee038caa970e7c6d6433f6811c045a4d6c40b5603be200da745066f1de47"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/voice-through-mcp",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/voice-through-mcp",
+    "canonical": [
+     "https://hyperdrift.io/articles/voice-through-mcp"
+    ],
+    "title": [
+     "Voice through MCP: directing work across apps \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "29bdc782090cca4534740b02b913e07c90850e32b6e56aee0bea2465a6019d7e",
+    "body_sha256": "4cc4eccb72fb50365040adc6796cb8b7855a32a3eefe6050cbbd4d56317e6bcd"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/voice-through-mcp",
+    "canonical": [
+     "https://hyperdrift.io/articles/voice-through-mcp"
+    ],
+    "title": [
+     "Voice through MCP: directing work across apps \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "29bdc782090cca4534740b02b913e07c90850e32b6e56aee0bea2465a6019d7e",
+    "body_sha256": "8abc748907da644c0cf8415bc12361640dee08b0f4f1bd1c8e2f88099fbfd12d"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/future-ui-keep-your-place",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/future-ui-keep-your-place",
+    "canonical": [
+     "https://hyperdrift.io/articles/future-ui-keep-your-place"
+    ],
+    "title": [
+     "The future of UI and accessibility: keep the task, change the interface \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "ba8047e86e135ae65f90dc21dd7b6518ccb4227bb556bcb36a89666d4ef942d7",
+    "body_sha256": "2ee1701a009061e0d8066bfd687fcbe007aad6ea69096fc9757cf3e3a2a5c34f"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/future-ui-keep-your-place",
+    "canonical": [
+     "https://hyperdrift.io/articles/future-ui-keep-your-place"
+    ],
+    "title": [
+     "The future of UI and accessibility: keep the task, change the interface \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "ba8047e86e135ae65f90dc21dd7b6518ccb4227bb556bcb36a89666d4ef942d7",
+    "body_sha256": "225a2e5713dcccd716d9faf2e9afae56c7f2a40430754409b8d108e5c7fffc98"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/production-led-security-maintenance",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/production-led-security-maintenance",
+    "canonical": [
+     "https://hyperdrift.io/articles/production-led-security-maintenance"
+    ],
+    "title": [
+     "Production-led security maintenance: patching live apps between releases \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "4b5b83436610c4ae710f566b8361938807e68e6c03a06a89dd1eecdca20fcdd0",
+    "body_sha256": "c38dfd82a5fe6bcdcb227274c63226a6d78eda6f3d005c059aaa55c67d792594"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/production-led-security-maintenance",
+    "canonical": [
+     "https://hyperdrift.io/articles/production-led-security-maintenance"
+    ],
+    "title": [
+     "Production-led security maintenance: patching live apps between releases \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "4b5b83436610c4ae710f566b8361938807e68e6c03a06a89dd1eecdca20fcdd0",
+    "body_sha256": "56dbc91f3eb7aceeefc3ba3906d6d7cc530419b16bf3f98fb45c882aae2f5143"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/app-operations-after-launch",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/app-operations-after-launch",
+    "canonical": [
+     "https://hyperdrift.io/articles/app-operations-after-launch"
+    ],
+    "title": [
+     "App operations after launch: what to hand over and what to keep \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "3bf4cfe515bebd56207d7f262786f8cf6d34eced0962a6265c7ec25f5a0a344d",
+    "body_sha256": "4ef70653fb24848f0a29176c307b4d61d8d2654231c806541abc3a3f44648f0a"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/app-operations-after-launch",
+    "canonical": [
+     "https://hyperdrift.io/articles/app-operations-after-launch"
+    ],
+    "title": [
+     "App operations after launch: what to hand over and what to keep \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "3bf4cfe515bebd56207d7f262786f8cf6d34eced0962a6265c7ec25f5a0a344d",
+    "body_sha256": "4b3df0dd3c4341214b6a7e6bfe6fdfd1e53fea41cc559afe6c04af386b78256d"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action",
+    "canonical": [
+     "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action"
+    ],
+    "title": [
+     "UI is for intel. Agents are for operating. A peek into Traction \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "a8b66b5e9d8193e5d6ac6f4087de1582d770bd6fa49b8c756474fba524978e9d",
+    "body_sha256": "829b445522245ed9b655dd6d04e69cad28103d8e39f79f9dcebdacf35fe36e83"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action",
+    "canonical": [
+     "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action"
+    ],
+    "title": [
+     "UI is for intel. Agents are for operating. A peek into Traction \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "a8b66b5e9d8193e5d6ac6f4087de1582d770bd6fa49b8c756474fba524978e9d",
+    "body_sha256": "39150561b34df40e6572ba8f36c8e268abd1936638c9dbbd9fd53a1ad09152dc"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/dspy-reasoning-continuity",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/dspy-reasoning-continuity",
+    "canonical": [
+     "https://hyperdrift.io/articles/dspy-reasoning-continuity"
+    ],
+    "title": [
+     "DSPy reasoning continuity: history, model state and handoffs \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "6727400cb2d2ecca94b3796c7f7c9df8262ba1e0b92bc0df08aeac96ac683bd1",
+    "body_sha256": "35dea96f9835598754a38159d42552cd9b0a10e95be903120d5188be6746a8ab"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/dspy-reasoning-continuity",
+    "canonical": [
+     "https://hyperdrift.io/articles/dspy-reasoning-continuity"
+    ],
+    "title": [
+     "DSPy reasoning continuity: history, model state and handoffs \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "6727400cb2d2ecca94b3796c7f7c9df8262ba1e0b92bc0df08aeac96ac683bd1",
+    "body_sha256": "513fc508060d30e03077bdb90f390842cea40cda338827d03371bc22da1c4da7"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id",
+    "canonical": [
+     "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id"
+    ],
+    "title": [
+     "OpenTelemetry GenAI conversation ID: passing it to nested spans \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "53b966a57c290a3dc075813451b1b5343ef13331f2ab5fd79f4319773741d6ac",
+    "body_sha256": "a7faa8d6b29f679665f6662117d2fed6ffbcd320df3d88ad6de3069f3151a118"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id",
+    "canonical": [
+     "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id"
+    ],
+    "title": [
+     "OpenTelemetry GenAI conversation ID: passing it to nested spans \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "53b966a57c290a3dc075813451b1b5343ef13331f2ab5fd79f4319773741d6ac",
+    "body_sha256": "471e1beba387d8919984d30b0548bd765741a086cf368a7cf5a6f49b54c2c772"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance",
+    "canonical": [
+     "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance"
+    ],
+    "title": [
+     "Founder motivation: why we built Traction \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "37982df813e6fd2ecb864c4c8f571ac878a22ea998352d8edf41e98b4b563bfe",
+    "body_sha256": "852e1704d2576d789696e41525c35c47a86c590ba553c5a3ac902d881db24f08"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance",
+    "canonical": [
+     "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance"
+    ],
+    "title": [
+     "Founder motivation: why we built Traction \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "37982df813e6fd2ecb864c4c8f571ac878a22ea998352d8edf41e98b4b563bfe",
+    "body_sha256": "5a617674d4376fac36474cccd1ac13c5f79ddbf8b80b06b2882d401dbd5ee4e9"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/alignment-before-rules",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/alignment-before-rules",
+    "canonical": [
+     "https://hyperdrift.io/articles/alignment-before-rules"
+    ],
+    "title": [
+     "Evals before rules: aligning AI agents \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "224bf92b64568fc195a20def894250d4a926f3909b1b812144e54b2a811c1eff",
+    "body_sha256": "e4e7c74ee411fc75fab717241bcbcc6d76d1f1db8e0c797326048d8d76026d49"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/alignment-before-rules",
+    "canonical": [
+     "https://hyperdrift.io/articles/alignment-before-rules"
+    ],
+    "title": [
+     "Evals before rules: aligning AI agents \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "224bf92b64568fc195a20def894250d4a926f3909b1b812144e54b2a811c1eff",
+    "body_sha256": "fed2232fb7cd5ac1f60ce02f51f3b4e54227d8ae846c8978668407427d09a379"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
+    "canonical": [
+     "https://hyperdrift.io/articles/open-agent-orchestration-upstream"
+    ],
+    "title": [
+     "Agent orchestration you own: open workflows, run records and traces \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "5471ae166358f4726f939a5cdafef98df34dc91a430b555db8d1cbe82c3442d2",
+    "body_sha256": "e2a0e77cf8f89420d077f896f8b391a42f43d01f0280640c618eb61331f51192"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
+    "canonical": [
+     "https://hyperdrift.io/articles/open-agent-orchestration-upstream"
+    ],
+    "title": [
+     "Agent orchestration you own: open workflows, run records and traces \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "5471ae166358f4726f939a5cdafef98df34dc91a430b555db8d1cbe82c3442d2",
+    "body_sha256": "7c24288f3cf04c2fd3c7ad76a4a66e65da8dddc5c0a735b331cb0feb8def45d6"
+   }
+  },
+  {
+   "url": "https://hyperdrift.io/articles/too-much-eval-is-evil",
+   "equal": true,
+   "live": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/too-much-eval-is-evil",
+    "canonical": [
+     "https://hyperdrift.io/articles/too-much-eval-is-evil"
+    ],
+    "title": [
+     "Too much eval is evil: align AI agents with a shared philosophy \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "78352d38119d3cd1a6a3b01004fabd678d91245e8d217fc014a7ec183ba0e3cf",
+    "body_sha256": "c2b9d57493d5ea6838bd063eaaf2e584130a0488b69fd478891fb44ca7f1449a"
+   },
+   "preview": {
+    "status": 200,
+    "final_url": "https://hyperdrift.io/articles/too-much-eval-is-evil",
+    "canonical": [
+     "https://hyperdrift.io/articles/too-much-eval-is-evil"
+    ],
+    "title": [
+     "Too much eval is evil: align AI agents with a shared philosophy \u2014 Hyperdrift"
+    ],
+    "robots": [],
+    "googlebot": [],
+    "x_robots_tag": "",
+    "semantic_fingerprint_sha256": "78352d38119d3cd1a6a3b01004fabd678d91245e8d217fc014a7ec183ba0e3cf",
+    "body_sha256": "8aa0fe5bf66e843b9d7814cbcecb238ef4e61c921dde49ada956d846bd47ef20"
+   }
+  }
+ ]
+}
