@@ -19,7 +19,10 @@ export const analyticsOptions = {
   api_host: '/ingest', ui_host: 'https://eu.posthog.com',
   defaults: '2026-01-30',
   advanced_disable_flags: true,
-  persistence: 'memory', person_profiles: 'never',
+  // Cookieless (Yann's ruling of 2 November, PostHog's server hash): nothing in browser storage, and PostHog counts a
+  // visitor from a code it derives each day on its own servers. The project setting must be on first, or PostHog
+  // drops every event sent this way.
+  cookieless_mode: 'always', persistence: 'memory', person_profiles: 'never',
   // Uncaught errors and rejections are captured, so a failed enquiry or invitation door reads as our failure rather
   // than the visitor's choice. Their text goes through `cleanProperties` like every other property.
   autocapture: false, capture_dead_clicks: false, capture_exceptions: true,

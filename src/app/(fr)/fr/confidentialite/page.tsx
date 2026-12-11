@@ -3,7 +3,7 @@ import {pageMetadata} from '@/lib/site-metadata';
 import {PageJsonLd} from '@/site/PageJsonLd';
 import {languageAlternates,ogLocale,otherLocale} from '@/site/traction/routes';
 
-const description = 'Ce site fonctionne sans cookies. Les pages vues sont comptées à chaque chargement avec PostHog, hébergé dans l’Union européenne. Aucune session n’est enregistrée.';
+const description = 'Ce site fonctionne sans cookies. PostHog, hébergé dans l’Union européenne, compte les visiteurs sans rien enregistrer sur l’appareil. Aucune session n’est enregistrée.';
 const base = pageMetadata('Confidentialité',description,'/fr/confidentialite');
 
 export const metadata = {
@@ -18,8 +18,8 @@ export default function Page() {
   return <main className="pilot-fr pilot-privacy">
     <PageJsonLd path="/fr/confidentialite" lang="fr" name="Confidentialité" description={description}/>
     <h1>Confidentialité</h1>
-    <p>Ce site fonctionne sans cookies. Les pages vues sont comptées à chaque chargement avec PostHog, hébergé dans l’Union européenne. Aucune session n’est enregistrée.</p>
-    <p>Tant que l’onglet reste ouvert, le site conserve un jeton aléatoire et mémorise le lien de campagne ou la page Hyperdrift à l’origine de la visite, pour que les pages lues comptent comme une seule visite et qu’une demande puisse indiquer d’où elle vient. Les deux sont conservés dans le stockage de session et disparaissent à la fermeture de l’onglet ; rien ne relie une visite à la suivante.</p>
+    <p>Ce site fonctionne sans cookies. PostHog, hébergé dans l’Union européenne, compte les visiteurs sans rien enregistrer sur l’appareil : ses serveurs calculent un code à partir du jour, du navigateur et de l’adresse réseau, puis effacent l’adresse. Les pages lues le même jour comptent pour un seul visiteur, et le code change le lendemain. Aucune session n’est enregistrée.</p>
+    <p>Tant que l’onglet reste ouvert, le site conserve un jeton aléatoire et mémorise le lien de campagne ou la page Hyperdrift à l’origine de la visite, pour que les pages lues comptent comme une seule visite et qu’une demande puisse indiquer d’où elle vient. Les deux sont conservés dans le stockage de session et disparaissent à la fermeture de l’onglet.</p>
     <p>Une invitation personnelle que nous envoyons par e-mail porte une référence qui ne contient aucun nom. La visite, et le lancement de Traction depuis la page de l’invitation, sont rattachés à cette référence pour que nous sachions si l’invitation a été utile.</p>
     <p>Un lien depuis un tableau Traction vers ce site transmet le nom de l’application sur Traction et rien d’autre, pour que nous sachions de quel tableau vient la demande. Ce nom accompagne la visite et tout message envoyé depuis celle-ci.</p>
     <p>Quand une personne nous écrit, son nom, son adresse e-mail et son message arrivent dans la boîte mail de Yann pour que nous puissions répondre. Une copie de sa demande reste sur notre serveur pour en assurer le suivi, et la réception d’un message est enregistrée avec les autres événements du site.</p>

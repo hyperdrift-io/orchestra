@@ -8,7 +8,7 @@ This repository supplies the rebranded commercial site at `https://hyperdrift.io
 
 The existing Orchestra application and storage stay in place. Infra owns the apex API exceptions and old-host redirects. See [migration contract](docs/MIGRATION-2026-11-17.md), which also holds the publication boundary and feed identities.
 
-PostHog remains project 206943 (EU). The public site retains `app=orchestra` and emits `hostname=hyperdrift.io`; include the historical commercial hostnames for comparisons across the migration. One SDK, no session replay, form autocapture, contact text or person profiles. Uncaught errors are captured for error tracking, cleaned like every other property. Every page starts the tab's `journey_id`, which an enquiry carries so its record joins the visit. Capture requires the production host, a configured key and permitted measurement. Private URL redaction, disabled flag requests, DNT/GPC and opt-out remain mandatory.
+PostHog remains project 206943 (EU). The public site retains `app=orchestra` and emits `hostname=hyperdrift.io`; include the historical commercial hostnames for comparisons across the migration. One SDK in PostHog's cookieless mode (`cookieless_mode: 'always'`), no session replay, form autocapture, contact text or person profiles. The mode needs the project's cookieless setting on, or PostHog drops the events. Uncaught errors are captured for error tracking, cleaned like every other property. Every page starts the tab's `journey_id`, which an enquiry carries so its record joins the visit. Capture requires the production host, a configured key and permitted measurement. Private URL redaction, disabled flag requests, DNT/GPC and opt-out remain mandatory.
 
 ## Public pages
 

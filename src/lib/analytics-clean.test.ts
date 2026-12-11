@@ -9,6 +9,10 @@ describe('what PostHog may receive from a personal invitation', () => {
     expect(analyticsOptions.advanced_disable_flags).toBe(true);
   });
 
+  it('counts visitors cookieless, with nothing stored in the browser', () => {
+    expect(analyticsOptions).toMatchObject({ cookieless_mode: 'always', persistence: 'memory', person_profiles: 'never' });
+  });
+
   it('reports the shared path, never the token', () => {
     expect(analyticsPath(`/traction/invitation/${token}`)).toBe('/traction/invitation');
     expect(analyticsPath('/traction')).toBe('/traction');

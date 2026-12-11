@@ -1,7 +1,7 @@
 import posthog from 'posthog-js';
 import { analyticsEnabled, trackEvent } from './lib/analytics';
 import { analyticsOptions, cleanProperties, ctaDestination, ctaPlacement } from './lib/analytics-clean';
-import { campaignAttribution, visitorSession } from './lib/campaign';
+import { campaignAttribution } from './lib/campaign';
 import { journeyStartHref } from './lib/journey';
 
 // A trial link written into a page's own HTML carries the visit to Traction's sign-up like the React links do, or
@@ -15,7 +15,6 @@ if (analyticsEnabled()) {
   // Only explicit engagement events; no replay, form autocapture or person profiles.
   posthog.init(process.env.NEXT_PUBLIC_POSTHOG_KEY!, {
     ...analyticsOptions,
-    bootstrap: { distinctID: visitorSession(), isIdentifiedID: false },
     before_send: (event) => {
       if (!event || !analyticsEnabled()) return null;
       cleanProperties(event.properties);
