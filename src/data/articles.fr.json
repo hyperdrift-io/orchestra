@@ -283,11 +283,11 @@
       "kind": "traction-peek",
       "title": "Un aperçu de Traction",
       "takeaway": "Les agents au travail sur notre propre tableau. Captures du 11 décembre 2026.",
-      "description": "Captures du tableau Hyperdrift, celui de notre propre site, dans Traction. La conversation du Growth Manager reste à côté du tableau d’une vue à l’autre, avec une seule zone de saisie pour lui donner un résultat ou la prochaine étape. Une proposition attend une décision, avec « Valider et lancer », « Retour à Growth Manager », « Modifier » et « Refuser ». Une demande indique qu’elle a été confiée au Builder, avec le travail lié. Un travail réalisé par le Builder affiche son périmètre et sa vérification. Les textes rédigés par nos agents restent en anglais, comme quelques libellés, par exemple « Builder (AI agent) ». Rien n’est mis en scène : les captures sont recadrées, pas retouchées, et aucune coordonnée de contact n’y figure.",
+      "description": "Captures du tableau Hyperdrift, celui de notre propre site, dans Traction. La conversation du Growth Manager reste à côté du tableau d’une vue à l’autre, avec une seule zone de saisie pour lui donner un résultat ou la prochaine étape. Une proposition attend une décision, avec « Valider et lancer », « Retour à Growth Manager », « Modifier » et « Refuser ». Une demande indique qu’elle a été confiée au Builder, avec le travail lié. Un travail réalisé par le Builder affiche son périmètre et sa vérification. Les textes rédigés par nos agents restent en anglais, comme quelques libellés, par exemple « Builder (AI agent) ». Rien n’est mis en scène : les captures sont recadrées, les identifiants de session et de demande masqués, sans autre retouche. Aucune coordonnée de contact n’y figure.",
       "sources": [],
       "download": "/articles/traction-peek/fr/composer.webp",
       "reviewed": "11 décembre 2026",
-      "evidenceLabel": "Captures du tableau Hyperdrift dans Traction · recadrées, pas retouchées."
+      "evidenceLabel": "Captures du tableau Hyperdrift dans Traction · recadrées, identifiants de session et de demande masqués, sans autre retouche."
     },
     "publishedAt": null
   },

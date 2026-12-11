@@ -1006,11 +1006,11 @@
       "kind": "traction-peek",
       "title": "A peek into Traction",
       "takeaway": "The agents at work on our own board. Screenshots from 11 December 2026.",
-      "description": "Screenshots of the Hyperdrift board, the one for this site, in Traction. The Growth Manager's conversation stays beside the board across views, with one box to tell it what happened or ask what comes next. A proposal waits for a decision, with Approve and start, Back to Growth Manager, Edit and Reject. A request comes back with its Builder handoff and the linked work. A completed Builder result shows its scope and verification. Nothing is staged: the screenshots are cropped, not edited, and no contact details are in frame.",
+      "description": "Screenshots of the Hyperdrift board, the one for this site, in Traction. The Growth Manager's conversation stays beside the board across views, with one box to tell it what happened or ask what comes next. A proposal waits for a decision, with Approve and start, Back to Growth Manager, Edit and Reject. A request comes back with its Builder handoff and the linked work. A completed Builder result shows its scope and verification. Nothing is staged: the only edits are cropping and masking session and request IDs, and no contact details are in frame.",
       "sources": [],
       "download": "/articles/traction-peek/en/composer.webp",
       "reviewed": "11 December 2026",
-      "evidenceLabel": "Screenshots from the Hyperdrift board in Traction · cropped, not edited."
+      "evidenceLabel": "Screenshots from the Hyperdrift board in Traction · cropped, session and request IDs masked, nothing else edited."
     },
     "headerImage": {
       "src": "/articles/mesh/agent-driven-ui-intelligence-and-action.svg",
