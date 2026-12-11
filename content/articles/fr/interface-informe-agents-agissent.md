@@ -14,16 +14,16 @@ Le 24 octobre, à 4 h 10, nous avons demandé au Growth Manager de ce tableau 
 
 Personne n’a ouvert de formulaire de déploiement ni de page de réglages. Nous avons lu le résultat.
 
-Le même tableau suit aussi la maintenance de sécurité de nos applications en production, confiée au Builder. Le travail affiche son périmètre : vérifier chaque réparation en service, la réintégrer dans le code source et signaler toute couverture bloquée ou inconnue, sans message aux clients ni changement d’interface. Son résultat : analyse terminée, aucun constat signalé sur les dépendances.
+Le même tableau suit aussi la maintenance de sécurité de nos applications en production, confiée au Builder. Le travail affiche son périmètre : vérifier chaque réparation en service, la réintégrer dans le code source et signaler tout blocage ou toute couverture non vérifiée, sans message aux clients ni changement d’interface.
 
 ## Nous décidons de ce qui sera fait
 
-Une seule zone de saisie sert à parler au Growth Manager : on y note un résultat, une date de vente ou la prochaine étape à préparer. Ses propositions reviennent pour examen, avec « Valider et lancer », « Retour à Growth Manager », « Modifier » et « Refuser ». Une validation est enregistrée au nom de la personne qui l’a donnée, puis lance le Builder sur le travail local décrit dans la proposition. La publication et les autres actions externes demandent leur propre validation.
+Une seule zone de saisie sert à parler au Growth Manager : on y note un résultat, une date de vente ou la prochaine étape à préparer. Ses propositions nous reviennent pour examen, avec « Valider et lancer », « Retour à Growth Manager », « Modifier » et « Refuser ». Chaque validation est enregistrée au nom de la personne qui l’a donnée, puis confie au Builder le travail local décrit dans la proposition. La publication et les autres actions externes demandent leur propre validation.
 
 La tarification, le positionnement, les périmètres de sécurité et les dépenses restent entre nos mains. Les agents portent la charge de l’exploitation.
 
 ## Pourquoi nous construisons les choses ainsi
 
-La plupart de nos applications sont des expériences, et quelques-unes comptent chaque jour pour l’entreprise. Les agents peuvent voir à quoi sert chaque application, ce qui a changé et ce dont elle a besoin, parce que nous maîtrisons le code, les livraisons et les serveurs.
+La plupart de nos applications sont des expérimentations, et quelques-unes comptent chaque jour pour l’entreprise. Les agents peuvent voir à quoi sert chaque application, ce qui a changé et ce dont elle a besoin, parce que nous maîtrisons le code, les livraisons et les serveurs.
 
 Avec Traction, les fondateurs obtiennent la même chose pour leur propre application : la semaine écoulée, le travail fait par les agents et les décisions qui leur reviennent.

@@ -120,8 +120,8 @@
         "src": "/articles/traction-peek/fr/result.webp",
         "width": 989,
         "height": 618,
-        "alt": "Le travail du Builder « Maintain fleet production security », ouvert sur le tableau : « Réalisé », « Builder (AI agent) », échéance samedi 5 décembre. Son périmètre et sa vérification, en anglais : conserver les preuves des avis de sécurité et des artefacts, vérifier les réparations en service, les réintégrer dans le code source et signaler toute couverture bloquée ou inconnue, sans message aux clients ni changement d’interface. Son résultat, en anglais : analyse terminée, aucun constat signalé sur les dépendances. « Résultat client : Pas encore établi ».",
-        "text": "La maintenance de sécurité du Builder, réalisée, avec son périmètre, sa vérification et son résultat sur le travail lui-même."
+        "alt": "Le travail du Builder « Maintain fleet production security », ouvert sur le tableau : « Réalisé », « Builder (AI agent) », échéance samedi 5 décembre. Son périmètre et sa vérification, en anglais : conserver les preuves des avis de sécurité et des artefacts, vérifier les réparations en service, les réintégrer dans le code source et signaler tout blocage ou toute couverture non vérifiée, sans message aux clients ni changement d’interface. Son résultat, en anglais, concerne Fleet, notre tableau de bord interne : analyse terminée, aucun avis de sécurité signalé pour ses dépendances. « Résultat client : Pas encore établi ».",
+        "text": "La maintenance de sécurité du Builder, réalisée : son périmètre, sa vérification et son résultat figurent sur la fiche du travail."
       }
     ]
   }
