@@ -12,7 +12,7 @@ We built a store that mimics three months of Sentinel’s work: 365 chunks fetch
 
 We wrote 41 questions and labelled the right answers. Four are the questions Sentinel asked before this work, word for word. The rest ask for today’s pool state, protocol mechanics, open votes, exploits described by technique and exact identifiers such as `isLiquidatable`. We picked the pool and documentation answers by hand. Incident and governance answers follow a rule, such as every open vote for the protocol.
 
-Every store got the same Jina Embeddings v4 vectors, truncated from 2048 to 1024 dimensions. We ran each store in two modes: dense search on vectors alone, and hybrid search, which fuses vector similarity with keyword ranking. We ran both with and without the filters Sentinel now sends: document kind, protocol, status for governance, and a freshness window of one day for pools, 14 days for incidents and 30 for governance. Hydra’s original store, pgvector in Postgres, was the baseline. The main score is mean reciprocal rank (MRR): 1.0 means the right answer always came first, and a right answer always ranked second scores 0.5.
+Every store got the same Jina Embeddings v4 vectors, truncated from 2048 to 1024 dimensions. We ran each store in two modes: dense search on vectors alone, and hybrid search, which fuses vector similarity with keyword ranking. We ran both with and without the filters Sentinel now sends: document kind, protocol, status for governance, and a freshness window of one day for pools, 14 days for incidents and 30 for governance. The baseline was Hydra’s original setup: pgvector in Postgres with the full 2048-dimension vectors, exact search and no filters. It scored 0.811; the same pgvector search on the shared 1024-dimension vectors, with an HNSW index, scored 0.785. The main score is mean reciprocal rank (MRR): 1.0 means the right answer always came first, and a right answer always ranked second scores 0.5.
 
 ## Pinecone
 
@@ -22,7 +22,7 @@ For us, the cost was distance and moving parts. Our hybrid used a separate spars
 
 ## Weaviate
 
-Weaviate is an open-source vector database with keyword search built in. It runs embedded in a Python process, as a server you host or on Weaviate Cloud, with the same client code. Its [hybrid query](https://docs.weaviate.io/weaviate/search/hybrid) fuses BM25F keyword ranking and vector similarity on the server, with the filters in the same query. Weaviate Cloud has a free tier of 100,000 objects and one collection, and Flex starts at $45 a month ([pricing](https://weaviate.io/pricing)).
+Weaviate is an open-source vector database with keyword search built in. Its client can launch a local embedded instance from your application, or connect to a server you host or to Weaviate Cloud, with the same query code. Its [hybrid query](https://docs.weaviate.io/weaviate/search/hybrid) fuses BM25F keyword ranking and vector similarity on the server, with the filters in the same query. Weaviate Cloud has a free tier of 100,000 objects and one collection, and Flex starts at $45 a month ([pricing](https://weaviate.io/pricing)).
 
 Against it, [embedded mode](https://docs.weaviate.io/deploy/installation-guides/embedded) is marked experimental, so production needs a server. If you already run Postgres, that is one more service to look after.
 
@@ -36,7 +36,7 @@ Its native hybrid search needs Chroma Cloud. Local Chroma 1.5.9 told us “Searc
 
 {{visual:primary}}
 
-Filters did more than any database. With Sentinel’s filters, dense search scored the same on all four stores: MRR 0.947 with the same four misses, up from 0.811 for Hydra’s original setup, and no stale snapshot ranked first. On Sentinel’s own four questions, MRR rose from 0.42 to 1.00. Before, the open-votes question found no open vote in its top ten, and the incidents question led with a hack from early September.
+Filters did more than any database. With Sentinel’s filters, dense search scored the same on all four stores: MRR 0.947 with the same four misses, up from 0.785 for the same vectors without filters, and no stale snapshot ranked first. On Sentinel’s own four questions, MRR rose from 0.42 to 1.00. Before, the open-votes question found no open vote in its top ten, and the incidents question led with a hack from early September.
 
 Freshness turned out to be a window, not a score. With a two-day window for pools, yesterday’s snapshot still beat today’s on some questions. A one-day window fixed it.
 

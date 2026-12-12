@@ -28,6 +28,8 @@ The answers were labelled by us and nobody else has checked them. The article sa
 - Chroma Cloud's closing dates (writes stop 7 December, reads end 22 December 2026) are stated as dated facts. Rechecked 1 December with Pinecone's plans and the emulator's end of life; publishing on 3 December keeps “writes stop” in the future.
 - Publication: Thursday 3 December, the site's article day, before Chroma's 7 December date. Yann's profile post goes out the same morning and the company Page post on 4 December, both waiting for his Approve on Fleet.
 
+- Correction, 12 December 2026, from the 4 December indexing review: Hydra's original setup (pgvector, 2048 dimensions, exact search, no filters) scored 0.811, and the same pgvector search on the shared 1024-dimension vectors scored 0.785. The filter effect is the like-for-like 0.785 → 0.947; the article and the visual now say so and name the baseline. Embedded Weaviate is described as a local instance the client launches, not a process it runs inside.
+
 ## Hero
 
 Brief: filters do the work, and the stores behind them behave alike. A gold sieve holding many cards, identical plain boxes behind, one mint-edged card through. Avoid screens, robots, clocks, people and any number. Conceptual editorial art, not evidence.
