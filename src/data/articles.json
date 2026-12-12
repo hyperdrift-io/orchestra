@@ -1521,7 +1521,7 @@
     "visualization": {
       "kind": "retrieval-bench",
       "takeaway": "With filters, vector search scored the same on all four stores; keyword search then ranked nearly every answer first.",
-      "description": "Mean reciprocal rank for pgvector, Pinecone, Weaviate and Chroma on 41 labelled questions from Hydra’s Sentinel agent, over a 365-chunk store with the same Jina v4 vectors in each. With Sentinel’s filters for kind, protocol, status and freshness, dense search scored 0.947 on every store, against 0.811 for Hydra’s original setup. Hybrid search with filters reached 1.000 on Pinecone and on Chroma with our own BM25, 0.988 on Weaviate and 0.915 on pgvector, whose full-text ranking is not BM25. Without filters, hybrid search fell to between 0.581 and 0.789. Pinecone ran in AWS us-east-1 and was queried from London; the other stores ran locally.",
+      "description": "Mean reciprocal rank for pgvector, Pinecone, Weaviate and Chroma on 41 labelled questions from Hydra’s Sentinel agent, over a 365-chunk store with the same Jina v4 vectors in each. With Sentinel’s filters for kind, protocol, status and freshness, dense search scored 0.947 on every store, against 0.785 for the same vectors without filters and 0.811 for Hydra’s original 2048-dimension exact search. Hybrid search with filters reached 1.000 on Pinecone and on Chroma with our own BM25, 0.988 on Weaviate and 0.915 on pgvector, whose full-text ranking is not BM25. Without filters, hybrid search fell to between 0.581 and 0.789. Pinecone ran in AWS us-east-1 and was queried from London; the other stores ran locally.",
       "sources": [
         {
           "label": "Pinecone hybrid search",

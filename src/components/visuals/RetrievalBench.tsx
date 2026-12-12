@@ -30,7 +30,7 @@ const modes: readonly Mode[] = [
     id: 'dense-filters', label: 'Vectors + filters',
     scores: { pgvector: { mrr: 0.947, first: 37, ms: 0.7 }, pinecone: { mrr: 0.947, first: 37, ms: 110 }, weaviate: { mrr: 0.947, first: 37, ms: 0.6 }, chroma: { mrr: 0.947, first: 37, ms: 0.8 } },
     title: 'The same score on every store.',
-    text: 'Filters for kind, protocol, status and freshness lifted MRR from 0.811 to 0.947 on all four, with the same four misses at rank two or three.',
+    text: 'Filters for kind, protocol, status and freshness lifted MRR from 0.785 to 0.947 on all four, with the same four misses at rank two or three.',
   },
   {
     id: 'hybrid-filters', label: 'Hybrid + filters',
