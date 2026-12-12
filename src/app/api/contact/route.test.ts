@@ -38,6 +38,11 @@ function relayed() {
 }
 
 describe('POST /api/contact', () => {
+  it('accepts the site on its outreach host and refuses other origins', async () => {
+    const body = { name: 'Ada', email: 'ada@analytical.engines', message: 'A reasonable length message about agents.' };
+    expect((await callRoute(body, { origin: 'https://hyperdrift.eu' })).status).toBe(200);
+    expect((await callRoute(body, { origin: 'https://hyperdrift.eu.example' })).status).toBe(403);
+  });
   it('relays a valid submission, folding situation and company into the message', async () => {
     const res = await callRoute({
       name: 'Ada',
