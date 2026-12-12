@@ -5,6 +5,7 @@ import { saveEnquiry, recordArticleEvent } from '@/lib/enquiry-storage';
 import { createRateGate, reservedEmailDomain } from '@/lib/contact-guard';
 
 import { trackEnquiry } from '@/lib/analytics-server';
+import { SITE_ORIGINS } from '@/lib/site-hosts';
 
 export const runtime = 'nodejs';
 
@@ -23,7 +24,7 @@ export async function POST(req: Request) {
   if (process.env.MIGRATION_PREVIEW === 'true') return NextResponse.json({ error: 'Enquiries are paused in this preview. No message was sent.' }, { status: 503 });
   const origin = req.headers.get('origin');
   const allowed = new URL(process.env.NEXT_PUBLIC_BASE_URL || 'https://hyperdrift.io').origin;
-  if (origin && ![allowed, 'https://orchestra.hyperdrift.io', 'https://ai.hyperdrift.io'].includes(origin) && !(process.env.NODE_ENV === 'development' && /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin))) return NextResponse.json({ error: 'Forbidden' }, {status:403});
+  if (origin && ![allowed, ...SITE_ORIGINS, 'https://orchestra.hyperdrift.io', 'https://ai.hyperdrift.io'].includes(origin) && !(process.env.NODE_ENV === 'development' && /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin))) return NextResponse.json({ error: 'Forbidden' }, {status:403});
   if (!req.headers.get('content-type')?.startsWith('application/json')) return NextResponse.json({error:'JSON required'},{status:415});
   if (!perConnection(req)) return tooMany();
   let body: unknown;
