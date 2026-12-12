@@ -40,9 +40,11 @@ For this site: qualified conversations with founders who have a concrete workflo
 
 ## Identity and delivery — approved migration, 17 November 2026
 
-The founder has chosen to bring the commercial offer directly under Hyperdrift at `hyperdrift.io`, retaining the existing HD site as a separate Projects & writing destination (selected host `labs.hyperdrift.io`). Orchestra remains the underlying app repository during this migration; clients work directly with Hyperdrift. Traction authentication stays on `traction.hyperdrift.io`. The founder approved both previews and the 88 held CRM link changes. Deployment is authorised; campaign sending remains paused until a separate restart decision. See [migration contract](docs/MIGRATION-2026-11-17.md).
+The founder has chosen to bring the commercial offer directly under Hyperdrift at `hyperdrift.io`, retaining the existing HD site as a separate Projects & writing destination (selected host `labs.hyperdrift.io`). `hyperdrift-io/orchestra` remains the underlying app repository during this migration; clients work directly with Hyperdrift. Traction authentication stays on `traction.hyperdrift.io`. The founder approved both previews and the 88 held CRM link changes. Deployment is authorised; campaign sending remains paused until a separate restart decision. See [migration contract](docs/MIGRATION-2026-11-17.md).
 
 ### Historical identity decision — 9–10 October 2026
+
+The founder's ruling of 21 November 2026 superseded the 9 October naming. The record below stays as written.
 
 `orchestra.hyperdrift.io` is the commercial destination, named Orchestra by the founder on 9 October 2026. `ai.hyperdrift.io` permanently redirects there. Hyperdrift is the company behind Orchestra; existing articles and historical work retain their URLs on `hyperdrift.io`. On 10 October the founder approved a clearer offer and simpler HD homepage: the offer and enquiry route lead, while the existing graph supplies optional exploration. The shared Confluence goal is qualified enquiries, with customer insight, distribution and AI engineering serving the same customer opportunity. The September naming exploration is superseded.
 
