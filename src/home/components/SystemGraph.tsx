@@ -24,11 +24,11 @@ export function SystemGraph({scenario=businessScenarios[0]}:{scenario?:BusinessS
   return <div data-business-graph="globe" data-focused={focused} data-domain={step+1} onKeyDown={event=>{if(event.key==='Escape'&&focused){event.preventDefault();reset();}}}>
     <header>
       <div data-home-heading>
-        <p>Traction · A growth team for your app</p>
+        <p>Traction · A growth team for early-stage companies</p>
         <h1>{scenario.title}</h1>
       </div>
       <div data-home-intro>
-        <p>Traction finds people your app could help, prepares outreach and brings customer and market evidence into your next growth move. Your AI Growth Manager coordinates the work. You lead.</p>
+        <p>{scenario.context}</p>
         <div data-home-actions>
           <a className="button" href="/traction">Explore Traction <span aria-hidden="true">→</span></a>
         </div>
@@ -53,7 +53,7 @@ export function SystemGraph({scenario=businessScenarios[0]}:{scenario?:BusinessS
     {focused&&<BusinessDetail step={scenario.steps[step]} index={step} id={`${id}-detail`} facet={facet} domain={step}/>}
     <p data-graph-instruction>{focused?'Click the background or press Escape to return.':'Select any capability to explore how HD OS powers Traction.'}</p>
     </div>
-    <p data-business-outcome><span>The founder’s objective</span><strong>{scenario.outcome}</strong></p>
+    <p data-business-outcome><span>The objective</span><strong>{scenario.outcome}</strong></p>
     <p data-announcement role="status">{announcement}</p>
   </div>;
 }

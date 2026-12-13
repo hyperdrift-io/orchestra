@@ -189,3 +189,30 @@
 .app-read-result li strong { color: var(--cream); font-weight: 500; line-height: 1.4; }
 .app-read-result .button { justify-self: start; margin: 0; }
 .app-read-result .small { margin: 0; }
+
+/* The customer search example belongs only to the Find customers panel. */
+.buyer-introduction {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 3.5rem;
+  border-top: 1px solid var(--line);
+  padding-top: 2rem;
+}
+.buyer-introduction blockquote {
+  grid-area: 1 / 2 / 3 / 3;
+  align-self: center;
+  margin: 0;
+  padding: .5rem 0 .5rem clamp(1rem,2.5vw,2rem);
+  border-left: 2px solid var(--gold);
+  font: 500 clamp(1.3rem,2vw,1.7rem)/1.35 'Bricolage Grotesque',sans-serif;
+  letter-spacing: -.018em;
+  text-wrap: pretty;
+}
+.buyer-introduction p:last-child { margin-bottom: 0; }
+.buyer-introduction .eyebrow { margin-top: 0; font-size: .8rem; }
+@media(max-width:800px) {
+  .buyer-introduction { grid-template-columns: minmax(0,1fr); gap: 1.3rem; }
+  .buyer-introduction blockquote { grid-area: auto; }
+  .buyer-introduction > p { margin-top: 0; }
+}
