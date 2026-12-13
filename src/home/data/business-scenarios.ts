@@ -3,8 +3,8 @@ export interface BusinessStep { name: string; title: string; signal: string; act
 export interface BusinessScenario { slug: string; audience: string; title: string; context: string; inputs: string[]; outcome: string; steps: BusinessStep[]; }
 export const businessScenarios: BusinessScenario[] = [
   {
-    slug: 'traction', audience: 'Founders with a working app', title: 'Grow your app with a team behind you.',
-    context: 'Traction brings customer research, outreach preparation and market evidence into your next growth move. Your AI Growth Manager coordinates the work. You lead.',
+    slug: 'traction', audience: 'Small teams with a working product', title: 'Find the next customer for a promising product.',
+    context: 'Traction’s AI Growth Manager helps small teams find potential customers, see why each might need their product and decide how to approach them.',
     inputs: ['Your app', 'Customer evidence', 'Your direction'],
     outcome: 'Grow revenue, protect profit and reclaim time.',
     steps: [

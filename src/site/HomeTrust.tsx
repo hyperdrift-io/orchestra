@@ -1,4 +1,4 @@
-import {ExperienceCarousel} from './ExperienceCarousel';
+import {TeamExperience} from './TeamExperience';
 import './styles/home-trust.css';
 
 export function HomeTrust() {
@@ -14,7 +14,7 @@ export function HomeTrust() {
         <a href="/work">See our work <span aria-hidden="true">→</span></a>
       </div>
     </div>
-    <ExperienceCarousel/>
+    <TeamExperience/>
     <p className="home-trust-insurance">Hyperdrift Limited holds technology professional indemnity and public and products liability cover with Hiscox.</p>
   </section>;
 }

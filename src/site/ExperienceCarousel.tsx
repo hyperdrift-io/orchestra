@@ -2,11 +2,7 @@
 import {useEffect, useId, useState, type CSSProperties} from 'react';
 import '@/../public/assets/carousel.css';
 
-const organisations = [
-  ['vodafonethree', 'VodafoneThree via Tecknuovo'],
-  ['hsbc', 'HSBC'], ['fis', 'FIS'], ['british-gas', 'British Gas'],
-  ['financial-times', 'Financial Times'], ['channel-4', 'Channel 4'],
-];
+import {organisations} from './organisations';
 
 export function ExperienceCarousel() {
   const id = useId();

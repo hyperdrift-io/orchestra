@@ -10,11 +10,13 @@ const languages=new Map(translatedPages.flatMap(([en,fr])=>{
   return [[en,alternates],[fr,alternates]];
 }));
 // A page's date moves when its content changes; the rest keep the 17 November apex launch.
-const changed:Record<string,string>={'/traction/partnership':'2026-12-09'};
+const changed:Record<string,string>={'/traction/partnership':'2026-12-09',
+ '/':'2026-12-13','/traction':'2026-12-13','/fr/traction':'2026-12-13',
+ '/traction/how-it-works':'2026-12-13','/fr/traction/how-it-works':'2026-12-13'};
 export default function sitemap():MetadataRoute.Sitemap{return [
  ...['/','/articles','/about','/work','/workflows','/os','/traction','/traction/how-it-works','/traction/partnership','/how-it-works?view=business','/contact','/privacy','/articles/ui-accessibility','/articles/traction-from-zero'].map(path=>({url:origin+path,lastModified:new Date(changed[path]??'2026-11-17'),...languages.get(path)})),
  // The French pages went live with their reviewed copy on 9 December 2026.
- ...translatedPages.map(([,fr])=>({url:origin+fr,lastModified:new Date('2026-12-09'),...languages.get(fr)})),
+ ...translatedPages.map(([,fr])=>({url:origin+fr,lastModified:new Date(changed[fr]??'2026-12-09'),...languages.get(fr)})),
  ...indexableTags().map(tag=>({url:tagUrl(tag.slug)})),
  // A series hub joins the sitemap with its first published part.
  ...(publishedArticles().some(article=>article.series==='grow-your-app')?[{url:origin+'/articles/grow-your-app'}]:[]),
