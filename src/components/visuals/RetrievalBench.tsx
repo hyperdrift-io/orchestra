@@ -35,8 +35,8 @@ const modes: readonly Mode[] = [
   {
     id: 'hybrid-filters', label: 'Hybrid + filters',
     scores: { pgvector: { mrr: 0.915, first: 34, ms: 0.9 }, pinecone: { mrr: 1, first: 41, ms: 367 }, weaviate: { mrr: 0.988, first: 40, ms: 0.5 }, chroma: { mrr: 1, first: 41, ms: 0.9 } },
-    title: 'Keyword search fixed the misses.',
-    text: 'Pinecone, with two indexes, and Chroma, with BM25 we wrote, ranked every answer first. Weaviate ranked 40 of 41 first in one native query. Postgres full-text ranking ignores how rare a word is.',
+    title: 'Hybrid search improved three stores.',
+    text: 'Pinecone, with two indexes, and Chroma, with BM25 we wrote, ranked every answer first. Weaviate ranked 40 of 41 first in one native query. On pgvector, adding Postgres full-text ranking lowered MRR from 0.947 to 0.915.',
   },
   {
     id: 'hybrid-open', label: 'Hybrid, no filters',

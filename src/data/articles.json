@@ -1484,7 +1484,7 @@
     "slug": "pinecone-weaviate-chroma-agent-retrieval",
     "title": "Which vector database should you use?",
     "seoTitle": "Which vector database should you use for an AI agent?",
-    "excerpt": "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Keyword search did the rest, and Weaviate now runs Hydra’s retrieval.",
+    "excerpt": "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra.",
     "shareLine": "Add filters before you pick a vector database. On our test they did more than the store.",
     "topic": "AI engineering",
     "example": "Vector databases for agent retrieval",
