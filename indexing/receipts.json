@@ -6,16 +6,16 @@
       "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
       "slug": "pinecone-weaviate-chroma-agent-retrieval",
       "content_sha256": "ba40bbbc0ebc17540eca21e8565fa6db83d830a4567846def8e864f14b579d87",
-      "template_sha256": "199127f605dedd111459886f777232baac1d3062ddb555d8ffc1b72781459387",
-      "manifest_sha256": "f78d485bd8b8f54203661679b1557a865ea816c2b840570b0ed231a9a7a27fd8",
+      "template_sha256": "e2cd1c58d49c521d57975bda897fb987d7a58169444ad01e427de089bbbed31a",
+      "manifest_sha256": "480fe4a5542bb6f5f59f94f44ae0c61b2a453129bd2ae5fc86c872d68c797bff",
       "case_sha256": "3814566a9e7091b8b8a78c23eecca3e584c5ee681fb704d1fc62f0e0e2234134",
-      "source_revision": "a80296cb349f47bdf1d695625a5c15996f8a3f9f",
-      "checked_at": "2026-12-14T00:45:27.215896+00:00",
+      "source_revision": "db5fa4d3c5a9201545822bf1a1d62100da289db4",
+      "checked_at": "2026-12-14T08:16:12.301182+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
           "status": "pass",
-          "evidence": "Rendered metadata, retrieval, assets and discovery checks have no observed blocker."
+          "evidence": "The candidate and public page returned HTTP 200 at the same canonical URL. Their rendered fingerprints match. The article, metadata and referenced files retain their reviewed hashes."
         },
         "semantic": {
           "status": "pass",
@@ -23,7 +23,7 @@
         },
         "visual": {
           "status": "pass",
-          "evidence": "Inspected all three supplied local images. The hero JPEG shows a gold sieve full of ivory cards, five matching boxes behind it and one mint-edged card clearly separated in the foreground. The artwork-only share PNG retains the whole sieve, the boxes and the selected card, with narrow dark side margins; no headline or label is clipped. The wide mesh strip centres a mint library, a gold magnifier inside a dense wireframe and a pale clock, with ample space on both sides. The magnifier is less distinct than the clock, but none of the symbols is cut off. The images illustrate filtering, retrieval and freshness; neither the boxes nor the icons encode benchmark results."
+          "evidence": "Inspected all three supplied local images. The hero JPEG shows a gold sieve full of ivory cards, five matching boxes behind it and one mint-edged card clearly separated in the foreground. The artwork-only share PNG retains the whole sieve, the boxes and the selected card, with narrow dark side margins; no headline or label is clipped. The wide mesh strip centres a mint library, a gold magnifier inside a dense wireframe and a pale clock, with ample space on both sides. The magnifier is less distinct than the clock, but none of the symbols is cut off. The images illustrate filtering, retrieval and freshness; neither the boxes nor the icons encode benchmark results. The 14 December layout review rechecked the served sharing image against its recorded hash and crop."
         },
         "sources": {
           "status": "pass",
@@ -119,6 +119,13 @@
         "released_at": "2026-12-14T00:52:26Z",
         "checked_at": "2026-12-14T00:55:12.556180+00:00",
         "report_sha256": "665aaf53327563e8dd7ca98d6e4aab88ed044f1cdc419d5aa30d874894af3d08"
+      },
+      "template_review": {
+        "previous_receipt_sha256": "7fd6a25127c2245b022bde4d7c84fa9ddf6d9ce492b31c899c02c2ac92ec5d0a",
+        "previous_source_revision": "a80296cb349f47bdf1d695625a5c15996f8a3f9f",
+        "previous_manifest_sha256": "f78d485bd8b8f54203661679b1557a865ea816c2b840570b0ed231a9a7a27fd8",
+        "evidence": "indexing/maintenance/article-contents-20261214/render-preservation.json",
+        "scope": "The desktop contents and OSS panel changed through CSS alone. The prior Archon review covers the unchanged article and sources. The recorded publication and live image evidence refer to the earlier release."
       }
     },
     {
@@ -126,16 +133,16 @@
       "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
       "slug": "open-agent-orchestration-upstream",
       "content_sha256": "42f5b92b895a49623ddc757e10b01e508d117a93b8b3c97c90d5142b5041fcd7",
-      "template_sha256": "199127f605dedd111459886f777232baac1d3062ddb555d8ffc1b72781459387",
-      "manifest_sha256": "6515c4b8b26ea5adab112cdf0e25ebac1d7f8d78a1b6dd4fffb48011d4ad6605",
+      "template_sha256": "e2cd1c58d49c521d57975bda897fb987d7a58169444ad01e427de089bbbed31a",
+      "manifest_sha256": "480fe4a5542bb6f5f59f94f44ae0c61b2a453129bd2ae5fc86c872d68c797bff",
       "case_sha256": "e8c8fd6ce4521db246b3e9e47e0059c21b90df4395419fcd4cbf0190a2735979",
-      "source_revision": "4594d42442845021ec1e38b3b4df1be287a2fa08",
-      "checked_at": "2026-12-14T00:47:11.710343+00:00",
+      "source_revision": "db5fa4d3c5a9201545822bf1a1d62100da289db4",
+      "checked_at": "2026-12-14T08:16:12.301264+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
           "status": "pass",
-          "evidence": "Rendered metadata, retrieval, assets and discovery checks have no observed blocker."
+          "evidence": "The candidate and public page returned HTTP 200 at the same canonical URL. Their rendered fingerprints match. The article, metadata and referenced files retain their reviewed hashes."
         },
         "semantic": {
           "status": "pass",
@@ -143,7 +150,7 @@
         },
         "visual": {
           "status": "pass",
-          "evidence": "Inspected all three supplied images with view_image. The hero JPEG shows a gold-edged cartridge projecting from the left dock towards a dark socket on the right. The outer housings run off the frame, but the four nodes on the mint path, cartridge tip and receiving opening are clear. The versioned share PNG preserves that composition between narrow dark side bars; there is no headline or other text to clip. The wide mesh header keeps all three connected symbols inside the frame with ample space on either side. The mint checklist and pale magnifier read clearly; the book is harder to distinguish inside the dense gold mesh. Its alt text supplies that detail. These are illustrations of portability and inspection, not evidence that a workflow transferred."
+          "evidence": "Inspected all three supplied images with view_image. The hero JPEG shows a gold-edged cartridge projecting from the left dock towards a dark socket on the right. The outer housings run off the frame, but the four nodes on the mint path, cartridge tip and receiving opening are clear. The versioned share PNG preserves that composition between narrow dark side bars; there is no headline or other text to clip. The wide mesh header keeps all three connected symbols inside the frame with ample space on either side. The mint checklist and pale magnifier read clearly; the book is harder to distinguish inside the dense gold mesh. Its alt text supplies that detail. These are illustrations of portability and inspection, not evidence that a workflow transferred. The 14 December layout review rechecked the served sharing image against its recorded hash and crop."
         },
         "sources": {
           "status": "pass",
@@ -234,6 +241,13 @@
         "released_at": "2026-12-14T00:52:26Z",
         "checked_at": "2026-12-14T00:55:12.558789+00:00",
         "report_sha256": "665aaf53327563e8dd7ca98d6e4aab88ed044f1cdc419d5aa30d874894af3d08"
+      },
+      "template_review": {
+        "previous_receipt_sha256": "e9800b400607d63103d6cad2882f7efa965c40a73f9d7713ae657192a36d6b65",
+        "previous_source_revision": "4594d42442845021ec1e38b3b4df1be287a2fa08",
+        "previous_manifest_sha256": "6515c4b8b26ea5adab112cdf0e25ebac1d7f8d78a1b6dd4fffb48011d4ad6605",
+        "evidence": "indexing/maintenance/article-contents-20261214/render-preservation.json",
+        "scope": "The desktop contents and OSS panel changed through CSS alone. The prior Archon review covers the unchanged article and sources. The recorded publication and live image evidence refer to the earlier release."
       }
     }
   ]
