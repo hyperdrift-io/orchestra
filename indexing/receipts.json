@@ -6,11 +6,11 @@
       "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
       "slug": "pinecone-weaviate-chroma-agent-retrieval",
       "content_sha256": "ba40bbbc0ebc17540eca21e8565fa6db83d830a4567846def8e864f14b579d87",
-      "template_sha256": "e2cd1c58d49c521d57975bda897fb987d7a58169444ad01e427de089bbbed31a",
-      "manifest_sha256": "480fe4a5542bb6f5f59f94f44ae0c61b2a453129bd2ae5fc86c872d68c797bff",
+      "template_sha256": "ce7d6681b68c7e415611c5dde51953cd2715c80d8a21bc5a6154601d480794ba",
+      "manifest_sha256": "627e46872d04f93e42ab4e5d83d61a2a4081fb83c24700142352eb340226e3a3",
       "case_sha256": "3814566a9e7091b8b8a78c23eecca3e584c5ee681fb704d1fc62f0e0e2234134",
-      "source_revision": "db5fa4d3c5a9201545822bf1a1d62100da289db4",
-      "checked_at": "2026-12-14T08:16:12.301182+00:00",
+      "source_revision": "0208b53110ec1c6761f71f7d918ee3e5dc13f652",
+      "checked_at": "2026-12-14T11:06:35.799824+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -121,11 +121,11 @@
         "report_sha256": "665aaf53327563e8dd7ca98d6e4aab88ed044f1cdc419d5aa30d874894af3d08"
       },
       "template_review": {
-        "previous_receipt_sha256": "7fd6a25127c2245b022bde4d7c84fa9ddf6d9ce492b31c899c02c2ac92ec5d0a",
-        "previous_source_revision": "a80296cb349f47bdf1d695625a5c15996f8a3f9f",
-        "previous_manifest_sha256": "f78d485bd8b8f54203661679b1557a865ea816c2b840570b0ed231a9a7a27fd8",
-        "evidence": "indexing/maintenance/article-contents-20261214/render-preservation.json",
-        "scope": "The desktop contents and OSS panel changed through CSS alone. The prior Archon review covers the unchanged article and sources. The recorded publication and live image evidence refer to the earlier release."
+        "previous_receipt_sha256": "ab3da1b15ed55ecb11d0cce71b5bc108cc36d338a53cad3886f823f8a8b664d6",
+        "previous_source_revision": "db5fa4d3c5a9201545822bf1a1d62100da289db4",
+        "previous_manifest_sha256": "480fe4a5542bb6f5f59f94f44ae0c61b2a453129bd2ae5fc86c872d68c797bff",
+        "evidence": "indexing/maintenance/public-seo-20261214/render-preservation.json",
+        "scope": "The contact and French metadata changes preserve the article, assets and public rendering. The earlier review remains the source of article approval."
       }
     },
     {
@@ -133,11 +133,11 @@
       "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
       "slug": "open-agent-orchestration-upstream",
       "content_sha256": "42f5b92b895a49623ddc757e10b01e508d117a93b8b3c97c90d5142b5041fcd7",
-      "template_sha256": "e2cd1c58d49c521d57975bda897fb987d7a58169444ad01e427de089bbbed31a",
-      "manifest_sha256": "480fe4a5542bb6f5f59f94f44ae0c61b2a453129bd2ae5fc86c872d68c797bff",
+      "template_sha256": "ce7d6681b68c7e415611c5dde51953cd2715c80d8a21bc5a6154601d480794ba",
+      "manifest_sha256": "627e46872d04f93e42ab4e5d83d61a2a4081fb83c24700142352eb340226e3a3",
       "case_sha256": "e8c8fd6ce4521db246b3e9e47e0059c21b90df4395419fcd4cbf0190a2735979",
-      "source_revision": "db5fa4d3c5a9201545822bf1a1d62100da289db4",
-      "checked_at": "2026-12-14T08:16:12.301264+00:00",
+      "source_revision": "0208b53110ec1c6761f71f7d918ee3e5dc13f652",
+      "checked_at": "2026-12-14T11:06:35.799824+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -243,11 +243,11 @@
         "report_sha256": "665aaf53327563e8dd7ca98d6e4aab88ed044f1cdc419d5aa30d874894af3d08"
       },
       "template_review": {
-        "previous_receipt_sha256": "e9800b400607d63103d6cad2882f7efa965c40a73f9d7713ae657192a36d6b65",
-        "previous_source_revision": "4594d42442845021ec1e38b3b4df1be287a2fa08",
-        "previous_manifest_sha256": "6515c4b8b26ea5adab112cdf0e25ebac1d7f8d78a1b6dd4fffb48011d4ad6605",
-        "evidence": "indexing/maintenance/article-contents-20261214/render-preservation.json",
-        "scope": "The desktop contents and OSS panel changed through CSS alone. The prior Archon review covers the unchanged article and sources. The recorded publication and live image evidence refer to the earlier release."
+        "previous_receipt_sha256": "5e293c47e64727bea6e7e3266c85c7d7d551a17e98d2851cefdd9d73dd3ab9cb",
+        "previous_source_revision": "db5fa4d3c5a9201545822bf1a1d62100da289db4",
+        "previous_manifest_sha256": "480fe4a5542bb6f5f59f94f44ae0c61b2a453129bd2ae5fc86c872d68c797bff",
+        "evidence": "indexing/maintenance/public-seo-20261214/render-preservation.json",
+        "scope": "The contact and French metadata changes preserve the article, assets and public rendering. The earlier review remains the source of article approval."
       }
     }
   ]
