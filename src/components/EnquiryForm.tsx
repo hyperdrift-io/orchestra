@@ -1,7 +1,7 @@
 'use client';
 
 import { enquiryCopy, type EnquiryLanguage } from '@/data/enquiry-copy';
-import { Suspense } from 'react';
+import { Suspense, useEffect, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { enquiryChoices } from '@/data/situations';
 import { articleBySlug } from '@/lib/article-catalogue';
@@ -32,13 +32,28 @@ function BoardContext({ language }: {language: EnquiryLanguage}) {
   return board ? <><input type="hidden" name="traction_board" value={board} /><p>{enquiryCopy[language].board}</p></> : null;
 }
 
+type ContactSituation = 'subscription' | 'partnership' | undefined;
+
+/** Read the URL without suspending or replacing the contact form. */
+function ContactSituationFromUrl({ onChange }: { onChange: (situation: ContactSituation) => void }) {
+  const situations = useSearchParams().getAll('situation');
+  const selected = situations.length === 1 ? situations[0] : undefined;
+  const situation = selected === 'subscription' || selected === 'partnership' ? selected : undefined;
+  useEffect(() => onChange(situation), [onChange, situation]);
+  return null;
+}
+
 /** Every door asks for the reason, a name and an email. The page supplies the article and situation as hidden context.
  *  `introduce` is the Traction door: the same fields and delivery, with the open field asking for the app.
  *  `quote` is the subscription's door: the request is the ask, so the open field is optional. */
-export function EnquiryForm({ language = 'en', articleSlug, situation, firstRead = false, introduce = false, quote = false, contact, paused = false }: { language?: EnquiryLanguage; articleSlug?: string; situation?: string; firstRead?: boolean; introduce?: boolean; quote?: boolean; contact?: ContactPrefill; paused?: boolean }) {
+export function EnquiryForm({ language = 'en', articleSlug, situation, firstRead = false, introduce: presetIntroduce = false, quote: presetQuote = false, contact, paused = false, situationFromUrl = false }: { language?: EnquiryLanguage; articleSlug?: string; situation?: string; firstRead?: boolean; introduce?: boolean; quote?: boolean; contact?: ContactPrefill; paused?: boolean; situationFromUrl?: boolean }) {
   const t = enquiryCopy[language];
   const { status, error, onFocus, onSubmit } = useEnquiry(language);
+  const [contactSituation, setContactSituation] = useState<ContactSituation>();
+  const introduce = presetIntroduce || contactSituation === 'partnership';
+  const quote = presetQuote || contactSituation === 'subscription';
   return <form onSubmit={onSubmit} onFocus={onFocus} aria-label={t.contact}>
+    {situationFromUrl && <Suspense fallback={null}><ContactSituationFromUrl onChange={setContactSituation} /></Suspense>}
     {paused && <p role="status">{t.paused}</p>}
     <fieldset disabled={paused || status === 'sending'} hidden={status === 'sent' || status === 'preview'}>
       {firstRead || introduce || quote || contact ? <><input type="hidden" name="situation" value={firstRead ? 'traction' : quote ? 'subscription' : 'partnership'} />{articleSlug && <input type="hidden" name="article" value={articleSlug} />}</> : <Suspense fallback={articleSlug ? <input type="hidden" name="article" value={articleSlug} /> : null}><ContextFields language={language} articleSlug={articleSlug} situation={situation} /></Suspense>}
