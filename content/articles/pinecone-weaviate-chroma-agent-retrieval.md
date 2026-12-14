@@ -42,7 +42,7 @@ Its native hybrid search needs Chroma Cloud. Local Chroma 1.5.9 told us “Searc
 
 {{visual:primary}}
 
-Filters did more than any database. With Sentinel’s filters, dense search scored the same on all four stores: MRR 0.947 with the same four misses. The unfiltered pgvector run on the same vectors scored 0.785. On Sentinel’s own four questions, adding filters took pgvector from 0.375 to 1.00. No stale snapshot ranked first in the filtered runs. Before, the open-votes question found no open vote in its top ten, and the incidents question led with a hack from early September.
+Filters did more than any database. With Sentinel’s filters, dense search scored the same on all four stores: MRR 0.947 with the same four misses. The unfiltered pgvector run on the same vectors scored 0.785. On Sentinel’s own four questions, adding filters to 1024-dimensional pgvector took MRR from 0.375 to 1.00. No stale snapshot ranked first in the filtered runs. Before, the open-votes question found no open vote in its top ten, and the incidents question led with a hack from early September.
 
 Freshness turned out to be a window, not a score. With a two-day window for pools, yesterday’s snapshot still beat today’s on some questions. A one-day window fixed it.
 
