@@ -14,7 +14,7 @@ We wrote 41 questions and labelled the right answers. Four are the questions Sen
 
 We measured mean reciprocal rank (MRR). An answer in first place earns 1, second place earns ½ and third earns ⅓. The score averages those values across the questions.
 
-Hydra’s original pgvector setup scored 0.811 with 2048-dimensional Jina v4 embeddings and exact search. For the comparison we shortened the same vectors to 1024 dimensions. Unfiltered pgvector with an HNSW index then scored 0.785. We used that as the reference for the four stores. We ran dense and hybrid search with filters on each store, and hybrid search without filters on all four. The filters covered kind, protocol, governance status and age. A pool snapshot had to be less than a day old, an incident less than 14 days and a governance item less than 30.
+Hydra’s original pgvector setup scored 0.811 with 2048-dimensional Jina v4 embeddings and exact search. For the comparison we shortened the same vectors to 1024 dimensions. Unfiltered pgvector with an HNSW index then scored 0.785. We used that as the reference for the four stores. We ran dense and hybrid search with filters on each store, and hybrid search without filters on all four. The filters covered kind, protocol, governance status and age. Pool snapshots had a one-day window and governance items a 30-day window. Sentinel’s recent-incident question used 14 days. The six questions about exploit techniques used 120.
 
 ## pgvector
 
@@ -46,7 +46,7 @@ Filters did more than any database. With Sentinel’s filters, dense search scor
 
 Freshness turned out to be a window, not a score. With a two-day window for pools, yesterday’s snapshot still beat today’s on some questions. A one-day window fixed it.
 
-Adding keyword search improved the filtered results on three stores. Four questions had a labelled answer in second or third place: the `isLiquidatable` function and three questions describing exploits by technique. For incident questions, any in-window incident for the protocol counted. The score does not establish that the result identified the precise exploit described. BM25 gives weight to rare words, so the identifier and the shared vocabulary lifted the right answer to the top. Pinecone and our BM25 on Chroma reached 1.00. Weaviate reached 0.988: 40 of 41 answers first, the other second, behind a neighbouring chunk of the same Compound documentation page.
+Adding keyword search improved the filtered results on three stores. Four questions had a labelled answer in second or third place: the `isLiquidatable` function and three questions describing exploits by technique. For one technique question with a single labelled incident, that incident moved from second on filtered dense search to first on Weaviate’s filtered hybrid search. BM25 gives weight to rare words, so the identifier and the shared vocabulary lifted the right answer to the top. Pinecone and our BM25 on Chroma reached 1.00. Weaviate reached 0.988: 40 of 41 answers first, the other second, behind a neighbouring chunk of the same Compound documentation page.
 
 On pgvector, hybrid search without filters scored below dense search without filters. Keyword matches on “USDC” or “Aave” pulled in the wrong pool and old votes, and pgvector scored 0.581 with unfiltered hybrid search and 0.785 with unfiltered dense search on the same vectors. With filters, adding Postgres full-text ranking (`ts_rank_cd`) lowered pgvector’s score from 0.947 to 0.915. We didn’t isolate the cause.
 
