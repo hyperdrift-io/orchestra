@@ -1,4 +1,612 @@
 {
   "schema_version": 1,
-  "receipts": []
+  "receipts": [
+    {
+      "schema_version": 1,
+      "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
+      "slug": "pinecone-weaviate-chroma-agent-retrieval",
+      "content_sha256": "ba40bbbc0ebc17540eca21e8565fa6db83d830a4567846def8e864f14b579d87",
+      "template_sha256": "199127f605dedd111459886f777232baac1d3062ddb555d8ffc1b72781459387",
+      "manifest_sha256": "f78d485bd8b8f54203661679b1557a865ea816c2b840570b0ed231a9a7a27fd8",
+      "case_sha256": "3814566a9e7091b8b8a78c23eecca3e584c5ee681fb704d1fc62f0e0e2234134",
+      "source_revision": "a80296cb349f47bdf1d695625a5c15996f8a3f9f",
+      "checked_at": "2026-12-14T00:45:27.215896+00:00",
+      "verdict": "ready",
+      "checks": {
+        "technical": {
+          "status": "pass",
+          "evidence": "Rendered metadata, retrieval, assets and discovery checks have no observed blocker."
+        },
+        "semantic": {
+          "status": "pass",
+          "evidence": "The article answers the migration question: test filters on the current store first, add keyword search for the remaining misses, then choose a store for operating reasons. The opening names Sentinel, explains why a stale Aave snapshot matters and gives Hydra’s choice. The closing gives readers a test they can run, including a latest-by-pool-ID control. OpenSearch, MongoDB, Qdrant and Milvus are clearly separated from the four measured stores. The 14 December preview contains all 37 normalised source prose blocks; its SEO title, description, Yann VR byline and Article metadata agree with the candidate. This establishes preview consistency, not a production release."
+        },
+        "visual": {
+          "status": "pass",
+          "evidence": "Inspected all three supplied local images. The hero JPEG shows a gold sieve full of ivory cards, five matching boxes behind it and one mint-edged card clearly separated in the foreground. The artwork-only share PNG retains the whole sieve, the boxes and the selected card, with narrow dark side margins; no headline or label is clipped. The wide mesh strip centres a mint library, a gold magnifier inside a dense wireframe and a pale clock, with ample space on both sides. The magnifier is less distinct than the clock, but none of the symbols is cut off. The images illustrate filtering, retrieval and freshness; neither the boxes nor the icons encode benchmark results."
+        },
+        "sources": {
+          "status": "pass",
+          "evidence": "The direction is supported by documented first-party measurements, not independent replication. At Hydra commit 527fb7e, filtering the same 1024-dimensional pgvector configuration raised MRR from 0.785 to 0.947; 0.811 was the older 2048-dimensional exact-search result. All four filtered dense runs reached 0.947. Filtered hybrid scored 1.000 on Pinecone and on Chroma with Hydra’s own BM25, 0.988 on Weaviate and 0.915 with PostgreSQL full-text ranking. The separate 1 December record supports the 1.6-second Sentinel step and the explicit unknown for Lido, not a better Analyst decision. [Weaviate’s hybrid guide](https://docs.weaviate.io/weaviate/search/hybrid) supports the one-query rationale; its [embedded guide](https://docs.weaviate.io/deploy/installation-guides/embedded) qualifies the deployment choice. The supplied 14 December excerpts support the announced [Chroma cutoffs](https://www.trychroma.com/cloud-wind-down) and [Pinecone Local retirement](https://docs.pinecone.io/guides/production/mock-the-api), not a live service test. Beyond the vendor citations, [BEIR](https://arxiv.org/abs/2104.08663) found BM25 a robust baseline across 18 datasets. That supports testing lexical retrieval on the reader’s workload, not transferring Hydra’s store rankings to it."
+        },
+        "discovery": {
+          "status": "pass",
+          "evidence": "The English preview has one self-canonical URL, linked from Articles and the agents tag and present in the sitemap, RSS, JSON Feed and llms.txt. The preview permits Googlebot, Bingbot and OAI-SearchBot. No duplicate canonical entry was reported. The Lakebase read-next is adjacent database reading, not another measured answer to Sentinel’s retrieval question. The editorial record identifies legacy drafts, not a verified competing public URL. Organic demand remains a hypothesis; Search Console was not queried. Submission, crawl, indexing, citation, visits and qualified enquiries are not established by this preview."
+        }
+      },
+      "brief": {
+        "reader_question": "When our agent returns yesterday’s facts or misses an exact identifier, should we change its filters, add keyword search or switch databases? Founder feedback prompted the broader comparison; organic search demand is a hypothesis.",
+        "contribution": "Yann VR’s answer is to test filters before switching stores. On 41 team-labelled questions over 365 chunks, filtering the same 1024-dimensional pgvector search raised mean reciprocal rank from 0.785 to 0.947. Filtered dense search scored 0.947 on all four stores. With filters, hybrid search reached 1.000 on Pinecone and on Chroma with the team’s own BM25, 0.988 on Weaviate and 0.915 on pgvector with Postgres full-text ranking. Hydra chose Weaviate for one native filtered hybrid query and local development, not for the highest score. These are documented first-party measurements, not independent replication. OpenSearch, MongoDB, Qdrant and Milvus are documented alternatives, not benchmark entrants.",
+        "discovery_routes": "The English canonical destination is https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval. The preview links to it from Articles and the agents tag and lists it in the sitemap, RSS, JSON Feed and llms.txt. Questions about stale agent results or Pinecone versus Weaviate versus Chroma are plausible search and answer-engine routes. Personal or company LinkedIn posts are possible only with separate approval.",
+        "growth_contribution": "Hypothesis: teams can use the test to decide whether a migration is worth the work. The commercial signal would be a confirmed enquiry from a team bringing its current store, real questions and a retrieval problem Hyperdrift can help solve. No enquiry or customer outcome has been measured.",
+        "next_step": "Label the right answers to 30–40 questions your agent actually asks. For exact lookups, try fetching the latest eligible row by ID as a control. Test kind, protocol, status and freshness filters on your current store, then add keyword search and inspect which answers move. If misses remain, bring those questions and the store to “Discuss your agent retrieval”.",
+        "owner": "Yann VR owns the article and its recommendation. The HD indexer owns preview and post-release discovery checks. The Hyperdrift publisher owns the authorised release and its receipt; Hyperdrift’s Growth Manager owns enquiry qualification and the growth assessment.",
+        "follow_up": "The 14 December preview returned 200 at the self-canonical URL. All 37 normalised source prose blocks were present; the rendered title, description and author metadata preserve the article’s question, result and byline. The share crop keeps the sieve and selected card visible; it and the mesh illustration are editorial art, not evidence. After authorised release, independently compare production with this candidate. Record submission, crawl, indexing and search impressions separately; check citations, referred visits and human-qualified enquiries on their own evidence. Search Console was not queried. Preview eligibility establishes none of those outcomes."
+      },
+      "findings": [
+        "Keep the recommendation; narrow its explanation. Replace “semantic similarity can’t tell them apart” with “similarity alone did not reliably rank today’s snapshot first.” For inc-3, the same 120-day filter produced rank two under dense search and rank one under hybrid. Report that movement without saying shared vocabulary caused it: no term attribution or lexical-only control is shown.",
+        "Use the SEO title’s “for an AI agent” in the first heading so the question retains its scope outside the page. Replace “Chroma is the quickest start” with what was actually observed: local Chroma loaded this corpus in 0.1 seconds. Load time is not setup time.",
+        "Describe Weaviate’s one second-place answer as too small a difference to drive Hydra’s choice, not evidence of statistical equivalence. Keep the 0.5 ms local and 367 ms London-to-us-east-1 medians beside their deployment conditions. Label the chart’s scores as Hydra measurements and the vendor links as implementation guides.",
+        "For requests for all open votes, report recall at the number of passages handed to the Analyst alongside first-relevant rank. For exact lookups, retain the latest-eligible-row control: a freshness window can admit more than one row. For keyword misses, try a lexical-only baseline before attributing gains to fusion.",
+        "In the Pinecone section, name the two-index workflow as the implementation tested rather than implying it is the current default; distinguish the untested paths in the [current hybrid guide](https://docs.pinecone.io/guides/search/hybrid-search). Keep Chroma’s dates as announced cutoffs, not observed availability.",
+        "After authorised release, compare production with this preview and check whether a legacy public copy actually exists before proposing consolidation. Track human-qualified enquiries from teams bringing a retrieval workload separately from search visibility. This receipt grants no release authority.",
+        "Narrow two claims. “Semantic similarity can’t tell them apart” should say it did not reliably put the current snapshot first. “Shared vocabulary lifted the right answer” should say the answer moved up after fusion; no lexical-only run or term-contribution analysis establishes why. A freshness window also does not guarantee the latest row when two snapshots are eligible. Keep the proposed latest-by-pool-ID control.",
+        "Keep the 0.5 ms local Weaviate and 367 ms London-to-us-east-1 Pinecone medians attached to their deployments. The latter includes two indexes and hosted sparse inference. Neither engine speed nor statistical equivalence follows; one second-place result was simply too small a difference to drive Hydra’s decision.",
+        "For scale testing, vary filter selectivity as well as corpus size and compare approximate results with exact retrieval. Keep OpenSearch, MongoDB, Qdrant and Milvus in the untested shortlist, not the score chart. Keep Sentinel’s freshness score distinct from confidence that a fact is correct.",
+        "The 14 December preview contains all 37 normalised source prose blocks. Its description attributes the result to the team, and the supplied chart description distinguishes the two pgvector baselines and credits Hydra’s Chroma BM25. The inspected share crop retains the sieve and selected card; it, the hero and the mesh are illustrations, not evidence. This review makes no production or indexing claim."
+      ],
+      "source_review": {
+        "status": "reviewed",
+        "direction": "supported",
+        "evidence": [
+          "Keep the recommendation: test eligibility filters on the current store before migrating. In Hydra’s 30 November 2026 run (commit `527fb7e`), filtering the same 1024-dimensional pgvector search raised MRR from 0.785 to 0.947; all four filtered dense runs reached 0.947. The 0.811 result used 2048 dimensions and exact search, so it is historical context, not the filter control. These are documented first-party measurements on 41 team-labelled questions and 365 chunks, not independent replication.",
+          "The hybrid results support an operating choice, not a database leaderboard: Pinecone 1.000, Chroma with Hydra’s in-process BM25 1.000, Weaviate 0.988, and pgvector with PostgreSQL full-text ranking 0.915. The query record for `inc-3` confirms that its single labelled incident moved from second to first on Weaviate with the same 120-day filter. It establishes the rank change, not which term caused it.",
+          "Weaviate’s guide shows BM25F and vector results fused in a hybrid query and includes a filter in that call. Its deployment guide marks embedded mode experimental. These support Hydra’s local-development rationale; the team’s run record, not the vendor, supports the claim that Sentinel used it. [Hybrid query and filter examples](https://docs.weaviate.io/weaviate/search/hybrid) · [Embedded deployment](https://docs.weaviate.io/deploy/installation-guides/embedded)",
+          "The separate 1 December Sentinel run documents two current pool snapshots, an open vote aged 54 hours, an explicit unknown for untracked Lido, and 1.6 seconds including embedding. It tested the evidence handed to the Analyst, not the Analyst’s judgement or a portfolio outcome."
+        ],
+        "citation_notes": [
+          "Beside the chart, cite the dated Hydra run for the scores and label vendor links “How each search works.” Beside MRR: “This measures how early the first relevant result appears. For a request for all open votes, also report recall at the number of passages the Analyst receives.” [ir-measures: reciprocal rank](https://ir-measur.es/en/latest/measures.html#rr)",
+          "In the Pinecone section, replace “standard indexes” with “the legacy vector-index API we tested.” The current guide recommends the Documents API for new text workloads and distinguishes filtering then ranking from fusing two rankings. The local emulator reached end of life on 7 October 2026; a local request mock remains, but cannot test actual retrieval. [Hybrid search overview](https://docs.pinecone.io/guides/search/hybrid-search) · [Testing guide](https://docs.pinecone.io/guides/production/mock-the-api)",
+          "Beside Chroma’s local error, distinguish the team’s observation on 1.5.9 from the documented Cloud Search API. Keep the dates as announcements: on 23 October Chroma scheduled writes to end on 7 December 2026 and reads on 22 December; open-source ChromaDB continues. The notice is not an availability test. [Chroma Search API](https://docs.trychroma.com/cloud/search-api/overview) · [Wind-down timeline](https://www.trychroma.com/cloud-wind-down)",
+          "Beside `ts_rank_cd`: “PostgreSQL’s built-in ranking functions do not use corpus-wide statistics. We tested this ranker and fusion configuration, not every Postgres hybrid option.” Keep “We didn’t isolate the cause.” [PostgreSQL 19, ranking search results](https://www.postgresql.org/docs/19/textsearch-controls.html#TEXTSEARCH-RANKING)",
+          "Further reading for “How should you choose?”, not evidence for Hydra’s scores: Thakur et al. tested ten retrieval systems across 18 datasets and found BM25 a robust baseline. That is a reason to try lexical-only retrieval alongside dense and hybrid, not to expect the same ordering on DeFi questions. [BEIR, authors’ HTML abstract, revised 21 October 2021](https://arxiv.org/abs/2104.08663)"
+        ],
+        "findings": [
+          "Narrow two claims. “Semantic similarity can’t tell them apart” should say it did not reliably put the current snapshot first. “Shared vocabulary lifted the right answer” should say the answer moved up after fusion; no lexical-only run or term-contribution analysis establishes why. A freshness window also does not guarantee the latest row when two snapshots are eligible. Keep the proposed latest-by-pool-ID control.",
+          "Keep the 0.5 ms local Weaviate and 367 ms London-to-us-east-1 Pinecone medians attached to their deployments. The latter includes two indexes and hosted sparse inference. Neither engine speed nor statistical equivalence follows; one second-place result was simply too small a difference to drive Hydra’s decision.",
+          "For scale testing, vary filter selectivity as well as corpus size and compare approximate results with exact retrieval. Keep OpenSearch, MongoDB, Qdrant and Milvus in the untested shortlist, not the score chart. Keep Sentinel’s freshness score distinct from confidence that a fact is correct.",
+          "The 14 December preview contains all 37 normalised source prose blocks. Its description attributes the result to the team, and the supplied chart description distinguishes the two pgvector baselines and credits Hydra’s Chroma BM25. The inspected share crop retains the sieve and selected card; it, the hero and the mesh are illustrations, not evidence. This review makes no production or indexing claim."
+        ]
+      },
+      "images": [
+        {
+          "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975",
+          "sha256": "dfe662a5aed9c93580ffca5a978c54e6cf5d1f9a36d4c6fb9796d620af104a9c"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/mesh/pinecone-weaviate-chroma-agent-retrieval.svg",
+          "sha256": "1c80fb94ff6b28c23e4025a281fcde65118178eb49fc025257508c5275ef4407",
+          "rendered_from_sha256": "f2f5f623f45da65b6ca5064cd610f4ece3e9da41ec0afb9b657ec5a46dd37d80"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/vector-databases/filters-sieve-v1.jpg",
+          "sha256": "760dff6550ec3131fe7f8907182137bab9408a7b399e0cb4e26f2c2849f4f8b8"
+        }
+      ],
+      "live": {
+        "state": "checked",
+        "status": 200,
+        "final_url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
+        "fingerprint_sha256": "702aa0a0726bb17a41376d9e529b6fd54cbef90769417ffda1f0215e17a289c0",
+        "body_sha256": "1af5529aaeda480b49de2a1c723b7d8b640ba2fff4a943436d6ed8b25c54efcb",
+        "checked_at": "2026-12-14T00:40:46.995360+00:00",
+        "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
+        "redirects": [],
+        "canonical": [
+          "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval"
+        ],
+        "title": [
+          "Which vector database should you use for an AI agent? — Hyperdrift"
+        ],
+        "description": [
+          "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
+        ],
+        "headings": [
+          "Which vector database should you use?"
+        ],
+        "language": "en",
+        "alternates": [],
+        "metadata": {
+          "": [
+            ""
+          ],
+          "viewport": [
+            "width=device-width, initial-scale=1"
+          ],
+          "description": [
+            "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
+          ],
+          "og:title": [
+            "Which vector database should you use?"
+          ],
+          "og:description": [
+            "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
+          ],
+          "og:url": [
+            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval"
+          ],
+          "og:site_name": [
+            "Hyperdrift"
+          ],
+          "og:locale": [
+            "en_GB"
+          ],
+          "og:image": [
+            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
+          ],
+          "og:image:secure_url": [
+            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
+          ],
+          "og:image:width": [
+            "1200"
+          ],
+          "og:image:height": [
+            "630"
+          ],
+          "og:image:type": [
+            "image/png"
+          ],
+          "og:image:alt": [
+            "Which vector database should you use?. A gold sieve holds a stack of ivory cards above a row of identical boxes; one mint-edged card has passed through."
+          ],
+          "og:type": [
+            "article"
+          ],
+          "article:published_time": [
+            "2026-12-14T00:00:00Z"
+          ],
+          "article:author": [
+            "Yann VR"
+          ],
+          "twitter:card": [
+            "summary_large_image"
+          ],
+          "twitter:title": [
+            "Which vector database should you use?"
+          ],
+          "twitter:description": [
+            "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
+          ],
+          "twitter:image": [
+            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
+          ],
+          "twitter:image:secure_url": [
+            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
+          ],
+          "twitter:image:width": [
+            "1200"
+          ],
+          "twitter:image:height": [
+            "630"
+          ],
+          "twitter:image:type": [
+            "image/png"
+          ],
+          "twitter:image:alt": [
+            "Which vector database should you use?. A gold sieve holds a stack of ivory cards above a row of identical boxes; one mint-edged card has passed through."
+          ]
+        },
+        "robots": [
+          ""
+        ],
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Organization",
+                "@id": "https://hyperdrift.io/#organization",
+                "name": "Hyperdrift",
+                "url": "https://hyperdrift.io",
+                "logo": "https://hyperdrift.io/assets/hyperdrift-logo.svg",
+                "founder": {
+                  "@type": "Person",
+                  "name": "Yann Vallery-Radot",
+                  "sameAs": "https://www.linkedin.com/in/yannvr/"
+                },
+                "sameAs": [
+                  "https://github.com/hyperdrift-io"
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://hyperdrift.io/#website",
+                "name": "Hyperdrift",
+                "url": "https://hyperdrift.io",
+                "publisher": {
+                  "@id": "https://hyperdrift.io/#organization"
+                },
+                "inLanguage": [
+                  "en-GB",
+                  "fr-FR"
+                ]
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "headline": "Which vector database should you use?",
+                "description": "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra.",
+                "author": {
+                  "@type": "Person",
+                  "name": "Yann VR",
+                  "url": "https://hyperdrift.io"
+                },
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "Hyperdrift",
+                  "url": "https://hyperdrift.io"
+                },
+                "mainEntityOfPage": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
+                "keywords": "AI agents, Databases",
+                "image": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975",
+                "datePublished": "2026-12-14T00:00:00Z",
+                "isPartOf": {
+                  "@type": "CreativeWorkSeries",
+                  "name": "The AI-native organisation"
+                }
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Articles",
+                    "item": "https://hyperdrift.io/articles"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Which vector database should you use?",
+                    "item": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "article_text_sha256": "b79275235bc60f85c9d671d941bbc63aeefda19d1fde9a38b2238956c1f94fc9",
+        "source_match": {
+          "state": "consistent",
+          "meaning": "Normalised source prose presence only; exact content acceptance requires review",
+          "blocks": 37,
+          "unmatched_blocks": 0,
+          "unmatched_examples": []
+        },
+        "article_text_characters": 15665,
+        "findings": [],
+        "mode": "preview",
+        "robots_allowed": {
+          "Googlebot": true,
+          "Bingbot": true,
+          "OAI-SearchBot": true
+        },
+        "images": [
+          {
+            "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975",
+            "sha256": "dfe662a5aed9c93580ffca5a978c54e6cf5d1f9a36d4c6fb9796d620af104a9c"
+          }
+        ]
+      },
+      "release": "not_authorised_by_review",
+      "archon_run": "2809086a-a9ce-4a5c-a8b7-02bc35eec948"
+    },
+    {
+      "schema_version": 1,
+      "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
+      "slug": "open-agent-orchestration-upstream",
+      "content_sha256": "42f5b92b895a49623ddc757e10b01e508d117a93b8b3c97c90d5142b5041fcd7",
+      "template_sha256": "199127f605dedd111459886f777232baac1d3062ddb555d8ffc1b72781459387",
+      "manifest_sha256": "6515c4b8b26ea5adab112cdf0e25ebac1d7f8d78a1b6dd4fffb48011d4ad6605",
+      "case_sha256": "e8c8fd6ce4521db246b3e9e47e0059c21b90df4395419fcd4cbf0190a2735979",
+      "source_revision": "4594d42442845021ec1e38b3b4df1be287a2fa08",
+      "checked_at": "2026-12-14T00:47:11.710343+00:00",
+      "verdict": "ready",
+      "checks": {
+        "technical": {
+          "status": "pass",
+          "evidence": "Rendered metadata, retrieval, assets and discovery checks have no observed blocker."
+        },
+        "semantic": {
+          "status": "pass",
+          "evidence": "The candidate answers the ownership question with a test a small team can repeat: compare the model requested in YAML with the model named in the run record, then try to identify that step’s calls in a second tool. The Opus/Haiku discrepancy shows why both records matter. “We have yet to trace a recorded step all the way” keeps the proposed test separate from what Hyperdrift demonstrated. The 14 December preview contained all 14 normalised candidate blocks, including that limit and the Codex cost exclusion. Its H1, search title, description and Yann VR author metadata agree with the brief. This is a preview judgement, not a claim of byte-identical production content."
+        },
+        "visual": {
+          "status": "pass",
+          "evidence": "Inspected all three supplied images with view_image. The hero JPEG shows a gold-edged cartridge projecting from the left dock towards a dark socket on the right. The outer housings run off the frame, but the four nodes on the mint path, cartridge tip and receiving opening are clear. The versioned share PNG preserves that composition between narrow dark side bars; there is no headline or other text to clip. The wide mesh header keeps all three connected symbols inside the frame with ample space on either side. The mint checklist and pale magnifier read clearly; the book is harder to distinguish inside the dense gold mesh. Its alt text supplies that detail. These are illustrations of portability and inspection, not evidence that a workflow transferred."
+        },
+        "sources": {
+          "status": "pass",
+          "evidence": "The supplied 14 December investigation supports the article’s direction. [OpenTelemetry #556](https://github.com/open-telemetry/semantic-conventions-genai/pull/556) clarified optional same-process conversation-ID propagation, not runtime behaviour; the commit comparison and [v0.1.0 release](https://github.com/open-telemetry/semantic-conventions-genai/releases/tag/v0.1.0) establish inclusion. [knapg’s #764](https://github.com/open-telemetry/semantic-conventions-genai/pull/764) cited it and merged on 9 December for inference metrics, not inference spans. The [offer on #717](https://github.com/open-telemetry/semantic-conventions-genai/issues/717#issuecomment-7127234060), open [mock PR #518](https://github.com/open-telemetry/semantic-conventions-conformance/pull/518) and open [provider-pages PR #807](https://github.com/open-telemetry/semantic-conventions-genai/pull/807) support the sequence and distinguish the contributors. The SDK result and 198 passing tests were author-reported against a mock. [Archon #6437](https://github.com/coleam00/Archon/pull/6437) and [v0.18.0](https://github.com/coleam00/Archon/releases/tag/v0.18.0) support median reporting: the three test scores gave a mean of 520 minutes and a median of 120, not observed editorial turnaround. Separately, Hyperdrift’s Change 1 receipt reconciles three plus two drafts, 297 + 146 seconds and $0.99 + $0.53 reported, excluding Codex. That documents one change and what its record said about Haiku; it is neither independent replication of provider routing nor a ten-change cost estimate."
+        },
+        "discovery": {
+          "status": "pass",
+          "evidence": "Keep this self-canonical URL for the ownership test. Its inline link and read-next entry defer the narrower propagation question to the [conversation-ID article](https://hyperdrift.io/articles/opentelemetry-genai-conversation-id); the evidence gives no reason to consolidate them. The article index and agents and operations tag pages link in. The canonical URL occurs in the sitemap, XML feed, JSON feed and llms.txt with no duplicate URL reported. The preview permits Googlebot, Bingbot and OAI-SearchBot. These are routes to the answer, not evidence of indexing, citation or demand. “Discuss your agent orchestration” gives a team that finds a missing record a relevant next step; qualified enquiries remain unmeasured."
+        }
+      },
+      "brief": {
+        "reader_question": "How can our engineering team change the model for one workflow step, check which model actually ran, and inspect its calls outside the provider? Small teams already running agents are the intended readers. Demand is a hypothesis: no query, citation or enquiry measurements were supplied for this URL.",
+        "contribution": "Keep Yann VR’s position, written as Hyperdrift’s “we”: teams should own their workflow, run record and telemetry, and decide where each goes. The strongest example is the classification step: the workflow requested Opus; Archon’s record showed Haiku served it. Hyperdrift documented two runs, five drafts and 443 seconds for this change, with $1.52 reported excluding Codex. That is a first-party observation, not independent replication or a typical cost. OpenTelemetry #556, released in v0.1.0, describes optional in-process conversation-ID propagation; knapg’s merged #764 cites that work. Hyperdrift’s Vertex mock test #518 remained open on 14 December. Archon #6437 shipped median score reporting in v0.18.0; the two-hour median came from test inputs. Hyperdrift has not yet linked one recorded step to its calls in a second tool. Keep the [orchestration article](https://hyperdrift.io/articles/open-agent-orchestration-upstream) as the canonical home for the ownership question.",
+        "discovery_routes": "The article index and the agents and operations tag pages link in. The URL also appears in the sitemap, XML and JSON feeds, and llms.txt. The article links out to the [conversation-ID article](https://hyperdrift.io/articles/opentelemetry-genai-conversation-id) for the narrower tracing question. Search and answer-engine questions about checking which model ran or reading an agent run outside its provider are routes to test. Upstream PRs are relevant community evidence, not demonstrated referrals to the article. Hold LinkedIn profile and Page posts for Yann’s approval of each post.",
+        "growth_contribution": "Hypothesis: a team that finds a missing record or trace link may bring that specific workflow to Hyperdrift for review. A confirmed enquiry that a person qualifies for fit would support that hypothesis. A readable preview, crawler access or a CTA click does not establish ranking, citation or customer value.",
+        "next_step": "Pick one completed change. Compare a step in its workflow with the run record. If your instrumentation exports traces through OTLP, open the trace in a second tool. Use the conversation ID to find candidate calls; tie a call to the step only through a parent–child span relationship or an explicit step reference. If neither exists, note where the trail stops. Bring that example to “Discuss your agent orchestration” if a review would help.",
+        "owner": "Yann VR owns the wording and position and approves distribution. The publisher owns release authority; hd-indexer owns discovery checks and follow-up; the site growth manager judges qualified enquiries. This review authorises no release, submission or messaging.",
+        "follow_up": "The 14 December preview returned 200 at the self-canonical URL and contained all 14 normalised source blocks. Its heading, description and author metadata fit the candidate. The mesh header is illustrative; the 1200 × 630 share card preserves the hero’s cartridge and receiving dock without clipping any text. Neither image demonstrates portability. After authorised release, independently check the deployed body, metadata and versioned card. Record submission, crawl and index status separately; Search Console was not requested. Check actual queries, sampled answer citations, referred visits and human-qualified enquiries rather than treating unknowns as zero. For the ten-change trial, retain this article as observation one and compare time, tokens, reported cost, releases without verified review and corrections after approval once the remaining changes are observed."
+      },
+      "findings": [
+        "Keep the direction: inspectability is the supported benefit. Readable YAML does not demonstrate execution by another engine, and [OTLP](https://opentelemetry.io/docs/specs/otlp/) transports telemetry rather than defining workflows or supplying a missing step identifier.",
+        "In the final test, replace “parent–child span link” with “Match the recorded step to its span, then follow its child spans, or look for an explicit reference to the step.” A conversation ID narrows the search; a parent relationship is distinct from a Span Link. [OpenTelemetry traces](https://opentelemetry.io/docs/concepts/signals/traces/) supports that distinction. [Google’s Dapper study](https://research.google/pubs/dapper-a-large-scale-distributed-systems-tracing-infrastructure/) also explains why sampling and instrumentation coverage matter: an absent span is not proof that no call occurred.",
+        "Narrow “the mock’s Vertex responses” to “the mock’s ordinary, non-streaming Vertex text response,” the case actually tested. Link the Archon release beside “From version 0.18.0.” If retaining the discussion of the next review, use the median to describe the middle observation, not to forecast duration or total cost. [NIST, Measures of Location](https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm)",
+        "After authorised release, verify the deployed correction and versioned share card separately. Search Console was not requested. Record actual crawl, indexing, citations, referred visits and human-qualified enquiries separately; none follows from preview readiness. This review grants no release or distribution authority.",
+        "No change of direction is needed. The useful ownership test is whether the team can inspect what actually ran. Readable YAML does not establish that another engine can execute it unchanged. Keep the article’s explicit limit: Hyperdrift has not yet followed one recorded step to its model and tool calls in a second system.",
+        "The supplied 14 December preview returned 200 and contained all 14 normalised candidate prose blocks, including the cost exclusion and the missing-trace qualification. Its heading and metadata frame ownership as the goal. The mesh and cartridge illustrations are not portability evidence. This comparison is to the observed preview, not a post-release verification.",
+        "Unopened alternate endpoint: the [GitHub comment API](https://api.github.com/repos/open-telemetry/semantic-conventions-genai/issues/comments/7127234060) was inaccessible through the retrieval tool. The same comment was readable in the issue’s HTML discussion; the API response was not used."
+      ],
+      "source_review": {
+        "status": "reviewed",
+        "direction": "supported",
+        "evidence": [
+          "Keep the requested-versus-served model example. Archon documents repository-readable YAML workflows and an audit trail. Hyperdrift’s supplied Change 1 receipt records a specific difference the YAML could not show: the classification step requested Opus, but the run record identified Haiku. That is a documented first-party observation, not independent verification of provider routing. [Archon README](https://github.com/coleam00/Archon)",
+          "The two-run figures reconcile: 297 + 146 = 443 seconds, three drafts plus two = five, and $0.99 + $0.53 = $1.52 reported. Codex supplied no price. The receipt supports elapsed run time and partial reported cost for one change, not total editorial cost, typical performance or a result across ten changes.",
+          "OpenTelemetry #556 merged on 30 October 2026 and is included in the 21 November v0.1.0 release. It clarifies optional, same-process propagation of `gen_ai.conversation.id`; an instrumented library’s own value takes precedence. It changed guidance, not runtime behaviour. On 9 December, knapg’s separate #764 merged: it cites #556 and adds the innermost available agent name to client inference metrics, not inference spans. [#556](https://github.com/open-telemetry/semantic-conventions-genai/pull/556) · [v0.1.0 release](https://github.com/open-telemetry/semantic-conventions-genai/releases/tag/v0.1.0) · [#764](https://github.com/open-telemetry/semantic-conventions-genai/pull/764)",
+          "The Vertex paragraph is supported for an ordinary, non-streaming mock response. The author offered the test on #717 and reported that `google-genai==2.34.0` read `ON_DEMAND` and all 198 mock tests passed. That is an author-run test, not evidence about live Vertex traffic. The mock PR and another contributor’s provider-documentation PR were both open on 14 December 2026. [Issue comment](https://github.com/open-telemetry/semantic-conventions-genai/issues/717#issuecomment-7127234060) · [mock #518](https://github.com/open-telemetry/semantic-conventions-conformance/pull/518) · [provider pages #807](https://github.com/open-telemetry/semantic-conventions-genai/pull/807)",
+          "Archon #6437 merged on 1 December 2026 and shipped in v0.18.0 on 2 December. Its author reports the same result on SQLite and PostgreSQL: for 60, 120 and 1,380 minutes, n = 3, mean = 520 minutes and median = 120. These are test inputs. The report exposes both statistics; an individual card displays the selected one. [Archon #6437](https://github.com/coleam00/Archon/pull/6437) · [v0.18.0 release](https://github.com/coleam00/Archon/releases/tag/v0.18.0)"
+        ],
+        "citation_notes": [
+          "At the final reader test, replace “parent–child span link” with “parent–child span relationship”. Suggested wording: “Use the conversation ID to find candidate calls. Match the recorded step to its span, then follow its child spans; an explicit reference to that step can also establish the match.” OpenTelemetry distinguishes a parent from a Span Link. OTLP transports telemetry to a compatible receiver; it does not supply the missing step identifier or specify a workflow format. [OpenTelemetry trace model](https://opentelemetry.io/docs/specs/otel/overview/#traces) · [OTLP specification](https://opentelemetry.io/docs/specs/otlp/)",
+          "Beside “From version 0.18.0”, link the [Archon release note](https://github.com/coleam00/Archon/releases/tag/v0.18.0); retain the PR beside the database test. Beside the mean/median explanation, a short source note suffices: “A long wait pulls the mean upwards. The median describes the middle observation, not the total time spent or a forecast for the next review.” [NIST, Measures of Location](https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm)",
+          "Further reading, not evidence for Hyperdrift’s run: Google’s Dapper team describes sampling and instrumenting common libraries in its production tracing system. This gives readers a practical reason to check what was instrumented and retained before interpreting a missing span. Version read: Google Research’s HTML abstract, 2010. [Sigelman et al., Dapper](https://research.google/pubs/dapper-a-large-scale-distributed-systems-tracing-infrastructure/)"
+        ],
+        "findings": [
+          "No change of direction is needed. The useful ownership test is whether the team can inspect what actually ran. Readable YAML does not establish that another engine can execute it unchanged. Keep the article’s explicit limit: Hyperdrift has not yet followed one recorded step to its model and tool calls in a second system.",
+          "The supplied 14 December preview returned 200 and contained all 14 normalised candidate prose blocks, including the cost exclusion and the missing-trace qualification. Its heading and metadata frame ownership as the goal. The mesh and cartridge illustrations are not portability evidence. This comparison is to the observed preview, not a post-release verification.",
+          "Unopened alternate endpoint: the [GitHub comment API](https://api.github.com/repos/open-telemetry/semantic-conventions-genai/issues/comments/7127234060) was inaccessible through the retrieval tool. The same comment was readable in the issue’s HTML discussion; the API response was not used."
+        ]
+      },
+      "images": [
+        {
+          "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3",
+          "sha256": "bd1a378fddfc580c522a2f8ad9e0ccaef35bbe0f23fa8ff2b01ebff184232b13"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/mesh/open-agent-orchestration-upstream.svg",
+          "sha256": "b1c5a4978b8cb4f84c5afd9bee73da8f350c0dce26ca80cdb4b9de3e0a4afc22",
+          "rendered_from_sha256": "3e0a593a7a9030ee2be71ff4794c06098b6aeccf606173b69b766988af358eeb"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/orchestra/portable-workflow-v1.jpg",
+          "sha256": "c91e908ce4c59fb8d9b55d08aeec1830df4b6c553660a7950ea13f00f429452a"
+        }
+      ],
+      "live": {
+        "state": "checked",
+        "status": 200,
+        "final_url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
+        "fingerprint_sha256": "6dcbe3acfb05304d378e004f4bdefee0b37e2118df02f715140d277d192a6a96",
+        "body_sha256": "62131020e8e59318834a8995ccbab490e7e2f4755551422c05803010dede9cf9",
+        "checked_at": "2026-12-14T00:44:59.989203+00:00",
+        "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
+        "redirects": [],
+        "canonical": [
+          "https://hyperdrift.io/articles/open-agent-orchestration-upstream"
+        ],
+        "title": [
+          "Agent orchestration you own: open workflows, run records and traces — Hyperdrift"
+        ],
+        "description": [
+          "Keep the workflow, its run record and the telemetry from model and tool calls in open formats your team can read outside the provider that ran them. Here's what we've contributed to OpenTelemetry and Archon to get there."
+        ],
+        "headings": [
+          "Why your team should own its agent orchestration"
+        ],
+        "language": "en",
+        "alternates": [],
+        "metadata": {
+          "": [
+            ""
+          ],
+          "viewport": [
+            "width=device-width, initial-scale=1"
+          ],
+          "description": [
+            "Keep the workflow, its run record and the telemetry from model and tool calls in open formats your team can read outside the provider that ran them. Here's what we've contributed to OpenTelemetry and Archon to get there."
+          ],
+          "og:title": [
+            "Why your team should own its agent orchestration"
+          ],
+          "og:description": [
+            "Keep the workflow, its run record and the telemetry from model and tool calls in open formats your team can read outside the provider that ran them. Here's what we've contributed to OpenTelemetry and Archon to get there."
+          ],
+          "og:url": [
+            "https://hyperdrift.io/articles/open-agent-orchestration-upstream"
+          ],
+          "og:site_name": [
+            "Hyperdrift"
+          ],
+          "og:locale": [
+            "en_GB"
+          ],
+          "og:image": [
+            "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3"
+          ],
+          "og:image:secure_url": [
+            "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3"
+          ],
+          "og:image:width": [
+            "1200"
+          ],
+          "og:image:height": [
+            "630"
+          ],
+          "og:image:type": [
+            "image/png"
+          ],
+          "og:image:alt": [
+            "Why your team should own its agent orchestration. An ink-and-gold cartridge holding a mint workflow path slides out of one dock toward another."
+          ],
+          "og:type": [
+            "article"
+          ],
+          "article:published_time": [
+            "2026-11-27T01:10:00Z"
+          ],
+          "article:modified_time": [
+            "2026-12-14T00:00:00Z"
+          ],
+          "article:author": [
+            "Yann VR"
+          ],
+          "twitter:card": [
+            "summary_large_image"
+          ],
+          "twitter:title": [
+            "Why your team should own its agent orchestration"
+          ],
+          "twitter:description": [
+            "Keep the workflow, its run record and the telemetry from model and tool calls in open formats your team can read outside the provider that ran them. Here's what we've contributed to OpenTelemetry and Archon to get there."
+          ],
+          "twitter:image": [
+            "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3"
+          ],
+          "twitter:image:secure_url": [
+            "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3"
+          ],
+          "twitter:image:width": [
+            "1200"
+          ],
+          "twitter:image:height": [
+            "630"
+          ],
+          "twitter:image:type": [
+            "image/png"
+          ],
+          "twitter:image:alt": [
+            "Why your team should own its agent orchestration. An ink-and-gold cartridge holding a mint workflow path slides out of one dock toward another."
+          ]
+        },
+        "robots": [
+          ""
+        ],
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Organization",
+                "@id": "https://hyperdrift.io/#organization",
+                "name": "Hyperdrift",
+                "url": "https://hyperdrift.io",
+                "logo": "https://hyperdrift.io/assets/hyperdrift-logo.svg",
+                "founder": {
+                  "@type": "Person",
+                  "name": "Yann Vallery-Radot",
+                  "sameAs": "https://www.linkedin.com/in/yannvr/"
+                },
+                "sameAs": [
+                  "https://github.com/hyperdrift-io"
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://hyperdrift.io/#website",
+                "name": "Hyperdrift",
+                "url": "https://hyperdrift.io",
+                "publisher": {
+                  "@id": "https://hyperdrift.io/#organization"
+                },
+                "inLanguage": [
+                  "en-GB",
+                  "fr-FR"
+                ]
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "headline": "Why your team should own its agent orchestration",
+                "description": "Keep the workflow, its run record and the telemetry from model and tool calls in open formats your team can read outside the provider that ran them. Here's what we've contributed to OpenTelemetry and Archon to get there.",
+                "author": {
+                  "@type": "Person",
+                  "name": "Yann VR",
+                  "url": "https://hyperdrift.io"
+                },
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "Hyperdrift",
+                  "url": "https://hyperdrift.io"
+                },
+                "mainEntityOfPage": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
+                "keywords": "AI agents, Operations",
+                "image": "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3",
+                "datePublished": "2026-11-27T01:10:00Z",
+                "dateModified": "2026-12-14T00:00:00Z",
+                "isPartOf": {
+                  "@type": "CreativeWorkSeries",
+                  "name": "The AI-native organisation"
+                }
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Articles",
+                    "item": "https://hyperdrift.io/articles"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Why your team should own its agent orchestration",
+                    "item": "https://hyperdrift.io/articles/open-agent-orchestration-upstream"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "article_text_sha256": "102c38b3a1cd145f920efb33bbf17fae2ad125b09ce12d5fd4cc970636800462",
+        "source_match": {
+          "state": "consistent",
+          "meaning": "Normalised source prose presence only; exact content acceptance requires review",
+          "blocks": 14,
+          "unmatched_blocks": 0,
+          "unmatched_examples": []
+        },
+        "article_text_characters": 5317,
+        "findings": [],
+        "mode": "preview",
+        "robots_allowed": {
+          "Googlebot": true,
+          "Bingbot": true,
+          "OAI-SearchBot": true
+        },
+        "images": [
+          {
+            "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3",
+            "sha256": "bd1a378fddfc580c522a2f8ad9e0ccaef35bbe0f23fa8ff2b01ebff184232b13"
+          }
+        ]
+      },
+      "release": "not_authorised_by_review",
+      "archon_run": "d67f08e8-2040-4120-8286-24065ac3233a"
+    }
+  ]
 }
