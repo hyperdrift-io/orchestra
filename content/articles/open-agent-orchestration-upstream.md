@@ -6,7 +6,7 @@ That choice should belong to every team running agents. You should be able to ch
 
 A workflow can tell you that an agent ran. To see which calls belonged to its conversation, the libraries recording those calls need to agree on how to identify it. That’s where we contribute to OpenTelemetry.
 
-On 30 October 2026, OpenTelemetry merged [our change](https://github.com/open-telemetry/semantic-conventions-genai/pull/556) to its GenAI conventions. It lets one instrumentation pass `gen_ai.conversation.id` to another nested in the same process. A model call and a tool call can then carry the same conversation ID as the agent that made them. Review [narrowed the change](/articles/opentelemetry-genai-conversation-id) to that one attribute. It’s in [v0.1.0](https://github.com/open-telemetry/semantic-conventions-genai/releases/tag/v0.1.0), released on 21 November.
+On 30 October 2026, OpenTelemetry merged [our change](https://github.com/open-telemetry/semantic-conventions-genai/pull/556) to its GenAI conventions. It lets instrumentation opt in to passing `gen_ai.conversation.id` to nested instrumentation in the same process. A model call and a tool call can then carry the same conversation ID as the agent that made them. Review [narrowed the change](/articles/opentelemetry-genai-conversation-id) to that one attribute. It’s in [v0.1.0](https://github.com/open-telemetry/semantic-conventions-genai/releases/tag/v0.1.0), released on 21 November.
 
 Another contributor, knapg, cited that work in a [separate change](https://github.com/open-telemetry/semantic-conventions-genai/pull/764) that adds the agent’s name to the metrics for model calls and names the operations that must not inherit it. It merged on 9 December.
 
@@ -14,14 +14,14 @@ Shared conventions also need shared tests. Our open [conformance PR](https://git
 
 ## How do we measure what a review costs?
 
-This article took two Archon runs. It counts as one of ten changes we’ll use to assess our copy workflow. For each change we’ll record the time, tokens and reported cost. We’ll also count how many changes reach release without a verified editor review and how many need correcting after the editor approves them.
+This article took two Archon runs and five drafts over 443 seconds. The runs reported $1.52 in cost, excluding Codex, which supplied no cost figure. It counts as one of ten changes we’ll use to assess our copy workflow. For each change we’ll record the time, tokens and reported cost. We’ll also count how many changes reach release without a verified editor review and how many need correcting after the editor approves them.
 
 One long review can make the mean a poor guide to how long the next one might take. In tests on SQLite and PostgreSQL, we gave Archon three durations of one hour, two hours and 23 hours. The mean was eight hours and forty minutes. The median was two hours. These were test inputs. Our ten-change trial will supply the actual observations.
 
-Archon [merged our change](https://github.com/coleam00/Archon/pull/6437) on 1 December. It adds the median to Archon’s run reports and command-line output alongside the mean and sample size. From version 0.18.0, any team recording review times in Archon can see both figures. That’s why we took the change upstream.
+Archon [merged our change](https://github.com/coleam00/Archon/pull/6437) on 1 December. From version 0.18.0, Archon reports the median alongside the mean and sample size for recorded score instruments. A team that records review duration as a score can compare the two. That’s why we took the change upstream.
 
 ## What can your team inspect today?
 
 We can read the workflow that produced this draft and Archon’s record of its runs. We want to follow a change further, from each step into the model and tool calls it made, and keep that history readable when we change providers.
 
-Pick one change an agent has already completed for your team. Try opening its workflow, its run record and its model and tool traces outside the provider that ran it. What can you take with you?
+Pick one change an agent has already completed for your team. Open the workflow and pick a completed step in its run record. Look for the model call and tool calls made during that step. Can you match their trace or conversation IDs to the record in a second tool? If the trail stops, you know which identifier or export to look for.
