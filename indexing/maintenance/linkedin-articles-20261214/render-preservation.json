@@ -1,0 +1,295 @@
+{
+  "candidate": "a80296cb349f47bdf1d695625a5c15996f8a3f9f",
+  "installed": "23d17760986222bda961a9d47db74df70e18f2ec",
+  "observed_at": "2026-12-14T00:41:01.061113+00:00",
+  "article_count": 19,
+  "comparison": "growth.indexer.public_fingerprint with the public URL as final_url for both public and local responses",
+  "template_sha256": "199127f605dedd111459886f777232baac1d3062ddb555d8ffc1b72781459387",
+  "articles": [
+    {
+      "url": "https://hyperdrift.io/articles/delegation-with-boundaries",
+      "content_sha256": "fff7060ae4c5c25a78e66a4a85c3a626560c421d35adae04dbca206a88e87ad4",
+      "public": {
+        "status": 200,
+        "body_sha256": "6819baed8720620e9afe7e7f8dc651f429161886d7319b351f118503e4eefc39",
+        "semantic_sha256": "76da0c4f4f24696686ec33e46303c6a00507647f723b1603c7badca5becfac57"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "5c044f3614e8491e99ec0c51c97e207c996fd6c8764157bbeb752861fd42b237",
+        "semantic_sha256": "76da0c4f4f24696686ec33e46303c6a00507647f723b1603c7badca5becfac57"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/evidence-that-starts-work",
+      "content_sha256": "c1706f0d42527e43d571732dd3030208b3a54ffb81614c4346cbc793880b517d",
+      "public": {
+        "status": 200,
+        "body_sha256": "46dea17c0876e19ebb4ccfd510a8808529de7328905c32d24113d3b7270224a7",
+        "semantic_sha256": "621fef65d46ccdeea59d51cec0d319a4ac2af8c595fb4de77d3be31b137d20de"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "8f86a7cfd848811e948d36ebf58ed1349c5a03adce0c8a92060b617c1cc4d5ed",
+        "semantic_sha256": "621fef65d46ccdeea59d51cec0d319a4ac2af8c595fb4de77d3be31b137d20de"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/lakebase-vs-document-databases",
+      "content_sha256": "57ee561c378eea9afb2b507cbccaaa6b7bfc479716188e6d2d05167e0a4187f5",
+      "public": {
+        "status": 200,
+        "body_sha256": "de669bf4c59989d5dca59d3dc0ac1d92fbb308d2c67cb6b5a0ed9c9d8a5c7f1e",
+        "semantic_sha256": "bbe5c2f6a3751d16b07303ebb8bf3c9378e9d0d4e8f353074c315a59abec9f1d"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "674b2e62e3d9d066f232858ae103bc9a92ab9550a8fff8611e56e592405b25a8",
+        "semantic_sha256": "bbe5c2f6a3751d16b07303ebb8bf3c9378e9d0d4e8f353074c315a59abec9f1d"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse",
+      "content_sha256": "e346585b04d4395c9f5935641cbd008d8bb78c6afbcc3ca49f082414bd7d000d",
+      "public": {
+        "status": 200,
+        "body_sha256": "b27050010a734468e3bec663814e7e5a9d5570d5fca51e92522d4e4d0af5f968",
+        "semantic_sha256": "1907d947c83525e404df8df2212a783679b349b2ca6174566bc18d1115bd6360"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "ca73b36a4263d2e7edc04008bf24e2d82280f7c9336798918b9e105a050a1116",
+        "semantic_sha256": "1907d947c83525e404df8df2212a783679b349b2ca6174566bc18d1115bd6360"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/the-first-officer",
+      "content_sha256": "f25906bfe7082ad8e923752e6d03b811a4d8181bcf36b3d447d659c481e2b57f",
+      "public": {
+        "status": 200,
+        "body_sha256": "e376e1dc70eaeae6401cbb50536ac63dc9bb187e5afe7d08f511f4c0392bcbdd",
+        "semantic_sha256": "6caae78e410d89d9c1f573e34e3c2ce23cab9137a8155d042122d8a59c118082"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "6de2e0ad7fea0fc205d95587edb4c6befbd68c6afd29eeb54ae1d16ccbf137a9",
+        "semantic_sha256": "6caae78e410d89d9c1f573e34e3c2ce23cab9137a8155d042122d8a59c118082"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/is-ui-holding-us-back",
+      "content_sha256": "62f74985bb80909aa492b80d4e15c7352c4659efbfa5b3afc91047267bccdd1f",
+      "public": {
+        "status": 200,
+        "body_sha256": "8f2d8f886088ee863e62d6bba9477ee5d66f1cc461d5cef0e3fbbb678d5f2608",
+        "semantic_sha256": "d9481723368faa61efd2dc3fd015dec33e64de09f668b11b577f853eaba56ec7"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "9c6ba36e31f6ce04aa9398ba1aecbaddbb385154ba94bf66675910b40f36647f",
+        "semantic_sha256": "d9481723368faa61efd2dc3fd015dec33e64de09f668b11b577f853eaba56ec7"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish",
+      "content_sha256": "141b52755003789a3ae6b91930cdfa222612de29c1841135ab089c6903d1ee62",
+      "public": {
+        "status": 200,
+        "body_sha256": "f9bcff1583a61187bd5493a2794d86dea4dd3effcd7e5a19680ef1d67e290dcf",
+        "semantic_sha256": "b272e85a407b17b871c59fe703d84628dee8ab187790d5b1f21e622d8b835828"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "ea6c6833ce43080e940c95ec46edb0188a44d8a316dd689ccf12e63eca8a187d",
+        "semantic_sha256": "b272e85a407b17b871c59fe703d84628dee8ab187790d5b1f21e622d8b835828"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page",
+      "content_sha256": "5c7ab3a5238987d8602bd8481adb1cb6e620826c0c5393ba44c76947a10a18b6",
+      "public": {
+        "status": 200,
+        "body_sha256": "2fe7497303b755d79ffdaa0f971776e2fd74ac053d13c1975cb735c348e3baed",
+        "semantic_sha256": "db597302d56c1ca2668e6556e0cd7b0d800c1a7d3e7cf72bcdaee444798ed80c"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "7f42b473e8386f9dceb754d7ac4e284c82b500f8d254b98806434f8728679321",
+        "semantic_sha256": "db597302d56c1ca2668e6556e0cd7b0d800c1a7d3e7cf72bcdaee444798ed80c"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/hands-free-app-control",
+      "content_sha256": "08f95a9b0f10b9986d05e5b396c782239ae1df110e5ede7e08366db69971ec7f",
+      "public": {
+        "status": 200,
+        "body_sha256": "4c848175d531606541b8ecdc6499eb8eb407d210886ee8e429acbbc11de1b3ea",
+        "semantic_sha256": "290597195308488831a8c7da861f698fabce9b69d3fa69e8d831b31c6ce96604"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "14d0a6b7fe7ac59924b2d42b8b0adcc4b2045321a78f7137ba3cf1a7e4df0afd",
+        "semantic_sha256": "290597195308488831a8c7da861f698fabce9b69d3fa69e8d831b31c6ce96604"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/voice-through-mcp",
+      "content_sha256": "a063525a3c6c01f298e80cb9af8bb86b68b793bc0e20cb1755a21fdad94e95db",
+      "public": {
+        "status": 200,
+        "body_sha256": "c58948480a923095dee5b3a2098ba13070b8f978a6eabb2f57502a26b584a3ea",
+        "semantic_sha256": "29bdc782090cca4534740b02b913e07c90850e32b6e56aee0bea2465a6019d7e"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "13c248a8a5f1c6b604695672925375cb0ddd5228583dc7411a0cece601e585d4",
+        "semantic_sha256": "29bdc782090cca4534740b02b913e07c90850e32b6e56aee0bea2465a6019d7e"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/future-ui-keep-your-place",
+      "content_sha256": "a326aafc02d493d3f40928a65d63d706f1e369d0848b76c1653f8639b251dfdc",
+      "public": {
+        "status": 200,
+        "body_sha256": "577c902408e1069ad9390ba0aa854f27b29a37b9bba11c63939c334161dfbd46",
+        "semantic_sha256": "ba8047e86e135ae65f90dc21dd7b6518ccb4227bb556bcb36a89666d4ef942d7"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "a12f1740c8cc168f48cba16985427a994081bf464cfd7bda52b36ff2951e6ad8",
+        "semantic_sha256": "ba8047e86e135ae65f90dc21dd7b6518ccb4227bb556bcb36a89666d4ef942d7"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/production-led-security-maintenance",
+      "content_sha256": "26066604c114c3727dee8ddfeb4485eb20843f9f2c8e02fb459c97d32a1a4aa1",
+      "public": {
+        "status": 200,
+        "body_sha256": "e91b7b00586c3261b2e1a94ae5019654154d6dd29b116277028a2f23735c2a77",
+        "semantic_sha256": "4b5b83436610c4ae710f566b8361938807e68e6c03a06a89dd1eecdca20fcdd0"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "aa514871e49184a448f83111473856f7e676a46b03d4aedfc2908fefde95bb49",
+        "semantic_sha256": "4b5b83436610c4ae710f566b8361938807e68e6c03a06a89dd1eecdca20fcdd0"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/app-operations-after-launch",
+      "content_sha256": "6179bf7b22457a9347c30b638a1177ebb425aec80594af5756c09ba70e781b72",
+      "public": {
+        "status": 200,
+        "body_sha256": "53bd21d7f6fad91eeb7c1d8b8b38c1db067be075af81a0574628f074f56ef23c",
+        "semantic_sha256": "3bf4cfe515bebd56207d7f262786f8cf6d34eced0962a6265c7ec25f5a0a344d"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "e1b3969f4a738415bbf9c949642923da00893aa5549efd169c4c7d3b895bd8ef",
+        "semantic_sha256": "3bf4cfe515bebd56207d7f262786f8cf6d34eced0962a6265c7ec25f5a0a344d"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action",
+      "content_sha256": "0e2102721be442e3190a0584e5920662f301749bd3be30c11b728281a98913e4",
+      "public": {
+        "status": 200,
+        "body_sha256": "0262e87b0798b6c95703c6f744ec07d28685a75db0da643f10d2c8a63630dff9",
+        "semantic_sha256": "a8b66b5e9d8193e5d6ac6f4087de1582d770bd6fa49b8c756474fba524978e9d"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "627738372ef02e7a34a1bb0a19a7f28753d1ec1c1c963b0c267e40ef32fb6192",
+        "semantic_sha256": "a8b66b5e9d8193e5d6ac6f4087de1582d770bd6fa49b8c756474fba524978e9d"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/dspy-reasoning-continuity",
+      "content_sha256": "18fe4d1703895362cb265ebc8dbbaba87d0c3c7cd53f9f75402609752c897071",
+      "public": {
+        "status": 200,
+        "body_sha256": "8a08aaf5ac03eeaf81d85aac8d9512b2bf310aa42c61863e6e7f02df21bad4b2",
+        "semantic_sha256": "6727400cb2d2ecca94b3796c7f7c9df8262ba1e0b92bc0df08aeac96ac683bd1"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "469a6ffbb3d31fe047873adc7182635faa0d6b0e3755d46dd8db6d806a89c2fb",
+        "semantic_sha256": "6727400cb2d2ecca94b3796c7f7c9df8262ba1e0b92bc0df08aeac96ac683bd1"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id",
+      "content_sha256": "6b433a40e0900a4264dbda6283fac9962a205979b2370e5830443415234f2bc5",
+      "public": {
+        "status": 200,
+        "body_sha256": "2f43c0f734f22f3391deee4b23b930e2148469bf7901257aec3c33217a451269",
+        "semantic_sha256": "53b966a57c290a3dc075813451b1b5343ef13331f2ab5fd79f4319773741d6ac"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "72d977c9b687f1899c123bc5b6e564af4dc90e8880467d2889eaa38bae0d6915",
+        "semantic_sha256": "53b966a57c290a3dc075813451b1b5343ef13331f2ab5fd79f4319773741d6ac"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance",
+      "content_sha256": "8d3325f55020e96296d0fa99612912eea7aa0e5754b99e8a45835d754ee4db55",
+      "public": {
+        "status": 200,
+        "body_sha256": "48a0a5ce70fbff367813f5ea444ef6305babfade14082757e864a0baa7b0aacf",
+        "semantic_sha256": "37982df813e6fd2ecb864c4c8f571ac878a22ea998352d8edf41e98b4b563bfe"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "4577bd08de1b00187bb1a8ed7ba47378b14de74fa4340b1cd0f6ed95f48addf8",
+        "semantic_sha256": "37982df813e6fd2ecb864c4c8f571ac878a22ea998352d8edf41e98b4b563bfe"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/alignment-before-rules",
+      "content_sha256": "d385916e1360b21b340787479c12e81bf2341624d696f90e5000a3d0c3bb0faa",
+      "public": {
+        "status": 200,
+        "body_sha256": "20ffd2252223ebf8be74d88a11e5ad63d7733623c23419339d534d64c34a512e",
+        "semantic_sha256": "224bf92b64568fc195a20def894250d4a926f3909b1b812144e54b2a811c1eff"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "e6cc47ade3c566ae88d0193a3a0d4d6ccdaa940d942caf0313be67597438535b",
+        "semantic_sha256": "224bf92b64568fc195a20def894250d4a926f3909b1b812144e54b2a811c1eff"
+      },
+      "equal": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/too-much-eval-is-evil",
+      "content_sha256": "1e0b579ba521f22cf1d34dd5925a85e75c455fb3d583c9071daa6dd984a0e079",
+      "public": {
+        "status": 200,
+        "body_sha256": "74975a56897a964e34b240426260ae71c067205c364079830681e62bcad47012",
+        "semantic_sha256": "78352d38119d3cd1a6a3b01004fabd678d91245e8d217fc014a7ec183ba0e3cf"
+      },
+      "preview": {
+        "status": 200,
+        "body_sha256": "3cb226dbe78b12de049417fea92d25eff9eeab33b7b1725c8fbb864ec51138d2",
+        "semantic_sha256": "78352d38119d3cd1a6a3b01004fabd678d91245e8d217fc014a7ec183ba0e3cf"
+      },
+      "equal": true
+    }
+  ]
+}
