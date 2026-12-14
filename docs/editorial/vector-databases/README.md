@@ -1,8 +1,8 @@
-# What’s the best vector database?
+# Which vector database should you use?
 
 Author: Yann VR. Audience: builders choosing a vector database for an agent. Question: which of Pinecone, Weaviate and Chroma should an agent's retrieval run on, and what matters more than that choice?
 
-[Article](../../../content/articles/pinecone-weaviate-chroma-agent-retrieval.md), 1,564 words, scheduled for Thursday 3 December 2026 at 09:00 London (`publishedAt: 2026-12-03T09:00:00Z`) on the HD site. Slug `pinecone-weaviate-chroma-agent-retrieval`, order 25.
+[Article](../../../content/articles/pinecone-weaviate-chroma-agent-retrieval.md), originally scheduled for Thursday 3 December 2026 at 09:00 London (`publishedAt: 2026-12-03T09:00:00Z`) on the HD site. Slug `pinecone-weaviate-chroma-agent-retrieval`, order 25.
 
 ## Brief
 
@@ -23,9 +23,9 @@ The answers were labelled by us and nobody else has checked them. The article sa
 ## Decisions
 
 - Weaviate wins on operating reasons, not score: one native hybrid query with filters, the same code embedded and on a server. Pinecone and our BM25 on Chroma scored 1.000 against Weaviate's 0.988; the article treats one answer at rank two as a tie and explains why.
-- Title: Yann's wording, “What’s the best vector database?” (1 December 2026), replacing “The filters mattered more than the database”: it names the question readers search for, and the opening answers it. The finding that surprised us leads the body: filters lifted every store from 0.811 to 0.947 before any database choice mattered.
+- Revised after Yann’s Fleet feedback on 6 December. The title asks which vector database to use. The four measured stores retain their benchmark. The wider comparison covers Qdrant, Milvus, OpenSearch and MongoDB from their vendor documentation. Selection depends on the workload and the system the reader already operates.
 - The visual uses dots on a 0.5–1.0 axis, not bars, so a truncated axis doesn't exaggerate the gaps. Weaviate is marked in gold as the chosen store; the dashed line is Hydra's original setup.
-- Chroma Cloud's closing dates (writes stop 7 December, reads end 22 December 2026) are stated as dated facts. Rechecked 1 December with Pinecone's plans and the emulator's end of life; publishing on 3 December keeps “writes stop” in the future.
+- Original publication plan. Chroma Cloud's closing dates (writes stop 7 December, reads end 22 December 2026) are stated as dated facts. Rechecked 1 December with Pinecone's plans and the emulator's end of life; publishing on 3 December keeps “writes stop” in the future.
 - Publication: Thursday 3 December, the site's article day, before Chroma's 7 December date. Yann's profile post goes out the same morning and the company Page post on 4 December, both waiting for his Approve on Fleet.
 
 - Correction, 12 December 2026, from the 4 December indexing review: Hydra's original setup (pgvector, 2048 dimensions, exact search, no filters) scored 0.811, and the same pgvector search on the shared 1024-dimension vectors scored 0.785. The filter effect is the like-for-like 0.785 → 0.947; the article and the visual now say so and name the baseline. Embedded Weaviate is described as a local instance the client launches, not a process it runs inside.

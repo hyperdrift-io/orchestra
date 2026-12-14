@@ -4,7 +4,7 @@ That question came from Sentinel, the agent that gathers facts in Hydra, our mul
 
 ## What makes an agent’s retrieval different?
 
-A chatbot searches for text that answers one person’s question. An agent asks the same questions every cycle while the answers change underneath it. Yesterday’s pool snapshot reads almost exactly like today’s, so semantic similarity can’t tell them apart. A closed governance vote reads like an open one. A hack described by its technique shares few words with the report that names it. Generic benchmarks rarely test those cases, so we built our test around them.
+A chatbot searches for text that answers one person’s question. An agent asks the same questions every cycle while the answers change underneath it. Yesterday’s pool snapshot reads almost exactly like today’s, so semantic similarity can’t tell them apart. A closed governance vote reads like an open one. A hack described by its technique shares few words with the report that names it. Those three failures shaped the questions in our test.
 
 ## How did we test?
 
@@ -12,17 +12,23 @@ We built a store that mimics three months of Sentinel’s work: 365 chunks fetch
 
 We wrote 41 questions and labelled the right answers. Four are the questions Sentinel asked before this work, word for word. The rest ask for today’s pool state, protocol mechanics, open votes, exploits described by technique and exact identifiers such as `isLiquidatable`. We picked the pool and documentation answers by hand. Incident and governance answers follow a rule, such as every open vote for the protocol.
 
-Every store got the same Jina Embeddings v4 vectors, truncated from 2048 to 1024 dimensions. We ran each store in two modes: dense search on vectors alone, and hybrid search, which fuses vector similarity with keyword ranking. We ran both with and without the filters Sentinel now sends: document kind, protocol, status for governance, and a freshness window of one day for pools, 14 days for incidents and 30 for governance. The baseline was Hydra’s original setup: pgvector in Postgres with the full 2048-dimension vectors, exact search and no filters. It scored 0.811; the same pgvector search on the shared 1024-dimension vectors, with an HNSW index, scored 0.785. The main score is mean reciprocal rank (MRR): 1.0 means the right answer always came first, and a right answer always ranked second scores 0.5.
+We measured mean reciprocal rank (MRR). An answer in first place earns 1, second place earns ½ and third earns ⅓. The score averages those values across the questions.
+
+Hydra’s original pgvector setup scored 0.811 with 2048-dimensional Jina v4 embeddings and exact search. For the comparison we shortened the same vectors to 1024 dimensions. Unfiltered pgvector with an HNSW index then scored 0.785. We used that as the reference for the four stores. We ran dense and hybrid search with filters on each store, and hybrid search without filters on all four. The filters covered kind, protocol, governance status and age. A pool snapshot had to be less than a day old, an incident less than 14 days and a governance item less than 30.
+
+## pgvector
+
+If your agent already keeps its data in Postgres, [pgvector](https://github.com/pgvector/pgvector) is the first option we’d try. The vectors and the fields you filter on can share a table. On our 365 chunks, getting the date and protocol right took filtered vector search as far as any of the three specialist stores. For hybrid search we combined it with Postgres full-text ranking. That choice mattered for the few answers still out of place.
 
 ## Pinecone
 
-Pinecone is a fully managed, serverless vector database. You create an index and send vectors, and Pinecone runs everything else, including hosted embedding and sparse models. The free Starter plan runs in AWS us-east-1, and paid plans start at $20 a month ([pricing](https://www.pinecone.io/pricing/)). Its strength is that there is nothing to operate.
+Pinecone is a fully managed, serverless vector database. You create an index and send vectors, and Pinecone runs everything else, including hosted embedding and sparse models. We used its free Starter plan in AWS us-east-1. For a production workload, check the plan minimum and the cost of reads in your region. [Pinecone pricing](https://www.pinecone.io/pricing/).
 
 For us, the cost was distance and moving parts. Our hybrid used a separate sparse index, fused in our own code, as Pinecone’s [hybrid search guide](https://docs.pinecone.io/guides/search/hybrid-search) describes for standard indexes. Pinecone also documents single-index hybrid and a Documents API; we tested neither. Every query crosses the network, and Pinecone retired its local emulator on 7 October 2026, so there is no local copy to develop against ([testing guide](https://docs.pinecone.io/guides/production/mock-the-api)).
 
 ## Weaviate
 
-Weaviate is an open-source vector database with keyword search built in. Its client can launch a local embedded instance from your application, or connect to a server you host or to Weaviate Cloud, with the same query code. Its [hybrid query](https://docs.weaviate.io/weaviate/search/hybrid) fuses BM25F keyword ranking and vector similarity on the server, with the filters in the same query. Weaviate Cloud has a free tier of 100,000 objects and one collection, and Flex starts at $45 a month ([pricing](https://weaviate.io/pricing)).
+Weaviate is an open-source vector database with keyword search built in. Its client can launch a local embedded instance from your application, or connect to a server you host or to Weaviate Cloud, with the same query code. Its [hybrid query](https://docs.weaviate.io/weaviate/search/hybrid) fuses BM25F keyword ranking and vector similarity on the server, with the filters in the same query. We ran the benchmark locally. If you want a managed deployment, size the collection and check the [Weaviate Cloud plans](https://weaviate.io/pricing).
 
 Against it, [embedded mode](https://docs.weaviate.io/deploy/installation-guides/embedded) is marked experimental, so production needs a server. If you already run Postgres, that is one more service to look after.
 
@@ -30,19 +36,19 @@ Against it, [embedded mode](https://docs.weaviate.io/deploy/installation-guides/
 
 Chroma is the quickest start: `pip install chromadb` gives you a persistent vector store inside your process, open source under Apache 2.0. It loaded our corpus in 0.1 seconds, and its dense search with metadata filters matched the others.
 
-Its native hybrid search needs Chroma Cloud. Local Chroma 1.5.9 told us “Search is not implemented for Local Chroma” ([sparse vector search](https://www.trychroma.com/project/sparse-vector-search)), and Chroma is [winding down its Cloud](https://www.trychroma.com/cloud-wind-down): writes stop on 7 December 2026 and reads end on 22 December. Open-source Chroma continues. To test hybrid locally, we computed BM25 ourselves, built per filter and held in memory. That works at 365 chunks. It won’t at millions.
+Its native hybrid search needs Chroma Cloud. Local Chroma 1.5.9 told us “Search is not implemented for Local Chroma” ([sparse vector search](https://www.trychroma.com/project/sparse-vector-search)), and Chroma is [winding down its Cloud](https://www.trychroma.com/cloud-wind-down): its announced cutoffs are 7 December 2026 for writes and 22 December for reads. Open-source Chroma continues. To test hybrid locally, we computed BM25 ourselves, built per filter and held in memory. We measured that approach on 365 chunks. A larger corpus would need its own memory and latency test.
 
 ## How did they score?
 
 {{visual:primary}}
 
-Filters did more than any database. With Sentinel’s filters, dense search scored the same on all four stores: MRR 0.947 with the same four misses, up from 0.785 for the same vectors without filters, and no stale snapshot ranked first. On Sentinel’s own four questions, MRR rose from 0.42 to 1.00. Before, the open-votes question found no open vote in its top ten, and the incidents question led with a hack from early September.
+Filters did more than any database. With Sentinel’s filters, dense search scored the same on all four stores: MRR 0.947 with the same four misses. The unfiltered pgvector run on the same vectors scored 0.785. On Sentinel’s own four questions, adding filters took pgvector from 0.375 to 1.00. No stale snapshot ranked first in the filtered runs. Before, the open-votes question found no open vote in its top ten, and the incidents question led with a hack from early September.
 
 Freshness turned out to be a window, not a score. With a two-day window for pools, yesterday’s snapshot still beat today’s on some questions. A one-day window fixed it.
 
 Keyword search finished the job. The four misses had ranked second or third: the `isLiquidatable` function and three exploits described by technique, such as a lending market drained by inflating the price of an illiquid collateral. BM25 gives weight to rare words, so the identifier and the shared vocabulary lifted the right answer to the top. Pinecone and our BM25 on Chroma reached 1.00. Weaviate reached 0.988: 40 of 41 answers first, the other second, behind a neighbouring chunk of the same Compound documentation page.
 
-Hybrid without filters was worse than where we started. Keyword matches on “USDC” or “Aave” pulled in the wrong pool and old votes, and pgvector’s unfiltered hybrid fell to 0.58 against the 0.81 baseline. Postgres full-text ranking (`ts_rank_cd`) also ignores how rare a word is, which is part of why pgvector’s filtered hybrid scored 0.915.
+Hybrid without filters was worse than where we started. Keyword matches on “USDC” or “Aave” pulled in the wrong pool and old votes, and pgvector scored 0.581 with unfiltered hybrid search and 0.785 with unfiltered dense search on the same vectors. Postgres full-text ranking (`ts_rank_cd`) also ignores how rare a word is, which is part of why pgvector’s filtered hybrid scored 0.915.
 
 ## Why Weaviate when two stores scored higher?
 
@@ -59,6 +65,18 @@ Weaviate is the default store in Hydra’s main branch. pgvector, Pinecone and C
 Sentinel used to ask one similarity question per position, plus the same two general ones, and pass the top three passages to the Analyst with their average similarity as confidence. It now plans questions for each position: its pool, its protocol’s mechanics, open governance votes and recent incidents. Each question carries its own filter. Because the filter already guarantees the protocol, kind and window, confidence comes from age alone: 1.0 for a fact observed now, falling to 0.5 at the edge of its window. Every answer carries its evidence, with kind, protocol, age in hours and source URL. When nothing matches, Sentinel says why.
 
 We ran it on 1 December against a store filled that morning, with a test portfolio of a Uniswap v3 pool, an Aave v3 lending pool and a Lido stETH position. Both pool questions returned that day’s snapshot at confidence 0.99. The open governance vote came back at 0.96, 54 hours old. Hydra doesn’t ingest Lido, so Sentinel returned no data and told the Analyst to treat that area as unknown. The whole step took 1.6 seconds, including embedding the questions. The day before, Hydra’s Analyst had rated its own confidence 0.4 because its research was thin. Now it can see how fresh each input is.
+
+## Which other vector databases belong on your shortlist?
+
+We benchmarked four stores. Four more are worth considering depending on where your data lives and how you search it.
+
+If you already run **OpenSearch**, try combining a keyword query for exact identifiers with a semantic query for descriptions. You can change how the search pipeline combines their scores and check which questions move up or down. [OpenSearch hybrid search](https://docs.opensearch.org/latest/vector-search/ai-search/hybrid-search/index/).
+
+If your documents already live in **MongoDB**, try a text index and a vector index on the same collection. Its aggregation pipeline can combine the rankings. That gives you a way to test whether a second database earns its storage and synchronisation costs. [MongoDB hybrid search](https://www.mongodb.com/docs/vector-search/hybrid-search/hybrid-search-overview/).
+
+For a dedicated vector service, **Qdrant** can retrieve candidates with sparse and dense vectors, then fuse their ranks in one query. We’d test how many candidates each search needs to keep when only a handful of records meet the freshness filter. [Qdrant hybrid queries](https://qdrant.tech/documentation/search/hybrid-queries/).
+
+**Milvus** lets you search several vector fields and combine their results with a weighted ranker or reciprocal rank fusion. It’s worth a trial when you need different representations of the same item, such as its text and its image. Label answers for each kind of query before choosing the weights. [Milvus hybrid search](https://milvus.io/docs/multi-vector-search.md).
 
 ## How should you choose for your own agent?
 
