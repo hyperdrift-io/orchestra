@@ -1416,8 +1416,9 @@
       "status": "#556 and Archon #6437 merged · #518 open"
     },
     "byline": null,
-    "reviewedAt": "2026-12-12",
+    "reviewedAt": "2026-12-14",
     "publishedAt": "2026-11-27T01:10:00Z",
+    "updatedAt": "2026-12-14T00:00:00Z",
     "headerImage": {
       "src": "/articles/mesh/open-agent-orchestration-upstream.svg",
       "alt": "Connected wireframe checklist, book and magnifier.",
