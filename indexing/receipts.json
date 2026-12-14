@@ -94,207 +94,10 @@
         }
       ],
       "live": {
-        "state": "checked",
-        "status": 200,
-        "final_url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
-        "fingerprint_sha256": "702aa0a0726bb17a41376d9e529b6fd54cbef90769417ffda1f0215e17a289c0",
-        "body_sha256": "1af5529aaeda480b49de2a1c723b7d8b640ba2fff4a943436d6ed8b25c54efcb",
-        "checked_at": "2026-12-14T00:40:46.995360+00:00",
+        "mode": "live",
         "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
-        "redirects": [],
-        "canonical": [
-          "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval"
-        ],
-        "title": [
-          "Which vector database should you use for an AI agent? — Hyperdrift"
-        ],
-        "description": [
-          "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
-        ],
-        "headings": [
-          "Which vector database should you use?"
-        ],
-        "language": "en",
-        "alternates": [],
-        "metadata": {
-          "": [
-            ""
-          ],
-          "viewport": [
-            "width=device-width, initial-scale=1"
-          ],
-          "description": [
-            "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
-          ],
-          "og:title": [
-            "Which vector database should you use?"
-          ],
-          "og:description": [
-            "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
-          ],
-          "og:url": [
-            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval"
-          ],
-          "og:site_name": [
-            "Hyperdrift"
-          ],
-          "og:locale": [
-            "en_GB"
-          ],
-          "og:image": [
-            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
-          ],
-          "og:image:secure_url": [
-            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
-          ],
-          "og:image:width": [
-            "1200"
-          ],
-          "og:image:height": [
-            "630"
-          ],
-          "og:image:type": [
-            "image/png"
-          ],
-          "og:image:alt": [
-            "Which vector database should you use?. A gold sieve holds a stack of ivory cards above a row of identical boxes; one mint-edged card has passed through."
-          ],
-          "og:type": [
-            "article"
-          ],
-          "article:published_time": [
-            "2026-12-14T00:00:00Z"
-          ],
-          "article:author": [
-            "Yann VR"
-          ],
-          "twitter:card": [
-            "summary_large_image"
-          ],
-          "twitter:title": [
-            "Which vector database should you use?"
-          ],
-          "twitter:description": [
-            "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
-          ],
-          "twitter:image": [
-            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
-          ],
-          "twitter:image:secure_url": [
-            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
-          ],
-          "twitter:image:width": [
-            "1200"
-          ],
-          "twitter:image:height": [
-            "630"
-          ],
-          "twitter:image:type": [
-            "image/png"
-          ],
-          "twitter:image:alt": [
-            "Which vector database should you use?. A gold sieve holds a stack of ivory cards above a row of identical boxes; one mint-edged card has passed through."
-          ]
-        },
-        "robots": [
-          ""
-        ],
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@graph": [
-              {
-                "@type": "Organization",
-                "@id": "https://hyperdrift.io/#organization",
-                "name": "Hyperdrift",
-                "url": "https://hyperdrift.io",
-                "logo": "https://hyperdrift.io/assets/hyperdrift-logo.svg",
-                "founder": {
-                  "@type": "Person",
-                  "name": "Yann Vallery-Radot",
-                  "sameAs": "https://www.linkedin.com/in/yannvr/"
-                },
-                "sameAs": [
-                  "https://github.com/hyperdrift-io"
-                ]
-              },
-              {
-                "@type": "WebSite",
-                "@id": "https://hyperdrift.io/#website",
-                "name": "Hyperdrift",
-                "url": "https://hyperdrift.io",
-                "publisher": {
-                  "@id": "https://hyperdrift.io/#organization"
-                },
-                "inLanguage": [
-                  "en-GB",
-                  "fr-FR"
-                ]
-              }
-            ]
-          },
-          {
-            "@context": "https://schema.org",
-            "@graph": [
-              {
-                "@type": "Article",
-                "headline": "Which vector database should you use?",
-                "description": "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra.",
-                "author": {
-                  "@type": "Person",
-                  "name": "Yann VR",
-                  "url": "https://hyperdrift.io"
-                },
-                "publisher": {
-                  "@type": "Organization",
-                  "name": "Hyperdrift",
-                  "url": "https://hyperdrift.io"
-                },
-                "mainEntityOfPage": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
-                "keywords": "AI agents, Databases",
-                "image": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975",
-                "datePublished": "2026-12-14T00:00:00Z",
-                "isPartOf": {
-                  "@type": "CreativeWorkSeries",
-                  "name": "The AI-native organisation"
-                }
-              },
-              {
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                  {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Articles",
-                    "item": "https://hyperdrift.io/articles"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Which vector database should you use?",
-                    "item": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "article_text_sha256": "b79275235bc60f85c9d671d941bbc63aeefda19d1fde9a38b2238956c1f94fc9",
-        "source_match": {
-          "state": "consistent",
-          "meaning": "Normalised source prose presence only; exact content acceptance requires review",
-          "blocks": 37,
-          "unmatched_blocks": 0,
-          "unmatched_examples": []
-        },
-        "article_text_characters": 15665,
-        "findings": [],
-        "mode": "preview",
-        "robots_allowed": {
-          "Googlebot": true,
-          "Bingbot": true,
-          "OAI-SearchBot": true
-        },
+        "checked_at": "2026-12-14T00:52:55.740799+00:00",
+        "fingerprint_sha256": "702aa0a0726bb17a41376d9e529b6fd54cbef90769417ffda1f0215e17a289c0",
         "images": [
           {
             "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975",
@@ -303,7 +106,20 @@
         ]
       },
       "release": "not_authorised_by_review",
-      "archon_run": "2809086a-a9ce-4a5c-a8b7-02bc35eec948"
+      "archon_run": "2809086a-a9ce-4a5c-a8b7-02bc35eec948",
+      "original_review": {
+        "receipt_sha256": "418c2e337296712adeb0b0033b91a346b8d90055e3835754e10072ebdc25a74d",
+        "archon_run": "2809086a-a9ce-4a5c-a8b7-02bc35eec948",
+        "case_sha256": "3814566a9e7091b8b8a78c23eecca3e584c5ee681fb704d1fc62f0e0e2234134",
+        "checked_at": "2026-12-14T00:45:27.215896+00:00"
+      },
+      "post_release": {
+        "release_key": "aeef5c7409c5d81080ac940090f5f79e00d9a197dfba1587aee4d6524ed29ba8",
+        "source_revision": "336029ef3e7952ba64dd612d6ff3f6e6a6468f27",
+        "released_at": "2026-12-14T00:52:26Z",
+        "checked_at": "2026-12-14T00:55:12.556180+00:00",
+        "report_sha256": "665aaf53327563e8dd7ca98d6e4aab88ed044f1cdc419d5aa30d874894af3d08"
+      }
     },
     {
       "schema_version": 1,
@@ -393,211 +209,10 @@
         }
       ],
       "live": {
-        "state": "checked",
-        "status": 200,
-        "final_url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
-        "fingerprint_sha256": "6dcbe3acfb05304d378e004f4bdefee0b37e2118df02f715140d277d192a6a96",
-        "body_sha256": "62131020e8e59318834a8995ccbab490e7e2f4755551422c05803010dede9cf9",
-        "checked_at": "2026-12-14T00:44:59.989203+00:00",
+        "mode": "live",
         "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
-        "redirects": [],
-        "canonical": [
-          "https://hyperdrift.io/articles/open-agent-orchestration-upstream"
-        ],
-        "title": [
-          "Agent orchestration you own: open workflows, run records and traces — Hyperdrift"
-        ],
-        "description": [
-          "Keep the workflow, its run record and the telemetry from model and tool calls in open formats your team can read outside the provider that ran them. Here's what we've contributed to OpenTelemetry and Archon to get there."
-        ],
-        "headings": [
-          "Why your team should own its agent orchestration"
-        ],
-        "language": "en",
-        "alternates": [],
-        "metadata": {
-          "": [
-            ""
-          ],
-          "viewport": [
-            "width=device-width, initial-scale=1"
-          ],
-          "description": [
-            "Keep the workflow, its run record and the telemetry from model and tool calls in open formats your team can read outside the provider that ran them. Here's what we've contributed to OpenTelemetry and Archon to get there."
-          ],
-          "og:title": [
-            "Why your team should own its agent orchestration"
-          ],
-          "og:description": [
-            "Keep the workflow, its run record and the telemetry from model and tool calls in open formats your team can read outside the provider that ran them. Here's what we've contributed to OpenTelemetry and Archon to get there."
-          ],
-          "og:url": [
-            "https://hyperdrift.io/articles/open-agent-orchestration-upstream"
-          ],
-          "og:site_name": [
-            "Hyperdrift"
-          ],
-          "og:locale": [
-            "en_GB"
-          ],
-          "og:image": [
-            "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3"
-          ],
-          "og:image:secure_url": [
-            "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3"
-          ],
-          "og:image:width": [
-            "1200"
-          ],
-          "og:image:height": [
-            "630"
-          ],
-          "og:image:type": [
-            "image/png"
-          ],
-          "og:image:alt": [
-            "Why your team should own its agent orchestration. An ink-and-gold cartridge holding a mint workflow path slides out of one dock toward another."
-          ],
-          "og:type": [
-            "article"
-          ],
-          "article:published_time": [
-            "2026-11-27T01:10:00Z"
-          ],
-          "article:modified_time": [
-            "2026-12-14T00:00:00Z"
-          ],
-          "article:author": [
-            "Yann VR"
-          ],
-          "twitter:card": [
-            "summary_large_image"
-          ],
-          "twitter:title": [
-            "Why your team should own its agent orchestration"
-          ],
-          "twitter:description": [
-            "Keep the workflow, its run record and the telemetry from model and tool calls in open formats your team can read outside the provider that ran them. Here's what we've contributed to OpenTelemetry and Archon to get there."
-          ],
-          "twitter:image": [
-            "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3"
-          ],
-          "twitter:image:secure_url": [
-            "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3"
-          ],
-          "twitter:image:width": [
-            "1200"
-          ],
-          "twitter:image:height": [
-            "630"
-          ],
-          "twitter:image:type": [
-            "image/png"
-          ],
-          "twitter:image:alt": [
-            "Why your team should own its agent orchestration. An ink-and-gold cartridge holding a mint workflow path slides out of one dock toward another."
-          ]
-        },
-        "robots": [
-          ""
-        ],
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@graph": [
-              {
-                "@type": "Organization",
-                "@id": "https://hyperdrift.io/#organization",
-                "name": "Hyperdrift",
-                "url": "https://hyperdrift.io",
-                "logo": "https://hyperdrift.io/assets/hyperdrift-logo.svg",
-                "founder": {
-                  "@type": "Person",
-                  "name": "Yann Vallery-Radot",
-                  "sameAs": "https://www.linkedin.com/in/yannvr/"
-                },
-                "sameAs": [
-                  "https://github.com/hyperdrift-io"
-                ]
-              },
-              {
-                "@type": "WebSite",
-                "@id": "https://hyperdrift.io/#website",
-                "name": "Hyperdrift",
-                "url": "https://hyperdrift.io",
-                "publisher": {
-                  "@id": "https://hyperdrift.io/#organization"
-                },
-                "inLanguage": [
-                  "en-GB",
-                  "fr-FR"
-                ]
-              }
-            ]
-          },
-          {
-            "@context": "https://schema.org",
-            "@graph": [
-              {
-                "@type": "Article",
-                "headline": "Why your team should own its agent orchestration",
-                "description": "Keep the workflow, its run record and the telemetry from model and tool calls in open formats your team can read outside the provider that ran them. Here's what we've contributed to OpenTelemetry and Archon to get there.",
-                "author": {
-                  "@type": "Person",
-                  "name": "Yann VR",
-                  "url": "https://hyperdrift.io"
-                },
-                "publisher": {
-                  "@type": "Organization",
-                  "name": "Hyperdrift",
-                  "url": "https://hyperdrift.io"
-                },
-                "mainEntityOfPage": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
-                "keywords": "AI agents, Operations",
-                "image": "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3",
-                "datePublished": "2026-11-27T01:10:00Z",
-                "dateModified": "2026-12-14T00:00:00Z",
-                "isPartOf": {
-                  "@type": "CreativeWorkSeries",
-                  "name": "The AI-native organisation"
-                }
-              },
-              {
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                  {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Articles",
-                    "item": "https://hyperdrift.io/articles"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Why your team should own its agent orchestration",
-                    "item": "https://hyperdrift.io/articles/open-agent-orchestration-upstream"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "article_text_sha256": "102c38b3a1cd145f920efb33bbf17fae2ad125b09ce12d5fd4cc970636800462",
-        "source_match": {
-          "state": "consistent",
-          "meaning": "Normalised source prose presence only; exact content acceptance requires review",
-          "blocks": 14,
-          "unmatched_blocks": 0,
-          "unmatched_examples": []
-        },
-        "article_text_characters": 5317,
-        "findings": [],
-        "mode": "preview",
-        "robots_allowed": {
-          "Googlebot": true,
-          "Bingbot": true,
-          "OAI-SearchBot": true
-        },
+        "checked_at": "2026-12-14T00:52:54.655334+00:00",
+        "fingerprint_sha256": "6dcbe3acfb05304d378e004f4bdefee0b37e2118df02f715140d277d192a6a96",
         "images": [
           {
             "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3",
@@ -606,7 +221,20 @@
         ]
       },
       "release": "not_authorised_by_review",
-      "archon_run": "d67f08e8-2040-4120-8286-24065ac3233a"
+      "archon_run": "d67f08e8-2040-4120-8286-24065ac3233a",
+      "original_review": {
+        "receipt_sha256": "bbd286a85b3d1a6854a2f73e3f5050c594c141fd691a4517afadfc2560edb61f",
+        "archon_run": "d67f08e8-2040-4120-8286-24065ac3233a",
+        "case_sha256": "e8c8fd6ce4521db246b3e9e47e0059c21b90df4395419fcd4cbf0190a2735979",
+        "checked_at": "2026-12-14T00:47:11.710343+00:00"
+      },
+      "post_release": {
+        "release_key": "aeef5c7409c5d81080ac940090f5f79e00d9a197dfba1587aee4d6524ed29ba8",
+        "source_revision": "336029ef3e7952ba64dd612d6ff3f6e6a6468f27",
+        "released_at": "2026-12-14T00:52:26Z",
+        "checked_at": "2026-12-14T00:55:12.558789+00:00",
+        "report_sha256": "665aaf53327563e8dd7ca98d6e4aab88ed044f1cdc419d5aa30d874894af3d08"
+      }
     }
   ]
 }
