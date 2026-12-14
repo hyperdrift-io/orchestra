@@ -6,8 +6,6 @@ import { frenchTractionShareImage } from '@/lib/share-metadata';
 import { PageJsonLd } from '@/site/PageJsonLd';
 import { languageAlternates, ogLocale, otherLocale } from '@/site/traction/routes';
 
-type ContactQuery = Record<string, string | string[] | undefined>;
-export type ContactPageProps = { searchParams: Promise<ContactQuery> };
 export function contactMetadata(language: EnquiryLanguage): Metadata {
   const t = enquiryCopy[language];
   const languages = { en: '/contact', fr: '/fr/contact' };
@@ -20,12 +18,9 @@ export function contactMetadata(language: EnquiryLanguage): Metadata {
     openGraph: { ...base.openGraph, ...locale, images: [frenchTractionShareImage] }, twitter: { ...base.twitter, images: [frenchTractionShareImage] } };
 }
 
-export async function ContactPage({ language, searchParams }: ContactPageProps & { language: EnquiryLanguage }) {
-  const params = await searchParams;
-  const situation = typeof params.situation === 'string' ? params.situation : undefined;
+export function ContactPage({ language }: { language: EnquiryLanguage }) {
   const t = enquiryCopy[language];
   return <section id="contact"><PageJsonLd path={language === 'fr' ? '/fr/contact' : '/contact'} lang={language} name={t.title} description={t.description} /><h1>{t.heading}</h1><p>{t.lede}</p>
-    <EnquiryForm language={language} paused={process.env.MIGRATION_PREVIEW === 'true'} situation={situation}
-      quote={situation === 'subscription'} introduce={situation === 'partnership'} />
+    <EnquiryForm language={language} paused={process.env.MIGRATION_PREVIEW === 'true'} situationFromUrl />
   </section>;
 }

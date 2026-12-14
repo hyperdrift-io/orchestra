@@ -1,6 +1,6 @@
-import { ContactPage, contactMetadata, type ContactPageProps } from '@/components/ContactPage';
+import { ContactPage, contactMetadata } from '@/components/ContactPage';
 
 export const metadata = contactMetadata('fr');
-export default function Page(props: ContactPageProps) {
-  return <ContactPage language="fr" {...props} />;
+export default function Page() {
+  return <ContactPage language="fr" />;
 }
