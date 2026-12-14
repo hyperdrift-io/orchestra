@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 const origin = 'https://hyperdrift.io';
 // Set only from the reviewed live baseline; infra pins this validator separately.
-const TRUSTED_BASELINE_SHA256 = 'b8ff15b49bb343bf77f6034b35a14a449ccd901b57868589ce89d4826b6c0d9b';
+const TRUSTED_BASELINE_SHA256 = '63536f578f319ca684526c6a35c7e557e5e09d3d142289617296c1b17046c951';
 const requiredChecks = ['technical', 'semantic', 'visual', 'sources', 'discovery'];
 const briefKeys = ['reader_question', 'contribution', 'discovery_routes', 'growth_contribution', 'next_step', 'owner', 'follow_up'];
 const hex = /^[a-f0-9]{64}$/;
