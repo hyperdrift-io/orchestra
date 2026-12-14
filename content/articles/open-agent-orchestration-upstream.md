@@ -1,4 +1,4 @@
-We chose the writer and reviewer in a YAML file in our repository. [Archon](https://github.com/coleam00/Archon), the open-source engine that runs the workflow, records what each step did. We can read the draft alongside that record before we decide what to publish.
+We chose the writer and reviewer in a YAML file in our repository. [Archon](https://github.com/coleam00/Archon), the open-source engine that runs the workflow, records what each step did. On the first run for this article, the classification step requested Opus and the run record showed Haiku served it. Reading the YAML alone would have missed that. We can read the draft alongside the run record before we decide what to publish.
 
 That choice should belong to every team running agents. You should be able to change the model for one step, review the workflow like code and inspect what happened in a tool you choose. That takes open formats for the workflow, its run record and the telemetry from model and tool calls. It also means your team decides where those records go.
 
@@ -22,6 +22,6 @@ Archon [merged our change](https://github.com/coleam00/Archon/pull/6437) on 1 De
 
 ## What can your team inspect today?
 
-We can read the workflow that produced this draft and Archon’s record of its runs. We want to follow a change further, from each step into the model and tool calls it made, and keep that history readable when we change providers.
+For this article, we can show the workflow and Archon’s run record. We have yet to trace a recorded step all the way to its model and tool calls in a second system.
 
-Pick one change an agent has already completed for your team. Open the workflow and pick a completed step in its run record. Look for the model call and tool calls made during that step. Can you match their trace or conversation IDs to the record in a second tool? If the trail stops, you know which identifier or export to look for.
+Pick one change an agent has already completed for your team. Open the workflow and pick a completed step in its run record. If your instrumentation exports traces through [OTLP](https://opentelemetry.io/docs/specs/otlp/), open the trace in a second tool. The conversation ID helps you find candidate calls. To tie a call to that particular step, look for a parent–child span link or an explicit step reference. Where the link is missing, the trail stops.
