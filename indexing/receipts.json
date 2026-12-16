@@ -6,11 +6,11 @@
       "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
       "slug": "pinecone-weaviate-chroma-agent-retrieval",
       "content_sha256": "ba40bbbc0ebc17540eca21e8565fa6db83d830a4567846def8e864f14b579d87",
-      "template_sha256": "c5df2dd87dcb61e892e48311578252d2850b22bed99a0e94d604990091e06d14",
-      "manifest_sha256": "28e335029107028ea54b59a6b6e582409210d17c3d13350c8a1a54d24618ef9b",
+      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "manifest_sha256": "93b8183838a723fd151b5be62e3beff0e5008bb8cbda3168104db296d4e35476",
       "case_sha256": "3814566a9e7091b8b8a78c23eecca3e584c5ee681fb704d1fc62f0e0e2234134",
-      "source_revision": "ab5c7e1de515f7e07d74c8891530bc5eba8f1f31",
-      "checked_at": "2026-12-16T00:43:49.931706+00:00",
+      "source_revision": "e22e401c45ae04a1c868d246e9007bba4d00ee17",
+      "checked_at": "2026-12-16T01:05:12.934041+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -121,11 +121,11 @@
         "report_sha256": "665aaf53327563e8dd7ca98d6e4aab88ed044f1cdc419d5aa30d874894af3d08"
       },
       "template_review": {
-        "previous_receipt_sha256": "a428cc080c16fa8aa3cbedd297aba69e848875c9087890327699b3f1e75dad0c",
-        "previous_source_revision": "0208b53110ec1c6761f71f7d918ee3e5dc13f652",
-        "previous_manifest_sha256": "627e46872d04f93e42ab4e5d83d61a2a4081fb83c24700142352eb340226e3a3",
-        "evidence": "indexing/maintenance/traction-growth-20261216/render-preservation.json",
-        "scope": "Removing an example from the Traction panel preserves all article sources, assets and rendered fingerprints. The existing review covers the unchanged article."
+        "previous_receipt_sha256": "7e70cdf6d905e5b93d59fbdbc1c68b7d6cf260a684a6db44dabe0d8a7108b652",
+        "previous_source_revision": "ab5c7e1de515f7e07d74c8891530bc5eba8f1f31",
+        "previous_manifest_sha256": "28e335029107028ea54b59a6b6e582409210d17c3d13350c8a1a54d24618ef9b",
+        "evidence": "indexing/maintenance/traction-semver-20261216/render-preservation.json",
+        "scope": "The semver lock update preserves all article sources, assets and rendered fingerprints. Existing reviews cover the unchanged articles."
       }
     },
     {
@@ -133,11 +133,11 @@
       "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
       "slug": "open-agent-orchestration-upstream",
       "content_sha256": "42f5b92b895a49623ddc757e10b01e508d117a93b8b3c97c90d5142b5041fcd7",
-      "template_sha256": "c5df2dd87dcb61e892e48311578252d2850b22bed99a0e94d604990091e06d14",
-      "manifest_sha256": "28e335029107028ea54b59a6b6e582409210d17c3d13350c8a1a54d24618ef9b",
+      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "manifest_sha256": "93b8183838a723fd151b5be62e3beff0e5008bb8cbda3168104db296d4e35476",
       "case_sha256": "e8c8fd6ce4521db246b3e9e47e0059c21b90df4395419fcd4cbf0190a2735979",
-      "source_revision": "ab5c7e1de515f7e07d74c8891530bc5eba8f1f31",
-      "checked_at": "2026-12-16T00:43:49.931706+00:00",
+      "source_revision": "e22e401c45ae04a1c868d246e9007bba4d00ee17",
+      "checked_at": "2026-12-16T01:05:12.934041+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -243,11 +243,11 @@
         "report_sha256": "665aaf53327563e8dd7ca98d6e4aab88ed044f1cdc419d5aa30d874894af3d08"
       },
       "template_review": {
-        "previous_receipt_sha256": "8b5e1468a267a7359dd802b9253e10138aa5634c080a9841b561c5ddcb3f2784",
-        "previous_source_revision": "0208b53110ec1c6761f71f7d918ee3e5dc13f652",
-        "previous_manifest_sha256": "627e46872d04f93e42ab4e5d83d61a2a4081fb83c24700142352eb340226e3a3",
-        "evidence": "indexing/maintenance/traction-growth-20261216/render-preservation.json",
-        "scope": "Removing an example from the Traction panel preserves all article sources, assets and rendered fingerprints. The existing review covers the unchanged article."
+        "previous_receipt_sha256": "eb1590c79b75a191a0983f8df2c1827c4eeb9a1b357e745a98589610cea36298",
+        "previous_source_revision": "ab5c7e1de515f7e07d74c8891530bc5eba8f1f31",
+        "previous_manifest_sha256": "28e335029107028ea54b59a6b6e582409210d17c3d13350c8a1a54d24618ef9b",
+        "evidence": "indexing/maintenance/traction-semver-20261216/render-preservation.json",
+        "scope": "The semver lock update preserves all article sources, assets and rendered fingerprints. Existing reviews cover the unchanged articles."
       }
     }
   ]

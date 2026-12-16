@@ -1,0 +1,468 @@
+{
+  "release_base": "144c6684e445583e04605a7d427540f0682f690d",
+  "live_base": "1ba8ee634e988c83116aa1f3cbadbfbadb0835eb",
+  "patch": "e22e401c45ae04a1c868d246e9007bba4d00ee17",
+  "observed": "2026-12-16T01:05:12.934041+00:00",
+  "method": "Only the production semver lock changed. Compare the live and preview article responses using growth.indexer.public_fingerprint and their previous review. Compare all eight Traction main elements against the approved withdrawal preview. The first withdrawal candidate did not reach production.",
+  "prior_review": "indexing/maintenance/traction-growth-20261216/render-preservation.json",
+  "template_before": "c5df2dd87dcb61e892e48311578252d2850b22bed99a0e94d604990091e06d14",
+  "template_after": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+  "source_patch_files": [
+    "package-lock.json"
+  ],
+  "source_patch_sha256": "6c7297ad7a47f71857d1eeaa5294237dda8e6174e8cdb9291c602350c2ecaa55",
+  "manifest_sha256": "93b8183838a723fd151b5be62e3beff0e5008bb8cbda3168104db296d4e35476",
+  "source_matches": {
+    "https://hyperdrift.io/articles/delegation-with-boundaries": "fff7060ae4c5c25a78e66a4a85c3a626560c421d35adae04dbca206a88e87ad4",
+    "https://hyperdrift.io/articles/evidence-that-starts-work": "c1706f0d42527e43d571732dd3030208b3a54ffb81614c4346cbc793880b517d",
+    "https://hyperdrift.io/articles/lakebase-vs-document-databases": "57ee561c378eea9afb2b507cbccaaa6b7bfc479716188e6d2d05167e0a4187f5",
+    "https://hyperdrift.io/articles/langchain-databricks-appkit-sse": "e346585b04d4395c9f5935641cbd008d8bb78c6afbcc3ca49f082414bd7d000d",
+    "https://hyperdrift.io/articles/the-first-officer": "f25906bfe7082ad8e923752e6d03b811a4d8181bcf36b3d447d659c481e2b57f",
+    "https://hyperdrift.io/articles/is-ui-holding-us-back": "62f74985bb80909aa492b80d4e15c7352c4659efbfa5b3afc91047267bccdd1f",
+    "https://hyperdrift.io/articles/web-accessibility-can-people-finish": "141b52755003789a3ae6b91930cdfa222612de29c1841135ab089c6903d1ee62",
+    "https://hyperdrift.io/articles/webmcp-actions-on-the-page": "5c7ab3a5238987d8602bd8481adb1cb6e620826c0c5393ba44c76947a10a18b6",
+    "https://hyperdrift.io/articles/hands-free-app-control": "08f95a9b0f10b9986d05e5b396c782239ae1df110e5ede7e08366db69971ec7f",
+    "https://hyperdrift.io/articles/voice-through-mcp": "a063525a3c6c01f298e80cb9af8bb86b68b793bc0e20cb1755a21fdad94e95db",
+    "https://hyperdrift.io/articles/future-ui-keep-your-place": "a326aafc02d493d3f40928a65d63d706f1e369d0848b76c1653f8639b251dfdc",
+    "https://hyperdrift.io/articles/production-led-security-maintenance": "26066604c114c3727dee8ddfeb4485eb20843f9f2c8e02fb459c97d32a1a4aa1",
+    "https://hyperdrift.io/articles/app-operations-after-launch": "6179bf7b22457a9347c30b638a1177ebb425aec80594af5756c09ba70e781b72",
+    "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action": "0e2102721be442e3190a0584e5920662f301749bd3be30c11b728281a98913e4",
+    "https://hyperdrift.io/articles/dspy-reasoning-continuity": "18fe4d1703895362cb265ebc8dbbaba87d0c3c7cd53f9f75402609752c897071",
+    "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id": "6b433a40e0900a4264dbda6283fac9962a205979b2370e5830443415234f2bc5",
+    "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance": "8d3325f55020e96296d0fa99612912eea7aa0e5754b99e8a45835d754ee4db55",
+    "https://hyperdrift.io/articles/alignment-before-rules": "d385916e1360b21b340787479c12e81bf2341624d696f90e5000a3d0c3bb0faa",
+    "https://hyperdrift.io/articles/open-agent-orchestration-upstream": "42f5b92b895a49623ddc757e10b01e508d117a93b8b3c97c90d5142b5041fcd7",
+    "https://hyperdrift.io/articles/too-much-eval-is-evil": "1e0b579ba521f22cf1d34dd5925a85e75c455fb3d583c9071daa6dd984a0e079",
+    "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval": "ba40bbbc0ebc17540eca21e8565fa6db83d830a4567846def8e864f14b579d87"
+  },
+  "articles": [
+    {
+      "url": "https://hyperdrift.io/articles/delegation-with-boundaries",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/delegation-with-boundaries"
+        ],
+        "76da0c4f4f24696686ec33e46303c6a00507647f723b1603c7badca5becfac57"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/delegation-with-boundaries"
+        ],
+        "76da0c4f4f24696686ec33e46303c6a00507647f723b1603c7badca5becfac57"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/evidence-that-starts-work",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/evidence-that-starts-work"
+        ],
+        "621fef65d46ccdeea59d51cec0d319a4ac2af8c595fb4de77d3be31b137d20de"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/evidence-that-starts-work"
+        ],
+        "621fef65d46ccdeea59d51cec0d319a4ac2af8c595fb4de77d3be31b137d20de"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/lakebase-vs-document-databases",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/lakebase-vs-document-databases"
+        ],
+        "bbe5c2f6a3751d16b07303ebb8bf3c9378e9d0d4e8f353074c315a59abec9f1d"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/lakebase-vs-document-databases"
+        ],
+        "bbe5c2f6a3751d16b07303ebb8bf3c9378e9d0d4e8f353074c315a59abec9f1d"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/langchain-databricks-appkit-sse"
+        ],
+        "1907d947c83525e404df8df2212a783679b349b2ca6174566bc18d1115bd6360"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/langchain-databricks-appkit-sse"
+        ],
+        "1907d947c83525e404df8df2212a783679b349b2ca6174566bc18d1115bd6360"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/the-first-officer",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/the-first-officer"
+        ],
+        "6caae78e410d89d9c1f573e34e3c2ce23cab9137a8155d042122d8a59c118082"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/the-first-officer"
+        ],
+        "6caae78e410d89d9c1f573e34e3c2ce23cab9137a8155d042122d8a59c118082"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/is-ui-holding-us-back",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/is-ui-holding-us-back"
+        ],
+        "d9481723368faa61efd2dc3fd015dec33e64de09f668b11b577f853eaba56ec7"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/is-ui-holding-us-back"
+        ],
+        "d9481723368faa61efd2dc3fd015dec33e64de09f668b11b577f853eaba56ec7"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/web-accessibility-can-people-finish"
+        ],
+        "b272e85a407b17b871c59fe703d84628dee8ab187790d5b1f21e622d8b835828"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/web-accessibility-can-people-finish"
+        ],
+        "b272e85a407b17b871c59fe703d84628dee8ab187790d5b1f21e622d8b835828"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/webmcp-actions-on-the-page"
+        ],
+        "db597302d56c1ca2668e6556e0cd7b0d800c1a7d3e7cf72bcdaee444798ed80c"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/webmcp-actions-on-the-page"
+        ],
+        "db597302d56c1ca2668e6556e0cd7b0d800c1a7d3e7cf72bcdaee444798ed80c"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/hands-free-app-control",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/hands-free-app-control"
+        ],
+        "290597195308488831a8c7da861f698fabce9b69d3fa69e8d831b31c6ce96604"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/hands-free-app-control"
+        ],
+        "290597195308488831a8c7da861f698fabce9b69d3fa69e8d831b31c6ce96604"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/voice-through-mcp",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/voice-through-mcp"
+        ],
+        "29bdc782090cca4534740b02b913e07c90850e32b6e56aee0bea2465a6019d7e"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/voice-through-mcp"
+        ],
+        "29bdc782090cca4534740b02b913e07c90850e32b6e56aee0bea2465a6019d7e"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/future-ui-keep-your-place",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/future-ui-keep-your-place"
+        ],
+        "ba8047e86e135ae65f90dc21dd7b6518ccb4227bb556bcb36a89666d4ef942d7"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/future-ui-keep-your-place"
+        ],
+        "ba8047e86e135ae65f90dc21dd7b6518ccb4227bb556bcb36a89666d4ef942d7"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/production-led-security-maintenance",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/production-led-security-maintenance"
+        ],
+        "4b5b83436610c4ae710f566b8361938807e68e6c03a06a89dd1eecdca20fcdd0"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/production-led-security-maintenance"
+        ],
+        "4b5b83436610c4ae710f566b8361938807e68e6c03a06a89dd1eecdca20fcdd0"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/app-operations-after-launch",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/app-operations-after-launch"
+        ],
+        "3bf4cfe515bebd56207d7f262786f8cf6d34eced0962a6265c7ec25f5a0a344d"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/app-operations-after-launch"
+        ],
+        "3bf4cfe515bebd56207d7f262786f8cf6d34eced0962a6265c7ec25f5a0a344d"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action"
+        ],
+        "a8b66b5e9d8193e5d6ac6f4087de1582d770bd6fa49b8c756474fba524978e9d"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action"
+        ],
+        "a8b66b5e9d8193e5d6ac6f4087de1582d770bd6fa49b8c756474fba524978e9d"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/dspy-reasoning-continuity",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/dspy-reasoning-continuity"
+        ],
+        "6727400cb2d2ecca94b3796c7f7c9df8262ba1e0b92bc0df08aeac96ac683bd1"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/dspy-reasoning-continuity"
+        ],
+        "6727400cb2d2ecca94b3796c7f7c9df8262ba1e0b92bc0df08aeac96ac683bd1"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id"
+        ],
+        "53b966a57c290a3dc075813451b1b5343ef13331f2ab5fd79f4319773741d6ac"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id"
+        ],
+        "53b966a57c290a3dc075813451b1b5343ef13331f2ab5fd79f4319773741d6ac"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance"
+        ],
+        "37982df813e6fd2ecb864c4c8f571ac878a22ea998352d8edf41e98b4b563bfe"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance"
+        ],
+        "37982df813e6fd2ecb864c4c8f571ac878a22ea998352d8edf41e98b4b563bfe"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/alignment-before-rules",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/alignment-before-rules"
+        ],
+        "224bf92b64568fc195a20def894250d4a926f3909b1b812144e54b2a811c1eff"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/alignment-before-rules"
+        ],
+        "224bf92b64568fc195a20def894250d4a926f3909b1b812144e54b2a811c1eff"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/open-agent-orchestration-upstream"
+        ],
+        "6dcbe3acfb05304d378e004f4bdefee0b37e2118df02f715140d277d192a6a96"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/open-agent-orchestration-upstream"
+        ],
+        "6dcbe3acfb05304d378e004f4bdefee0b37e2118df02f715140d277d192a6a96"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/too-much-eval-is-evil",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/too-much-eval-is-evil"
+        ],
+        "78352d38119d3cd1a6a3b01004fabd678d91245e8d217fc014a7ec183ba0e3cf"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/too-much-eval-is-evil"
+        ],
+        "78352d38119d3cd1a6a3b01004fabd678d91245e8d217fc014a7ec183ba0e3cf"
+      ],
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
+      "live": [
+        200,
+        [
+          "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval"
+        ],
+        "702aa0a0726bb17a41376d9e529b6fd54cbef90769417ffda1f0215e17a289c0"
+      ],
+      "preview": [
+        200,
+        [
+          "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval"
+        ],
+        "702aa0a0726bb17a41376d9e529b6fd54cbef90769417ffda1f0215e17a289c0"
+      ],
+      "passed": true
+    }
+  ],
+  "traction_routes": [
+    {
+      "url": "https://hyperdrift.io/traction",
+      "expected_page_sha256": "5a7863d826dbbfa16d7066c09ddd352e963da5fc9da7ac8db0fef4d8cbb83885",
+      "preview_page_sha256": "5a7863d826dbbfa16d7066c09ddd352e963da5fc9da7ac8db0fef4d8cbb83885",
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/traction/how-it-works",
+      "expected_page_sha256": "4ddd997337e41ce132ef8a0f629df17836a7686c7ce98c11fa14b5913019529a",
+      "preview_page_sha256": "4ddd997337e41ce132ef8a0f629df17836a7686c7ce98c11fa14b5913019529a",
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/traction/partnership",
+      "expected_page_sha256": "7cd8d2235507d0afaadff80adcb26d4a41363276536ec2c5d923a1a202fe42eb",
+      "preview_page_sha256": "7cd8d2235507d0afaadff80adcb26d4a41363276536ec2c5d923a1a202fe42eb",
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/os",
+      "expected_page_sha256": "50dc99169ec414c3ab52bb405629cdd04bc4867904db897d025e73181cfbca69",
+      "preview_page_sha256": "50dc99169ec414c3ab52bb405629cdd04bc4867904db897d025e73181cfbca69",
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/fr/traction",
+      "expected_page_sha256": "b9dd276fa59cd31272ab847faa74016b5439db49208941aaf1b40ea614857409",
+      "preview_page_sha256": "b9dd276fa59cd31272ab847faa74016b5439db49208941aaf1b40ea614857409",
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/fr/traction/how-it-works",
+      "expected_page_sha256": "496febaa59c60da24ae3ae338894f440cac54846f7d48b24d23f684f5af5acd6",
+      "preview_page_sha256": "496febaa59c60da24ae3ae338894f440cac54846f7d48b24d23f684f5af5acd6",
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/fr/traction/partnership",
+      "expected_page_sha256": "a820e2bd96b6552053b6e7c18d43e519700afe2166df716ce58ba64c520bbec9",
+      "preview_page_sha256": "a820e2bd96b6552053b6e7c18d43e519700afe2166df716ce58ba64c520bbec9",
+      "passed": true
+    },
+    {
+      "url": "https://hyperdrift.io/fr/os",
+      "expected_page_sha256": "e85bc47c5e0d1e7088289d58b4b9253bcc4b538dea990f7af2daa75b0e9c5ed2",
+      "preview_page_sha256": "e85bc47c5e0d1e7088289d58b4b9253bcc4b538dea990f7af2daa75b0e9c5ed2",
+      "passed": true
+    }
+  ]
+}
