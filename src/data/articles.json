@@ -1083,7 +1083,7 @@
       "height": 900
     },
     "shareArtworkOnly": true,
-    "updatedAt": "2026-11-18T01:48:36Z",
+    "updatedAt": "2026-12-16T12:00:00Z",
     "figures": [
       {
         "kind": "editorial",
@@ -1522,7 +1522,7 @@
     "visualization": {
       "kind": "retrieval-bench",
       "takeaway": "Filtered vector search tied on all four stores. Adding keyword search improved three scores and lowered pgvector’s.",
-      "description": "Mean reciprocal rank for pgvector, Pinecone, Weaviate and Chroma on 41 labelled questions built from Hydra’s Sentinel workload, over a 365-chunk store with the same Jina v4 vectors in each. With Sentinel’s filters for kind, protocol, status and freshness, dense search scored 0.947 on every store, against 0.785 on unfiltered pgvector with the same vectors and 0.811 for Hydra’s original 2048-dimension exact search. Hybrid search with filters reached 1.000 on Pinecone and on Chroma with our own BM25, 0.988 on Weaviate and 0.915 on pgvector, whose full-text ranking is not BM25. Without filters, hybrid search fell to between 0.581 and 0.789. Pinecone ran in AWS us-east-1 and was queried from London; the other stores ran locally.",
+      "description": "Mean reciprocal rank for pgvector, Pinecone, Weaviate and Chroma on 41 labelled questions built from Hydra’s Sentinel workload, over a 365-chunk store with the same Jina v4 vectors in each. With Sentinel’s filters for kind, protocol, status and freshness, dense search scored 0.947 on every store, against 0.785 on unfiltered pgvector with the same vectors and 0.811 for Hydra’s original 2048-dimension exact search. The setup made a dense tie likely: the same vectors in each store, pgvector at half precision, and a median of 17 candidates per question after filtering. Hybrid search with filters reached 1.000 on Pinecone and on Chroma, 0.988 on Weaviate and 0.915 on pgvector, whose full-text ranking is not BM25. Only Weaviate’s hybrid score is the store’s own fusion; pgvector, Pinecone and Chroma were fused by our reciprocal rank fusion code, Chroma with BM25 we computed. Without filters, hybrid search fell to between 0.581 and 0.789. Latency is left out because it isn’t comparable: Pinecone ran in AWS us-east-1 and was queried from London, while the other stores ran on the same machine.",
       "sources": [
         {
           "label": "Pinecone hybrid search",
@@ -1537,7 +1537,7 @@
           "url": "https://www.trychroma.com/project/sparse-vector-search"
         }
       ],
-      "reviewed": "2026-12-01",
+      "reviewed": "2026-12-16",
       "evidenceLabel": "Our benchmark, run 30 November 2026"
     },
     "heroImage": {
@@ -1548,6 +1548,7 @@
     },
     "shareArtworkOnly": true,
     "publishedAt": "2026-12-14T00:00:00Z",
+    "updatedAt": "2026-12-16T12:00:00Z",
     "order": 25
   },
   {
