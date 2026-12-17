@@ -1,0 +1,551 @@
+{
+ "live_release": "orchestra-22a05c2036f6-20261216T0112",
+ "live_base": "22a05c2036f6f5687ac55afe153ee3948fec76ab",
+ "candidate": "b7a14c9aef4d9b1ac9433089acf94674c0b77790",
+ "observed": "2026-12-17T05:40:11+00:00",
+ "method": "Loopback production build of b7a14c9 (next build under Node 22, ARTICLE_PREVIEW=false in .next/required-server-files.json), served with next start on 127.0.0.1:3917. Each of the 20 public articles read live with growth.indexer fetch_public and on loopback with preview_fetcher; every field of the public_fingerprint surface compared, and the og:image bytes fetched from both. Every article's content_sha256 equals its baseline entry, so article source and catalogue entry are unchanged. Every live and candidate fingerprint equals the earlier comparisons in render-preservation.json, render-amendment.json and the e6c1ec0 pass, so neither live nor these renders moved when b7a14c9 changed the shared source notes.",
+ "template_after": "59efdacd2574bf1aaa7d63b5197d81b5b98bb90726f7aee18b33f536964a0a2f",
+ "template_files_changed_since_e6c1ec0": [
+  "src/lib/article-source-notes.ts"
+ ],
+ "articles": [
+  {
+   "url": "https://hyperdrift.io/articles/delegation-with-boundaries",
+   "template_before": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+   "live_fingerprint": "76da0c4f4f24696686ec33e46303c6a00507647f723b1603c7badca5becfac57",
+   "candidate_fingerprint": "76da0c4f4f24696686ec33e46303c6a00507647f723b1603c7badca5becfac57",
+   "fingerprints_equal": true,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/delegation-with-boundaries/opengraph-image?v=44cdd6384479",
+    "candidate_url": "https://hyperdrift.io/articles/delegation-with-boundaries/opengraph-image?v=44cdd6384479",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "d1f5d63f2ceac60fee60bdf9f24be2a305ecae962db8ef0225a374a087b24949",
+    "candidate_sha256": "d1f5d63f2ceac60fee60bdf9f24be2a305ecae962db8ef0225a374a087b24949",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "release-main-20261217-vector",
+   "decision": "amended: template only"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/evidence-that-starts-work",
+   "template_before": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+   "live_fingerprint": "621fef65d46ccdeea59d51cec0d319a4ac2af8c595fb4de77d3be31b137d20de",
+   "candidate_fingerprint": "621fef65d46ccdeea59d51cec0d319a4ac2af8c595fb4de77d3be31b137d20de",
+   "fingerprints_equal": true,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/evidence-that-starts-work/opengraph-image?v=2fa7c5088250",
+    "candidate_url": "https://hyperdrift.io/articles/evidence-that-starts-work/opengraph-image?v=2fa7c5088250",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "2129d61117fc4752b60a388e7807d5f5e82b917350c7039c7f3c3669ad60870b",
+    "candidate_sha256": "2129d61117fc4752b60a388e7807d5f5e82b917350c7039c7f3c3669ad60870b",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "release-main-20261217-vector",
+   "decision": "amended: template only"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/lakebase-vs-document-databases",
+   "template_before": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+   "live_fingerprint": "bbe5c2f6a3751d16b07303ebb8bf3c9378e9d0d4e8f353074c315a59abec9f1d",
+   "candidate_fingerprint": "bbe5c2f6a3751d16b07303ebb8bf3c9378e9d0d4e8f353074c315a59abec9f1d",
+   "fingerprints_equal": true,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/lakebase-vs-document-databases/opengraph-image?v=6b9684ef7acb",
+    "candidate_url": "https://hyperdrift.io/articles/lakebase-vs-document-databases/opengraph-image?v=6b9684ef7acb",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "ed14bf0a7fe9a5356ef93f4fdabe3090875d8dcf8db641d0856b9fd8ae956505",
+    "candidate_sha256": "ed14bf0a7fe9a5356ef93f4fdabe3090875d8dcf8db641d0856b9fd8ae956505",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "release-main-20261217-vector",
+   "decision": "amended: template only"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse",
+   "template_before": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+   "live_fingerprint": "1907d947c83525e404df8df2212a783679b349b2ca6174566bc18d1115bd6360",
+   "candidate_fingerprint": "1907d947c83525e404df8df2212a783679b349b2ca6174566bc18d1115bd6360",
+   "fingerprints_equal": true,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse/opengraph-image?v=bdc75d4ee210",
+    "candidate_url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse/opengraph-image?v=bdc75d4ee210",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "efd9ceb04888ac6535bfa2565968e447e89748879e137519ef22c9e02826324c",
+    "candidate_sha256": "efd9ceb04888ac6535bfa2565968e447e89748879e137519ef22c9e02826324c",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "release-main-20261217-vector",
+   "decision": "amended: template only"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/the-first-officer",
+   "template_before": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+   "live_fingerprint": "6caae78e410d89d9c1f573e34e3c2ce23cab9137a8155d042122d8a59c118082",
+   "candidate_fingerprint": "6caae78e410d89d9c1f573e34e3c2ce23cab9137a8155d042122d8a59c118082",
+   "fingerprints_equal": true,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/the-first-officer/opengraph-image?v=a901cad70f17",
+    "candidate_url": "https://hyperdrift.io/articles/the-first-officer/opengraph-image?v=a901cad70f17",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "71848463a9d459e170033bcb32a35cbfbb1d9f742aa10af645668d6742564482",
+    "candidate_sha256": "71848463a9d459e170033bcb32a35cbfbb1d9f742aa10af645668d6742564482",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "release-main-20261217-vector",
+   "decision": "amended: template only"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/is-ui-holding-us-back",
+   "template_before": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+   "live_fingerprint": "d9481723368faa61efd2dc3fd015dec33e64de09f668b11b577f853eaba56ec7",
+   "candidate_fingerprint": "692a6aaefc0ad285d229377b72a8e3c9a0c41e6c32c529734a88abb4c7ca3389",
+   "fingerprints_equal": false,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/is-ui-holding-us-back/opengraph-image?v=4809e762b5a1",
+    "candidate_url": "https://hyperdrift.io/articles/is-ui-holding-us-back/opengraph-image?v=4809e762b5a1",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "fea219acbc49190b068985af6a596919a651e3f299e200d925829a15df5cfe92",
+    "candidate_sha256": "fea219acbc49190b068985af6a596919a651e3f299e200d925829a15df5cfe92",
+    "bytes_equal": true
+   },
+   "changed_fields": {
+    "jsonld": [
+     "@@ -73,5 +73,11 @@",
+     "       \"@type\": \"ListItem\",",
+     "+      \"item\": \"https://hyperdrift.io/articles/ui-accessibility\",",
+     "+      \"name\": \"The future of UI and accessibility\",",
+     "+      \"position\": 2",
+     "+     },",
+     "+     {",
+     "+      \"@type\": \"ListItem\",",
+     "       \"item\": \"https://hyperdrift.io/articles/is-ui-holding-us-back\",",
+     "       \"name\": \"Is UI holding us back?\",",
+     "-      \"position\": 2",
+     "+      \"position\": 3",
+     "      }"
+    ]
+   },
+   "entry": "release-main-20261217-vector",
+   "decision": "amended: series hub breadcrumb only, as approved on preview on 17 December 2026"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish",
+   "template_before": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+   "live_fingerprint": "b272e85a407b17b871c59fe703d84628dee8ab187790d5b1f21e622d8b835828",
+   "candidate_fingerprint": "0eb4f8942d96f74b2b3f99d548aa6c802f0f1fe812c82736c30ad7dab30c2e22",
+   "fingerprints_equal": false,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish/opengraph-image?v=52aec8a77aff",
+    "candidate_url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish/opengraph-image?v=52aec8a77aff",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "c6d2d45fbdd54de3f79025991fa02b1b1a17dd59cc28540008198039c1155d04",
+    "candidate_sha256": "c6d2d45fbdd54de3f79025991fa02b1b1a17dd59cc28540008198039c1155d04",
+    "bytes_equal": true
+   },
+   "changed_fields": {
+    "jsonld": [
+     "@@ -73,5 +73,11 @@",
+     "       \"@type\": \"ListItem\",",
+     "+      \"item\": \"https://hyperdrift.io/articles/ui-accessibility\",",
+     "+      \"name\": \"The future of UI and accessibility\",",
+     "+      \"position\": 2",
+     "+     },",
+     "+     {",
+     "+      \"@type\": \"ListItem\",",
+     "       \"item\": \"https://hyperdrift.io/articles/web-accessibility-can-people-finish\",",
+     "       \"name\": \"Web accessibility: can people finish the job?\",",
+     "-      \"position\": 2",
+     "+      \"position\": 3",
+     "      }"
+    ]
+   },
+   "entry": "release-main-20261217-vector",
+   "decision": "amended: series hub breadcrumb only, as approved on preview on 17 December 2026"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page",
+   "template_before": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+   "live_fingerprint": "db597302d56c1ca2668e6556e0cd7b0d800c1a7d3e7cf72bcdaee444798ed80c",
+   "candidate_fingerprint": "982743763a79b43beba70808c953e426076ab305a40913022f4b392ea77f5104",
+   "fingerprints_equal": false,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page/opengraph-image?v=a35d88a4ed8d",
+    "candidate_url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page/opengraph-image?v=a35d88a4ed8d",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "9b320f2ba152f11620857094b54174e69df7ce2cf8cb008c52b9587069112141",
+    "candidate_sha256": "9b320f2ba152f11620857094b54174e69df7ce2cf8cb008c52b9587069112141",
+    "bytes_equal": true
+   },
+   "changed_fields": {
+    "jsonld": [
+     "@@ -73,5 +73,11 @@",
+     "       \"@type\": \"ListItem\",",
+     "+      \"item\": \"https://hyperdrift.io/articles/ui-accessibility\",",
+     "+      \"name\": \"The future of UI and accessibility\",",
+     "+      \"position\": 2",
+     "+     },",
+     "+     {",
+     "+      \"@type\": \"ListItem\",",
+     "       \"item\": \"https://hyperdrift.io/articles/webmcp-actions-on-the-page\",",
+     "       \"name\": \"Stop making agents hunt for buttons\",",
+     "-      \"position\": 2",
+     "+      \"position\": 3",
+     "      }"
+    ]
+   },
+   "entry": "release-main-20261217-vector",
+   "decision": "amended: series hub breadcrumb only, as approved on preview on 17 December 2026"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/hands-free-app-control",
+   "template_before": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+   "live_fingerprint": "290597195308488831a8c7da861f698fabce9b69d3fa69e8d831b31c6ce96604",
+   "candidate_fingerprint": "58dcd3dfbdedbff8987ba817743b38311971b8f39eb40ebc20c6e53b102cabc1",
+   "fingerprints_equal": false,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/hands-free-app-control/opengraph-image?v=ee37b8ed0f1c",
+    "candidate_url": "https://hyperdrift.io/articles/hands-free-app-control/opengraph-image?v=ee37b8ed0f1c",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "a4c609890d75a5bb37046b577aee8cf749429989ca018e7f05186f3777d153ce",
+    "candidate_sha256": "a4c609890d75a5bb37046b577aee8cf749429989ca018e7f05186f3777d153ce",
+    "bytes_equal": true
+   },
+   "changed_fields": {
+    "jsonld": [
+     "@@ -73,5 +73,11 @@",
+     "       \"@type\": \"ListItem\",",
+     "+      \"item\": \"https://hyperdrift.io/articles/ui-accessibility\",",
+     "+      \"name\": \"The future of UI and accessibility\",",
+     "+      \"position\": 2",
+     "+     },",
+     "+     {",
+     "+      \"@type\": \"ListItem\",",
+     "       \"item\": \"https://hyperdrift.io/articles/hands-free-app-control\",",
+     "       \"name\": \"A spoken promise is not a completed action\",",
+     "-      \"position\": 2",
+     "+      \"position\": 3",
+     "      }"
+    ]
+   },
+   "entry": "release-main-20261217-vector",
+   "decision": "amended: series hub breadcrumb only, as approved on preview on 17 December 2026"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/voice-through-mcp",
+   "template_before": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+   "live_fingerprint": "29bdc782090cca4534740b02b913e07c90850e32b6e56aee0bea2465a6019d7e",
+   "candidate_fingerprint": "a8fdf7271c7a8686aecbc553ec48f798ecadeeb8be9eb3a148cfedfe6b22a818",
+   "fingerprints_equal": false,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/voice-through-mcp/opengraph-image?v=15d31a3c4606",
+    "candidate_url": "https://hyperdrift.io/articles/voice-through-mcp/opengraph-image?v=15d31a3c4606",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "c8ecf555f805d890c2cb406d141f711fcdb853e806796fca0619b93d589f5974",
+    "candidate_sha256": "c8ecf555f805d890c2cb406d141f711fcdb853e806796fca0619b93d589f5974",
+    "bytes_equal": true
+   },
+   "changed_fields": {
+    "jsonld": [
+     "@@ -73,5 +73,11 @@",
+     "       \"@type\": \"ListItem\",",
+     "+      \"item\": \"https://hyperdrift.io/articles/ui-accessibility\",",
+     "+      \"name\": \"The future of UI and accessibility\",",
+     "+      \"position\": 2",
+     "+     },",
+     "+     {",
+     "+      \"@type\": \"ListItem\",",
+     "       \"item\": \"https://hyperdrift.io/articles/voice-through-mcp\",",
+     "       \"name\": \"Say the job once. Keep control of the result.\",",
+     "-      \"position\": 2",
+     "+      \"position\": 3",
+     "      }"
+    ]
+   },
+   "entry": "release-main-20261217-vector",
+   "decision": "amended: series hub breadcrumb only, as approved on preview on 17 December 2026"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/future-ui-keep-your-place",
+   "template_before": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+   "live_fingerprint": "ba8047e86e135ae65f90dc21dd7b6518ccb4227bb556bcb36a89666d4ef942d7",
+   "candidate_fingerprint": "f26d8dc485b5769df71bcc32b18c100aa711f7ef9e65e2394f8c1369300aee04",
+   "fingerprints_equal": false,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/future-ui-keep-your-place/opengraph-image?v=6791b4da05a4",
+    "candidate_url": "https://hyperdrift.io/articles/future-ui-keep-your-place/opengraph-image?v=6791b4da05a4",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "0d63a4f06076209f682ee72d2fd58bb03c98b8efdc15fe0c77c5b2e8d3a29fce",
+    "candidate_sha256": "0d63a4f06076209f682ee72d2fd58bb03c98b8efdc15fe0c77c5b2e8d3a29fce",
+    "bytes_equal": true
+   },
+   "changed_fields": {
+    "jsonld": [
+     "@@ -73,5 +73,11 @@",
+     "       \"@type\": \"ListItem\",",
+     "+      \"item\": \"https://hyperdrift.io/articles/ui-accessibility\",",
+     "+      \"name\": \"The future of UI and accessibility\",",
+     "+      \"position\": 2",
+     "+     },",
+     "+     {",
+     "+      \"@type\": \"ListItem\",",
+     "       \"item\": \"https://hyperdrift.io/articles/future-ui-keep-your-place\",",
+     "       \"name\": \"Your work should survive a change of interface\",",
+     "-      \"position\": 2",
+     "+      \"position\": 3",
+     "      }"
+    ]
+   },
+   "entry": "release-main-20261217-vector",
+   "decision": "amended: series hub breadcrumb only, as approved on preview on 17 December 2026"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/production-led-security-maintenance",
+   "template_before": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+   "live_fingerprint": "4b5b83436610c4ae710f566b8361938807e68e6c03a06a89dd1eecdca20fcdd0",
+   "candidate_fingerprint": "4b5b83436610c4ae710f566b8361938807e68e6c03a06a89dd1eecdca20fcdd0",
+   "fingerprints_equal": true,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/production-led-security-maintenance/opengraph-image?v=3919eaf25718",
+    "candidate_url": "https://hyperdrift.io/articles/production-led-security-maintenance/opengraph-image?v=3919eaf25718",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "bb96a5733530711576981b211a587aa5ff5d4063ede078fc88045a49bd633cb5",
+    "candidate_sha256": "bb96a5733530711576981b211a587aa5ff5d4063ede078fc88045a49bd633cb5",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "release-main-20261217-reverted",
+   "decision": "amended: template only"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/app-operations-after-launch",
+   "template_before": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+   "live_fingerprint": "3bf4cfe515bebd56207d7f262786f8cf6d34eced0962a6265c7ec25f5a0a344d",
+   "candidate_fingerprint": "3bf4cfe515bebd56207d7f262786f8cf6d34eced0962a6265c7ec25f5a0a344d",
+   "fingerprints_equal": true,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/app-operations-after-launch/opengraph-image?v=eb1dbe535fec",
+    "candidate_url": "https://hyperdrift.io/articles/app-operations-after-launch/opengraph-image?v=eb1dbe535fec",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "465b32e2071d96251933fff5524bda84d18340002be0dd15fc38210be9b622b2",
+    "candidate_sha256": "465b32e2071d96251933fff5524bda84d18340002be0dd15fc38210be9b622b2",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "release-main-20261217-reverted",
+   "decision": "amended: template only"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action",
+   "template_before": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+   "live_fingerprint": "a8b66b5e9d8193e5d6ac6f4087de1582d770bd6fa49b8c756474fba524978e9d",
+   "candidate_fingerprint": "a8b66b5e9d8193e5d6ac6f4087de1582d770bd6fa49b8c756474fba524978e9d",
+   "fingerprints_equal": true,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action/opengraph-image?v=952bf8a1e9be",
+    "candidate_url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action/opengraph-image?v=952bf8a1e9be",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "ddcee8eaef80be7be33ec236299d6807311d5f93ee0d6eb005ed720ccf325251",
+    "candidate_sha256": "ddcee8eaef80be7be33ec236299d6807311d5f93ee0d6eb005ed720ccf325251",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "release-main-20261217-vector",
+   "decision": "amended: template only"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/dspy-reasoning-continuity",
+   "template_before": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+   "live_fingerprint": "6727400cb2d2ecca94b3796c7f7c9df8262ba1e0b92bc0df08aeac96ac683bd1",
+   "candidate_fingerprint": "6d99c3237eef8909e7b26e34234887f462bbb93d9250570ce657c134ade1675f",
+   "fingerprints_equal": false,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/dspy-reasoning-continuity/opengraph-image?v=78e49b02a6b9",
+    "candidate_url": "https://hyperdrift.io/articles/dspy-reasoning-continuity/opengraph-image?v=78e49b02a6b9",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "0ea2f0399d030411e8bfc44aa89faab4a58824961503956797f9984df83fa806",
+    "candidate_sha256": "0ea2f0399d030411e8bfc44aa89faab4a58824961503956797f9984df83fa806",
+    "bytes_equal": true
+   },
+   "changed_fields": {
+    "article_links": [
+     "@@ -14,2 +14,3 @@",
+     "  \"#p-wuviei\",",
+     "+ \"https://github.com/stanfordnlp/dspy/issues/10675\",",
+     "  \"#p-8edgs1\",",
+     "@@ -19,5 +20,10 @@",
+     "  \"#p-1ui7ef\",",
+     "+ \"https://github.com/stanfordnlp/dspy/issues/10675\",",
+     "+ \"https://github.com/stanfordnlp/dspy/tree/25162c4fc05c2d2d019b0ffb5b6b2a9f315ec007\",",
+     "  \"#what-did-our-example-show\",",
+     "  \"#p-gu01sb\",",
+     "+ \"https://github.com/stanfordnlp/dspy/tree/25162c4fc05c2d2d019b0ffb5b6b2a9f315ec007\",",
+     "  \"#p-epeded\",",
+     "+ \"https://github.com/stanfordnlp/dspy/issues/10675\",",
+     "+ \"https://github.com/stanfordnlp/dspy/issues/10675#issuecomment-6321503189\",",
+     "  \"#p-fx7uci\","
+    ]
+   },
+   "entry": "release-main-20261217-reverted",
+   "decision": "amended: five citations render as links (three URLs), accepted by the lead on 17 December 2026"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id",
+   "template_before": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+   "live_fingerprint": "53b966a57c290a3dc075813451b1b5343ef13331f2ab5fd79f4319773741d6ac",
+   "candidate_fingerprint": "53b966a57c290a3dc075813451b1b5343ef13331f2ab5fd79f4319773741d6ac",
+   "fingerprints_equal": true,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id/opengraph-image?v=c4f43920862a",
+    "candidate_url": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id/opengraph-image?v=c4f43920862a",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "ec55952cf0a0550dab28c0506eb7cbf0ff7a00648d42da1fb0bf9a2e13dbfaef",
+    "candidate_sha256": "ec55952cf0a0550dab28c0506eb7cbf0ff7a00648d42da1fb0bf9a2e13dbfaef",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "release-main-20261217-reverted",
+   "decision": "amended: template only"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance",
+   "template_before": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+   "live_fingerprint": "37982df813e6fd2ecb864c4c8f571ac878a22ea998352d8edf41e98b4b563bfe",
+   "candidate_fingerprint": "37982df813e6fd2ecb864c4c8f571ac878a22ea998352d8edf41e98b4b563bfe",
+   "fingerprints_equal": true,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance/opengraph-image?v=e21f9a5e5ffa",
+    "candidate_url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance/opengraph-image?v=e21f9a5e5ffa",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "e273395a05b9d5d84cdb1735feb8dcbffe99b9ca3093913f021b524b597c95fe",
+    "candidate_sha256": "e273395a05b9d5d84cdb1735feb8dcbffe99b9ca3093913f021b524b597c95fe",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "release-main-20261217-vector",
+   "decision": "amended: template only"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/alignment-before-rules",
+   "template_before": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+   "live_fingerprint": "224bf92b64568fc195a20def894250d4a926f3909b1b812144e54b2a811c1eff",
+   "candidate_fingerprint": "224bf92b64568fc195a20def894250d4a926f3909b1b812144e54b2a811c1eff",
+   "fingerprints_equal": true,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/alignment-before-rules/opengraph-image?v=f99957582978",
+    "candidate_url": "https://hyperdrift.io/articles/alignment-before-rules/opengraph-image?v=f99957582978",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "b4e6cf20a35903e9f9ae9cbdfbf8d6632824d100fc2815749430f94476466808",
+    "candidate_sha256": "b4e6cf20a35903e9f9ae9cbdfbf8d6632824d100fc2815749430f94476466808",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "release-main-20261217-vector",
+   "decision": "amended: template only"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
+   "template_before": "cb412bb55cc48a9e74dd18e04b3ec396402de0255fa5205cb9c678a43c261536",
+   "live_fingerprint": "6dcbe3acfb05304d378e004f4bdefee0b37e2118df02f715140d277d192a6a96",
+   "candidate_fingerprint": "e83c80701c6b46ac46810ea1011144ec7ec42a6bbaf3d508b6c831015e7c262e",
+   "fingerprints_equal": false,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3",
+    "candidate_url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "bd1a378fddfc580c522a2f8ad9e0ccaef35bbe0f23fa8ff2b01ebff184232b13",
+    "candidate_sha256": "bd1a378fddfc580c522a2f8ad9e0ccaef35bbe0f23fa8ff2b01ebff184232b13",
+    "bytes_equal": true
+   },
+   "changed_fields": {
+    "article_links": [
+     "@@ -19,2 +19,3 @@",
+     "  \"/articles/opentelemetry-genai-conversation-id\",",
+     "+ \"https://github.com/open-telemetry/semantic-conventions-genai/releases/tag/v0.1.0\",",
+     "  \"#p-1t5iprd\","
+    ],
+    "meta": [
+     "@@ -1,5 +1,2 @@",
+     " {",
+     "- \"article:author\": [",
+     "-  \"Yann VR\"",
+     "- ],",
+     "  \"article:modified_time\": ["
+    ],
+    "jsonld": [
+     "@@ -40,4 +40,4 @@",
+     "     \"author\": {",
+     "-     \"@type\": \"Person\",",
+     "-     \"name\": \"Yann VR\",",
+     "+     \"@type\": \"Organization\",",
+     "+     \"name\": \"Hyperdrift\",",
+     "      \"url\": \"https://hyperdrift.io\""
+    ]
+   },
+   "entry": "release-main-20261217-reverted",
+   "decision": "amended: v0.1.0 link and Hyperdrift as structured author, accepted by the lead on 17 December 2026"
+  },
+  {
+   "url": "https://hyperdrift.io/articles/too-much-eval-is-evil",
+   "template_before": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+   "live_fingerprint": "78352d38119d3cd1a6a3b01004fabd678d91245e8d217fc014a7ec183ba0e3cf",
+   "candidate_fingerprint": "78352d38119d3cd1a6a3b01004fabd678d91245e8d217fc014a7ec183ba0e3cf",
+   "fingerprints_equal": true,
+   "article_text_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/too-much-eval-is-evil/opengraph-image?v=d88d97ad1a7b",
+    "candidate_url": "https://hyperdrift.io/articles/too-much-eval-is-evil/opengraph-image?v=d88d97ad1a7b",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "d81770dcdf277d57f1fe7ce49eafc17ad6f743f5cce268b268c6f30801736035",
+    "candidate_sha256": "d81770dcdf277d57f1fe7ce49eafc17ad6f743f5cce268b268c6f30801736035",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "release-main-20261217-vector",
+   "decision": "amended: template only"
+  }
+ ]
+}

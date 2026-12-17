@@ -330,6 +330,328 @@
       },
       "release": "not_authorised_by_review",
       "archon_run": "cb9ac46e-cf70-4a57-96fa-a278fc2fcec3"
+    },
+    {
+      "schema_version": 1,
+      "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
+      "slug": "pinecone-weaviate-chroma-agent-retrieval",
+      "content_sha256": "c2511d26220573013f0b8615326711123f8712c33425f4989e524ff009c4aa04",
+      "template_sha256": "59efdacd2574bf1aaa7d63b5197d81b5b98bb90726f7aee18b33f536964a0a2f",
+      "manifest_sha256": "5568aacfe80e14fe02a1dc4238e9f91e36ee0158aefb1374bb5d0576affe7b86",
+      "case_sha256": "fb7d5c768d215eff782f17d02431b32f65e4de61df981b41d6565397af540f70",
+      "source_revision": "b7a14c9aef4d9b1ac9433089acf94674c0b77790",
+      "checked_at": "2026-12-17T05:47:41.990582+00:00",
+      "verdict": "ready",
+      "checks": {
+        "technical": {
+          "status": "pass",
+          "evidence": "Rendered metadata, retrieval, assets and discovery checks have no observed blocker."
+        },
+        "semantic": {
+          "status": "pass",
+          "evidence": "“The top answer was the snapshot from 1 September. Today’s came second.” That opening earns the recommendation: test eligibility on the current store before migrating. On the same 1024-dimensional vectors, filtering took pgvector from 0.785 to 0.947 MRR; all four filtered dense runs tied, with only 17 eligible chunks for the median question. The article distinguishes Sentinel’s retrieval task, Hydra’s choice of Weaviate for native fusion and local development, and the reader’s own decision. Its latest-row-by-pool-ID control is a useful next step, not a claimed result. The description scopes the comparison to 41 questions; the body explains that first-relevant rank does not measure coverage of open votes, London-to-US latency cannot rank the engines, and the private Hydra run is the team’s own account."
+        },
+        "visual": {
+          "status": "pass",
+          "evidence": "Inspected all three supplied images with view_image. The served share PNG (?v=64dadd927975) fits the entire sieve scene between narrow dark side margins: the gold rim, ivory cards, five boxes and single mint-edged card below are all visible. There is no overlaid headline to clip. The hero JPG shows the full landscape composition; the separate foreground card reads clearly against the dark tray. Both communicate filtering, not a count or ranking of the tested stores. The wide mesh render keeps the mint library, gold magnifier and pale clock together in the centre with ample space on either side. The wirework makes the magnifier less distinct than the clock, but no symbol is cut off. It illustrates retrieval and freshness without carrying evidence the reader must decipher."
+        },
+        "sources": {
+          "status": "pass",
+          "evidence": "The results table at verified commit 412c966 reports filtered hybrid MRR of 1.000 for Pinecone and Chroma, 0.988 for Weaviate and 0.915 for pgvector. Its rebuild table confirms 317/365 matching chunks; the nine unavailable pool snapshots answer 12 questions. This verifies what the team recorded, not independent reproduction or label quality. The supplied extraction of Cormack, Clarke and Büttcher §2 explicitly says k = 60 was fixed in a pilot. Current primary passages support the operating distinctions: Pinecone recommends the Documents API for new text workloads and says its local mock cannot test relevance; Weaviate documents native BM25F/vector fusion and marks embedded mode experimental; Chroma’s notice distinguishes writes ending 7 December from reads scheduled to end 22 December, with open source continuing. The wider investigation includes Bruch, Gai and Ingber on fusion sensitivity, not just the article’s citations. That work and Patel et al.’s filtered-ANN research support testing the workload rather than naming a universal winner."
+        },
+        "discovery": {
+          "status": "pass",
+          "evidence": "For the reviewed preview, the article URL is self-canonical, returns 200 and appears in the sitemap, RSS, JSON Feed and llms.txt. The audit records inbound links from /articles and /articles/tag/agents and permits Googlebot, Bingbot and OAI-SearchBot. The brief explains why databases, web3 and blockchain are navigable tags but intentionally absent from the sitemap. No competing article answering this four-store Sentinel benchmark question is identified: the Lakebase read-next is an adjacent database decision, while the linked benchmark README repeats the scores to document the harness and points back to the editorial answer. These are routes to the article, not evidence of indexing, citations or demand. GSC was not requested."
+        }
+      },
+      "brief": {
+        "reader_question": "When an AI agent returns yesterday's facts, a closed vote or misses an exact identifier, should the team change its filters, add keyword search or switch vector database? And which of Pinecone, Weaviate, Chroma or pgvector should it use? The title's question follows Yann's Fleet feedback of 6 December (docs/editorial/vector-databases/README.md). Search Console wasn't read, so organic demand for \"Pinecone vs Weaviate vs Chroma\" and similar queries is a hypothesis.",
+        "contribution": "Yann VR's answer: test filters on your current store before you migrate. On 41 team-labelled questions over 365 chunks, filtered dense search scored MRR 0.947 on all four stores. Unfiltered pgvector scored 0.785 on the same 1024-d vectors. The article explains why a tie was likely: identical vectors, and a median of 17 candidates per question after filtering. With filters, hybrid search reached 1.00 on Pinecone (our RRF over two indexes) and on Chroma (BM25 we computed). It reached 0.988 on Weaviate's native fusion and 0.915 on pgvector with ts_rank_cd. Without filters, hybrid search fell to between 0.581 and 0.789. Hydra chose Weaviate for its native filtered hybrid query and its local-to-server path. It wasn't chosen on score. These are first-party measurements. The questions, labels, harness, per-question results and corpus refetch script are public at signed commit 412c966 (GitHub reports the commit as verified). A rebuild on 16 December matched 317 of 365 chunks. The nine 30 November pool snapshots can't be refetched, and they answer the 12 pool-state questions, so a rerun can't reproduce those scores exactly. Nobody outside the team has checked the labels yet. The cited sources support the article's dated external claims as read on 17 December 2026: Pinecone Local's end of life on 7 October, the legacy two-index hybrid and the Documents API recommendation, Starter limited to us-east-1, embedded Weaviate marked experimental, ACORN as Weaviate's default, pgvector 0.8.0's iterative scans, Chroma Cloud's 7 and 22 December milestones, Qdrant's filterable edges and planner, and k = 60 in Cormack, Clarke and Büttcher.",
+        "discovery_routes": "Canonical home: https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval. It returns 200, its canonical points to itself, and robots allows Googlebot, Bingbot and OAI-SearchBot. It appears in /articles, the sitemap, RSS, JSON Feed and llms.txt, and it's listed on the indexable agents tag page. The databases, web3 and blockchain tag pages render and link to the article. By design they carry noindex, follow and stay out of the sitemap: a tag page becomes indexable from three published articles (INDEXABLE_FROM = 3 in src/lib/article-tags.ts). The brief records these tags at two, one and one articles; this review didn't recount them. The article links to github.com/hyperdrift-io/vector-db-benchmark, and the README links back, so the harness is a second route in. There's no French translation. Plausible questions are hypotheses until query data exists: Pinecone vs Weaviate vs Chroma, best vector database for an AI agent, stale results in RAG, hybrid search with filters, pgvector vs a dedicated vector database, DeFi research agents. Bing/IndexNow submission and generated-citation collection are unavailable until an integration supplies evidence. A Hacker News submission and LinkedIn posts need separate approval.",
+        "growth_contribution": "Hypothesis, unmeasured: teams choosing a store run the filters-first test before migrating. Some then use \"Discuss your agent retrieval\" to bring their current store, real questions and a retrieval problem. The public harness and labels let a sceptical engineer check the method, which supports trust more than reach. There's no baseline. No visits, enquiries or customer outcomes have been measured, and technical eligibility establishes none of them. Per the site mission, the outcome to count is confirmed enquiries that pass human qualification, not clicks.",
+        "next_step": "Label the right answers to 30–40 questions your agent actually asks. For exact lookups, try fetching the latest eligible row by ID as a control. Test kind, source, status and freshness filters on your current store, then add keyword search and see which misses it fixes. Compare databases only after that, on where the store runs, what it costs and whether you can develop locally. You can start from our benchmark repository, or bring your questions and store to \"Discuss your agent retrieval\".",
+        "owner": "Yann VR wrote the article and owns its position and wording. The HD indexer owns the pre-release check and post-release discovery follow-up. The publisher owns the authorised release and its receipt. Hyperdrift's Growth Manager judges any enquiry it brings. This receipt grants no release, submission or messaging authority.",
+        "follow_up": "Scope: this review covers the candidate built from orchestra editorial/vector-release b7a14c9, whose wording Yann approved on 17 December. That approval followed reviews b3d83e2a, 5972a5c7 and 854e7523. The article has been live since 14 December. At 05:42 UTC on 17 December the live page matched all 34 normalised prose blocks of this candidate, but that's a presence check, not exact acceptance. The publisher should still compare the served page byte-for-byte with the candidate before recording the release. Still open in this review: (1) visual review of the served share image (opengraph-image?v=64dadd927975), the mesh SVG and the hero JPG is pending, and no image was inspected here; (2) Search Console query data wasn't read, so demand stays a hypothesis; (3) the JSON-LD author is \"Yann VR\" with url hyperdrift.io, while the Organization founder is \"Yann Vallery-Radot\". Yann decides whether the author entity should name or link the founder. Date trigger: Chroma Cloud stops serving reads on 22 December 2026. After that date, \"scheduled to close\" and \"runs only on a Cloud service Chroma scheduled to close\" become stale. Recheck the Chroma links and propose past-tense wording to Yann. Pinecone's pricing page now says two searches merged in code count as two reads. That supports the article's cost point, but it isn't cited, so whether to cite it is Yann's call. After the authorised release, record submission, crawl, indexing, generated-answer citation (3–5 fresh sessions per question, reported as a rate), referred visits, harness repository traffic and qualified enquiries as separate evidence. A failed read stays unknown, not zero."
+      },
+      "findings": [
+        "Keep the filters-first direction. Beside “the two perfect scores measure our fusion code as much as the stores”, consider https://arxiv.org/abs/2210.11934: the supplied abstract reports sensitivity to RRF parameters. The comparison changes both store and fusion method; it does not isolate what caused the 0.012 MRR difference.",
+        "For a larger deployment, use the ACORN paper and Couzon and Ghafouri’s Qdrant study to specify the next test: vary how many records pass and whether they lie near the query, then compare recall against exact filtered search at comparable latency. Weaviate calls its default strategy inspired by ACORN; its presence does not establish which path served these small queries.",
+        "Keep “no local copy” specific to real Pinecone retrieval. The supplied testing guide still supports local request and error-handling tests. Likewise, one Documents API index is not synonymous with server-side fusion of two rankings: the guide distinguishes filter-then-rank from client-side RRF.",
+        "After 22 December 2026, recheck Chroma’s wind-down notice and https://docs.trychroma.com/cloud/search-api/overview before changing “scheduled to close” or describing current local support. The announced milestone is not proof it occurred.",
+        "The SEO title names the AI-agent question; the H1 and share title omit that scope. Consider aligning them. Preserve the signed name “Yann VR”; linking that author to the founder entity is Yann’s decision. Remove the redundant period after the question mark in the generated share alt.",
+        "This is a candidate-readiness judgement, not release authority. The 34/34 normalised prose match does not prove exact production parity. After an authorised release, compare the served candidate and record submission, crawl, indexing, citation, referred visits and human-qualified enquiries separately.",
+        "Direction: the evidence supports the article's position (filters first, then keyword search, then choose a store on operating reasons). No current primary source challenges it, so no change of direction is needed before polishing.",
+        "Refinement, fusion: Bruch et al. find RRF sensitive to its parameter and outperformed by a tuned convex combination. The article already says the perfect scores measure 'our fusion code as much as the stores'. The research suggests also saying the Weaviate vs Pinecone/Chroma gap compares relative-score fusion with RRF, k = 60. This is Yann's call; it sharpens the caveat without changing the conclusion.",
+        "Refinement, Chroma: Chroma's docs say local Search API support 'will be available in a future release'. The article's 'Open-source Chroma continues' is accurate. Consider whether, after 22 Dec 2026, the sentence should say native hybrid is 'not yet available locally' rather than tying it to a closed service.",
+        "Refinement, Weaviate default alpha: the docs give no fixed default, so the article's explicit 'alpha 0.5' is the reproducible statement. Keep it.",
+        "Unopened, Cormack, Clarke and Büttcher, SIGIR 2009, RRF and k = 60. The PDF at https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf isn't readable by WebFetch, and the ACM DL page https://dl.acm.org/doi/10.1145/1571941.1572114 returned HTTP 403. I couldn't read an HTML version of the passage in this pass. The k = 60 attribution rests on the indexer's earlier local extraction (review 5972a5c7), not on my reading. MongoDB's $rankFusion docs (in the supplied audit) fix rank_constant at 60, which is consistent but secondary.",
+        "Not re-fetched in this pass, so they support nothing new here: Pinecone hybrid-search guide (legacy two-index setup, Documents API), Pinecone pricing (Starter us-east-1; 'Two searches merged in your code count twice'), embedded Weaviate 'experimental', Weaviate pricing, ACORN arXiv paper, Chroma wind-down, OpenSearch, MongoDB and Milvus hybrid pages. The supplied audit text agrees with the article on each, but a successful fetch by the auditor isn't my reading of the claim.",
+        "Pinecone's pricing line that two merged searches count as two reads (in the supplied audit text, not re-opened by me) would support the article's cost point. Re-open it before citing.",
+        "Date-sensitive: Chroma Cloud reads end 22 Dec 2026 and Pinecone's promo ends 31 Dec 2026. Recheck the Chroma wording after 22 Dec.",
+        "Budget limited this pass to nine fetches. The first-party benchmark claims (MRR figures, 317/365 rebuild) are the team's own records and were not independently re-checked here."
+      ],
+      "source_review": {
+        "status": "reviewed",
+        "direction": "supported",
+        "evidence": [
+          "Weaviate filtering concepts (https://docs.weaviate.io/weaviate/concepts/filtering), read 17 Dec 2026: \"Starting in v1.34, Weaviate uses the ACORN filter strategy as the default.\" \"The default strategy is acorn\" (PathSeer, added in v1.40, is opt-in). Weaviate calls its ACORN \"a custom implementation that is inspired by the paper\". This supports the article's sentence that Weaviate made ACORN its default filter strategy.",
+          "Weaviate hybrid search (https://docs.weaviate.io/weaviate/search/hybrid): \"Relative Score Fusion is the default fusion method starting in v1.24.\" The page gives no numeric default alpha: \"If you do not set alpha, the effective weighting depends on your client.\" Filters can go in the same hybrid query. This supports the article's server-side relative score fusion and filters in one query. Because the default alpha isn't fixed, stating alpha 0.5 explicitly, as the article does, is correct and necessary.",
+          "pgvector 0.8.0 release note (https://www.postgresql.org/about/news/pgvector-080-released-2952/), posted 2024-11-11: \"this pgvector release adds iterative index scans, which is a technique to prevent 'overfiltering'\", enabled with hnsw.iterative_scan / ivfflat.iterative_scan and bounded by hnsw.max_scan_tuples / ivfflat.max_probes. This supports the article's sentence that pgvector 0.8.0 added iterative index scans.",
+          "Qdrant, 'Filtered Vector Search: What ACORN Fixes, and What Fixes ACORN' (https://qdrant.tech/articles/filtered-vector-search-acorn/), Couzon and Ghafouri, 7 August 2026. When a payload field is indexed, \"Qdrant adds extra HNSW edges between points that share a value in that field\". \"A value shared by more points than a size cap gets no extra edges\". \"Qdrant's query planner chooses automatically between ACORN, full scan, retrieval straight from the payload index\" and filterable HNSW. \"ACORN is off by default.\" This supports the article's sentences \"graph edges for some indexed filter values\" and \"chooses a search strategy per query\".",
+          "Pinecone, Mock the API (https://docs.pinecone.io/guides/production/mock-the-api): \"Pinecone Local, the in-memory emulator, reached end of life on October 7, 2026.\" This supports the article's date and its point that there is no local copy to develop against.",
+          "Chroma Search API overview (https://docs.trychroma.com/cloud/search-api/overview): \"Search API is available in Chroma Cloud only.\" \"Support for local Chroma deployments will be available in a future release.\" This independently supports the article's report that local Chroma 1.5.9 said search isn't implemented. Chroma's own wording also leaves open a future local release.",
+          "Read in the supplied audit text, not re-fetched by me: Chroma Cloud wind-down page (https://www.trychroma.com/cloud-wind-down), published 23 Oct 2026, with writes disabled 7 Dec 2026 and reads disabled 22 Dec 2026, and open-source ChromaDB continuing under Apache 2.0. The text is complete and consistent with the article, but I didn't open it with WebFetch in this pass, so treat it as carried-forward evidence."
+        ],
+        "citation_notes": [
+          "Beside \"Weaviate's native query reached 0.988\" or the methods sentence \"relative score fusion at alpha 0.5\": cite https://docs.weaviate.io/weaviate/search/hybrid. Suggested source note: \"Weaviate has fused with relative score fusion by default since v1.24. Alpha has no fixed default and depends on the client, so we set 0.5 explicitly.\" That makes the setting reproducible.",
+          "Beside \"the two perfect scores measure our fusion code as much as the stores\": consider citing Bruch, Gai and Ingber, 'An Analysis of Fusion Functions for Hybrid Retrieval' (https://arxiv.org/abs/2210.11934, v2 4 May 2023; DOI 10.1145/3596512 listed). Read: the arXiv abstract page. They found a tuned convex combination of scores beat RRF in- and out-of-domain, and that RRF is \"sensitive to its parameters\". This strengthens the article's caveat: our RRF (k = 60) and Weaviate's relative-score fusion (alpha 0.5) are different fusion functions, so a 0.012 MRR gap partly reflects fusion choice. Suggested note: \"RRF and score-based fusion rank differently, and research finds RRF sensitive to k. Our 1.00 vs 0.988 compares fusion functions as well as stores.\"",
+          "Beside \"We didn't test a BM25 extension for Postgres, which might close pgvector's gap\": readers will ask which extension. Name ParadeDB's pg_search as one example (https://github.com/paradedb/paradedb). Its README lists \"BM25 scoring\" in a Postgres index. Community edition is AGPL-3.0. Keep the claim untested.",
+          "Beside \"Chroma's native hybrid search needs Chroma Cloud\": optionally add Chroma's Search API overview (https://docs.trychroma.com/cloud/search-api/overview) next to the sparse-vector announcement. It's the current primary statement, and it says local support is planned. After 22 December, Cloud no longer serves reads, so the article's \"needs Chroma Cloud\" becomes \"isn't available locally yet\".",
+          "Beside ACORN: the current citation to Weaviate's filtering page is right. Note it calls Weaviate's ACORN \"inspired by\" the paper. The article's wording \"made ACORN (Patel and colleagues, SIGMOD 2024) its default filter strategy\" is acceptable. Saying \"an ACORN-inspired strategy\" would be more exact.",
+          "Further reading, not evidence for the article's claims: Bruch et al. (above) on fusion choice, and ParadeDB pg_search for Postgres BM25."
+        ],
+        "findings": [
+          "Direction: the evidence supports the article's position (filters first, then keyword search, then choose a store on operating reasons). No current primary source challenges it, so no change of direction is needed before polishing.",
+          "Refinement, fusion: Bruch et al. find RRF sensitive to its parameter and outperformed by a tuned convex combination. The article already says the perfect scores measure 'our fusion code as much as the stores'. The research suggests also saying the Weaviate vs Pinecone/Chroma gap compares relative-score fusion with RRF, k = 60. This is Yann's call; it sharpens the caveat without changing the conclusion.",
+          "Refinement, Chroma: Chroma's docs say local Search API support 'will be available in a future release'. The article's 'Open-source Chroma continues' is accurate. Consider whether, after 22 Dec 2026, the sentence should say native hybrid is 'not yet available locally' rather than tying it to a closed service.",
+          "Refinement, Weaviate default alpha: the docs give no fixed default, so the article's explicit 'alpha 0.5' is the reproducible statement. Keep it.",
+          "Unopened, Cormack, Clarke and Büttcher, SIGIR 2009, RRF and k = 60. The PDF at https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf isn't readable by WebFetch, and the ACM DL page https://dl.acm.org/doi/10.1145/1571941.1572114 returned HTTP 403. I couldn't read an HTML version of the passage in this pass. The k = 60 attribution rests on the indexer's earlier local extraction (review 5972a5c7), not on my reading. MongoDB's $rankFusion docs (in the supplied audit) fix rank_constant at 60, which is consistent but secondary.",
+          "Not re-fetched in this pass, so they support nothing new here: Pinecone hybrid-search guide (legacy two-index setup, Documents API), Pinecone pricing (Starter us-east-1; 'Two searches merged in your code count twice'), embedded Weaviate 'experimental', Weaviate pricing, ACORN arXiv paper, Chroma wind-down, OpenSearch, MongoDB and Milvus hybrid pages. The supplied audit text agrees with the article on each, but a successful fetch by the auditor isn't my reading of the claim.",
+          "Pinecone's pricing line that two merged searches count as two reads (in the supplied audit text, not re-opened by me) would support the article's cost point. Re-open it before citing.",
+          "Date-sensitive: Chroma Cloud reads end 22 Dec 2026 and Pinecone's promo ends 31 Dec 2026. Recheck the Chroma wording after 22 Dec.",
+          "Budget limited this pass to nine fetches. The first-party benchmark claims (MRR figures, 317/365 rebuild) are the team's own records and were not independently re-checked here."
+        ]
+      },
+      "images": [
+        {
+          "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975",
+          "sha256": "dfe662a5aed9c93580ffca5a978c54e6cf5d1f9a36d4c6fb9796d620af104a9c"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/mesh/pinecone-weaviate-chroma-agent-retrieval.svg",
+          "sha256": "1c80fb94ff6b28c23e4025a281fcde65118178eb49fc025257508c5275ef4407",
+          "rendered_from_sha256": "f2f5f623f45da65b6ca5064cd610f4ece3e9da41ec0afb9b657ec5a46dd37d80"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/vector-databases/filters-sieve-v1.jpg",
+          "sha256": "760dff6550ec3131fe7f8907182137bab9408a7b399e0cb4e26f2c2849f4f8b8"
+        }
+      ],
+      "live": {
+        "state": "checked",
+        "status": 200,
+        "final_url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
+        "fingerprint_sha256": "4bbc9946b205ec0a83e34a7cf5732cfb23f10fe861da2206ddb322338cd479fd",
+        "body_sha256": "8c75d01143ae9640dd6691c7f1d18bd75e0955f381741dccbb93439f75f1b6c8",
+        "checked_at": "2026-12-17T05:42:54.881011+00:00",
+        "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
+        "redirects": [],
+        "canonical": [
+          "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval"
+        ],
+        "title": [
+          "Which vector database should you use for an AI agent? — Hyperdrift"
+        ],
+        "description": [
+          "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
+        ],
+        "headings": [
+          "Which vector database should you use?"
+        ],
+        "language": "en",
+        "alternates": [],
+        "metadata": {
+          "": [
+            ""
+          ],
+          "viewport": [
+            "width=device-width, initial-scale=1"
+          ],
+          "description": [
+            "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
+          ],
+          "og:title": [
+            "Which vector database should you use?"
+          ],
+          "og:description": [
+            "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
+          ],
+          "og:url": [
+            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval"
+          ],
+          "og:site_name": [
+            "Hyperdrift"
+          ],
+          "og:locale": [
+            "en_GB"
+          ],
+          "og:image": [
+            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
+          ],
+          "og:image:secure_url": [
+            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
+          ],
+          "og:image:width": [
+            "1200"
+          ],
+          "og:image:height": [
+            "630"
+          ],
+          "og:image:type": [
+            "image/png"
+          ],
+          "og:image:alt": [
+            "Which vector database should you use?. A gold sieve holds a stack of ivory cards above a row of identical boxes; one mint-edged card has passed through."
+          ],
+          "og:type": [
+            "article"
+          ],
+          "article:published_time": [
+            "2026-12-14T00:00:00Z"
+          ],
+          "article:modified_time": [
+            "2026-12-16T12:00:00Z"
+          ],
+          "article:author": [
+            "Yann VR"
+          ],
+          "twitter:card": [
+            "summary_large_image"
+          ],
+          "twitter:title": [
+            "Which vector database should you use?"
+          ],
+          "twitter:description": [
+            "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
+          ],
+          "twitter:image": [
+            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
+          ],
+          "twitter:image:secure_url": [
+            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
+          ],
+          "twitter:image:width": [
+            "1200"
+          ],
+          "twitter:image:height": [
+            "630"
+          ],
+          "twitter:image:type": [
+            "image/png"
+          ],
+          "twitter:image:alt": [
+            "Which vector database should you use?. A gold sieve holds a stack of ivory cards above a row of identical boxes; one mint-edged card has passed through."
+          ]
+        },
+        "robots": [
+          ""
+        ],
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Organization",
+                "@id": "https://hyperdrift.io/#organization",
+                "name": "Hyperdrift",
+                "url": "https://hyperdrift.io",
+                "logo": "https://hyperdrift.io/assets/hyperdrift-logo.svg",
+                "founder": {
+                  "@type": "Person",
+                  "name": "Yann Vallery-Radot",
+                  "sameAs": "https://www.linkedin.com/in/yannvr/"
+                },
+                "sameAs": [
+                  "https://github.com/hyperdrift-io"
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://hyperdrift.io/#website",
+                "name": "Hyperdrift",
+                "url": "https://hyperdrift.io",
+                "publisher": {
+                  "@id": "https://hyperdrift.io/#organization"
+                },
+                "inLanguage": [
+                  "en-GB",
+                  "fr-FR"
+                ]
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "headline": "Which vector database should you use?",
+                "description": "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra.",
+                "author": {
+                  "@type": "Person",
+                  "name": "Yann VR",
+                  "url": "https://hyperdrift.io"
+                },
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "Hyperdrift",
+                  "url": "https://hyperdrift.io"
+                },
+                "mainEntityOfPage": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
+                "keywords": "AI agents, Databases, Web3, Blockchain",
+                "image": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975",
+                "datePublished": "2026-12-14T00:00:00Z",
+                "dateModified": "2026-12-16T12:00:00Z",
+                "isPartOf": {
+                  "@type": "CreativeWorkSeries",
+                  "name": "The AI-native organisation"
+                }
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Articles",
+                    "item": "https://hyperdrift.io/articles"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Which vector database should you use?",
+                    "item": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "article_text_sha256": "120e9d207b6be88f79e6fcae893eb6a024238911b21cd0a3e8ae8871e98940c7",
+        "source_match": {
+          "state": "consistent",
+          "meaning": "Normalised source prose presence only; exact content acceptance requires review",
+          "blocks": 34,
+          "unmatched_blocks": 0,
+          "unmatched_examples": []
+        },
+        "article_text_characters": 17595,
+        "findings": [],
+        "mode": "preview",
+        "robots_allowed": {
+          "Googlebot": true,
+          "Bingbot": true,
+          "OAI-SearchBot": true
+        },
+        "images": [
+          {
+            "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975",
+            "sha256": "dfe662a5aed9c93580ffca5a978c54e6cf5d1f9a36d4c6fb9796d620af104a9c"
+          }
+        ]
+      },
+      "release": "not_authorised_by_review",
+      "archon_run": "8a8b4f71-8600-4d9c-9cac-acfd5321960c"
     }
   ]
 }

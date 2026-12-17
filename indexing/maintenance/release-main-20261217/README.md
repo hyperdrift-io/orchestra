@@ -15,18 +15,18 @@ This preserves earlier publication. It establishes neither editorial quality nor
 
 | Article | Status | Evidence |
 |---|---|---|
-| future-ui-keep-your-place | Ready | Archon `cb9ac46e`, in `receipts.json` |
+| future-ui-keep-your-place | Baseline amended | Archon `cb9ac46e` found it ready at template `e221a5c6`; the render is unchanged since |
 | hands-free-app-control | Baseline amended | Series hub only; open findings below |
 | is-ui-holding-us-back | Baseline amended | Series hub only; open findings below |
 | voice-through-mcp | Baseline amended | Series hub only; open findings below |
 | webmcp-actions-on-the-page | Baseline amended | Series hub only; open findings below |
 | web-accessibility-can-people-finish | Baseline amended | Series hub only; open findings below |
-| open-agent-orchestration-upstream | Blocked: semantic, sources | Archon `830d9386` |
-| pinecone-weaviate-chroma-agent-retrieval | Blocked: semantic, sources, discovery | Archon `b3d83e2a` |
-| production-led-security-maintenance | Blocked: sources | Archon `effb8811` |
-| app-operations-after-launch | With the writer | Archon `5aba55c4`; review again after Yann's wording review |
-| dspy-reasoning-continuity | With the writer | Archon `d378f758`; same |
-| opentelemetry-genai-conversation-id | With the writer | Archon `157f1f35`; same |
+| open-agent-orchestration-upstream | Baseline amended | Source equals live; v0.1.0 link and structured author accepted; findings of `830d9386` stay open |
+| pinecone-weaviate-chroma-agent-retrieval | Ready | Archon `8a8b4f71` at `b7a14c9`, in `receipts.json` |
+| production-led-security-maintenance | Baseline amended | Returned to live; findings of `effb8811` stay open |
+| app-operations-after-launch | Baseline amended | Returned to live; findings of `5aba55c4` stay open |
+| dspy-reasoning-continuity | Baseline amended | Returned to live; five citation links accepted |
+| opentelemetry-genai-conversation-id | Baseline amended | Returned to live; findings of `157f1f35` stay open |
 
 ## Baseline amendment for the series hub
 
@@ -59,3 +59,23 @@ The run records show the sources step for the agent orchestration and security m
 - **production-led-security-maintenance**: technical, semantic, visual and discovery pass. Sources block on two claims. GitLab orders jobs by start time, not commit time, so "tells you which build is newer" is inaccurate. The daily dependency audit needs a dated, public-safe configuration excerpt, or the sentence narrows to what can be shown.
 
 None of the three is ready, so `receipts.json` is unchanged. The gate refuses these three and the writer's three; the other fifteen dated articles pass.
+
+## Release of `editorial/vector-release`, `b7a14c9`
+
+Yann approved the vector article's final wording on 17 December, then three changes from the reviews: Qdrant's current filter design cited from its 7 August 2026 article, the benchmark linked at commit `412c966`, and "which may be why" for rare-word weighting. The branch returns the DSPy, OpenTelemetry, app operations and security maintenance articles to live `22a05c2` byte for byte; their fixes wait on `editorial/release-review-fixes`.
+
+**Render against live** ([evidence](render-amendment-b7a14c9.json)). A loopback production build of `b7a14c9` was read beside live for all 20 public articles. Every article's source equals its baseline entry, and every live and candidate fingerprint equals the earlier comparisons, so `b7a14c9`'s change to the shared source notes moved only the template fingerprint, `e221a5c6` to `59efdacd`. Nine render identically to live. The six series articles differ only by the approved hub breadcrumb. The agent orchestration article differs by the v0.1.0 link and structured author. DSPy differs by five citations that now render as links: issue #10675 three times, its October comment and the tested commit `25162c4`. The lead accepted both on 17 December as accurate citations.
+
+**Baseline amendment.** Two maintenance entries: `release-main-20261217-reverted` for the five articles returned to live, and `release-main-20261217-vector` for the fifteen whose only change is the template. Baseline `9f3130841f22…` to `6d2cb27f30b2…`; validator `1ea99b5923f5d3dc9752d4449f73002f9270a71293f0ee4e832cdfea767aa8e2`, which infra now pins. future-ui-keep-your-place joins the baseline because its review receipt names the previous template.
+
+**Vector review.** The earlier runs, `5972a5c7` and `854e7523` at `e6c1ec0`, blocked on sources; three of their gaps were already answered, and the one that stood, the 2019 Qdrant citation, is fixed. `8a8b4f71` at `b7a14c9` is ready: technical, semantic, visual, sources and discovery pass. It used the brief updated for `b7a14c9` and the $6 per-run cap in a throwaway HD worktree at `3bf135e5`. Claude cost $4.61: discovery $1.67 on Opus, sources $2.95 on `claude-haiku-5-5` although the workflow asks for Opus. The Codex review step reports no cost. Its sources pass took k = 60 from our extract of the paper rather than its own reading, since the PDF and the ACM page refused it.
+
+Its findings are advisory, for the writer and Yann:
+
+- Say that Weaviate's 0.988 against 1.00 also compares relative score fusion with RRF at k = 60; Bruch, Gai and Ingber find RRF sensitive to its parameter.
+- Keep "no local copy" to Pinecone retrieval: the mock still supports request and error tests. One Documents API index isn't server-side fusion of two rankings.
+- After 22 December, recheck Chroma's notice; "not yet available locally" may then fit better than tying hybrid to a closed service.
+- The H1 and share title omit the AI-agent scope the SEO title names. The share alt text's doubled "?." comes from the template, as on the accessibility article.
+- For millions of vectors, the next test varies how many records pass and whether they sit near the query, against exact filtered search.
+
+This is readiness for the exact candidate. It grants no release, and says nothing yet about indexing or citation.
