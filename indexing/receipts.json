@@ -438,211 +438,10 @@
         }
       ],
       "live": {
-        "state": "checked",
-        "status": 200,
-        "final_url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
-        "fingerprint_sha256": "4bbc9946b205ec0a83e34a7cf5732cfb23f10fe861da2206ddb322338cd479fd",
-        "body_sha256": "8c75d01143ae9640dd6691c7f1d18bd75e0955f381741dccbb93439f75f1b6c8",
-        "checked_at": "2026-12-17T05:42:54.881011+00:00",
+        "mode": "live",
         "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
-        "redirects": [],
-        "canonical": [
-          "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval"
-        ],
-        "title": [
-          "Which vector database should you use for an AI agent? — Hyperdrift"
-        ],
-        "description": [
-          "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
-        ],
-        "headings": [
-          "Which vector database should you use?"
-        ],
-        "language": "en",
-        "alternates": [],
-        "metadata": {
-          "": [
-            ""
-          ],
-          "viewport": [
-            "width=device-width, initial-scale=1"
-          ],
-          "description": [
-            "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
-          ],
-          "og:title": [
-            "Which vector database should you use?"
-          ],
-          "og:description": [
-            "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
-          ],
-          "og:url": [
-            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval"
-          ],
-          "og:site_name": [
-            "Hyperdrift"
-          ],
-          "og:locale": [
-            "en_GB"
-          ],
-          "og:image": [
-            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
-          ],
-          "og:image:secure_url": [
-            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
-          ],
-          "og:image:width": [
-            "1200"
-          ],
-          "og:image:height": [
-            "630"
-          ],
-          "og:image:type": [
-            "image/png"
-          ],
-          "og:image:alt": [
-            "Which vector database should you use?. A gold sieve holds a stack of ivory cards above a row of identical boxes; one mint-edged card has passed through."
-          ],
-          "og:type": [
-            "article"
-          ],
-          "article:published_time": [
-            "2026-12-14T00:00:00Z"
-          ],
-          "article:modified_time": [
-            "2026-12-16T12:00:00Z"
-          ],
-          "article:author": [
-            "Yann VR"
-          ],
-          "twitter:card": [
-            "summary_large_image"
-          ],
-          "twitter:title": [
-            "Which vector database should you use?"
-          ],
-          "twitter:description": [
-            "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra."
-          ],
-          "twitter:image": [
-            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
-          ],
-          "twitter:image:secure_url": [
-            "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975"
-          ],
-          "twitter:image:width": [
-            "1200"
-          ],
-          "twitter:image:height": [
-            "630"
-          ],
-          "twitter:image:type": [
-            "image/png"
-          ],
-          "twitter:image:alt": [
-            "Which vector database should you use?. A gold sieve holds a stack of ivory cards above a row of identical boxes; one mint-edged card has passed through."
-          ]
-        },
-        "robots": [
-          ""
-        ],
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@graph": [
-              {
-                "@type": "Organization",
-                "@id": "https://hyperdrift.io/#organization",
-                "name": "Hyperdrift",
-                "url": "https://hyperdrift.io",
-                "logo": "https://hyperdrift.io/assets/hyperdrift-logo.svg",
-                "founder": {
-                  "@type": "Person",
-                  "name": "Yann Vallery-Radot",
-                  "sameAs": "https://www.linkedin.com/in/yannvr/"
-                },
-                "sameAs": [
-                  "https://github.com/hyperdrift-io"
-                ]
-              },
-              {
-                "@type": "WebSite",
-                "@id": "https://hyperdrift.io/#website",
-                "name": "Hyperdrift",
-                "url": "https://hyperdrift.io",
-                "publisher": {
-                  "@id": "https://hyperdrift.io/#organization"
-                },
-                "inLanguage": [
-                  "en-GB",
-                  "fr-FR"
-                ]
-              }
-            ]
-          },
-          {
-            "@context": "https://schema.org",
-            "@graph": [
-              {
-                "@type": "Article",
-                "headline": "Which vector database should you use?",
-                "description": "We ran Pinecone, Weaviate, Chroma and Hydra’s pgvector store through 41 questions built from our DeFi research agent’s work. With the right filters, plain vector search scored the same on all four. Hybrid search improved the ranking on three stores. We chose Weaviate for Hydra.",
-                "author": {
-                  "@type": "Person",
-                  "name": "Yann VR",
-                  "url": "https://hyperdrift.io"
-                },
-                "publisher": {
-                  "@type": "Organization",
-                  "name": "Hyperdrift",
-                  "url": "https://hyperdrift.io"
-                },
-                "mainEntityOfPage": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
-                "keywords": "AI agents, Databases, Web3, Blockchain",
-                "image": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975",
-                "datePublished": "2026-12-14T00:00:00Z",
-                "dateModified": "2026-12-16T12:00:00Z",
-                "isPartOf": {
-                  "@type": "CreativeWorkSeries",
-                  "name": "The AI-native organisation"
-                }
-              },
-              {
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                  {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Articles",
-                    "item": "https://hyperdrift.io/articles"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Which vector database should you use?",
-                    "item": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "article_text_sha256": "120e9d207b6be88f79e6fcae893eb6a024238911b21cd0a3e8ae8871e98940c7",
-        "source_match": {
-          "state": "consistent",
-          "meaning": "Normalised source prose presence only; exact content acceptance requires review",
-          "blocks": 34,
-          "unmatched_blocks": 0,
-          "unmatched_examples": []
-        },
-        "article_text_characters": 17595,
-        "findings": [],
-        "mode": "preview",
-        "robots_allowed": {
-          "Googlebot": true,
-          "Bingbot": true,
-          "OAI-SearchBot": true
-        },
+        "checked_at": "2026-12-17T06:14:25.264089+00:00",
+        "fingerprint_sha256": "4bbc9946b205ec0a83e34a7cf5732cfb23f10fe861da2206ddb322338cd479fd",
         "images": [
           {
             "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975",
@@ -651,7 +450,20 @@
         ]
       },
       "release": "not_authorised_by_review",
-      "archon_run": "8a8b4f71-8600-4d9c-9cac-acfd5321960c"
+      "archon_run": "8a8b4f71-8600-4d9c-9cac-acfd5321960c",
+      "original_review": {
+        "receipt_sha256": "1fd2b28a037ac0fa1fcb46b5c311a93e88f873446878ad4c930825243c4c3fb7",
+        "archon_run": "8a8b4f71-8600-4d9c-9cac-acfd5321960c",
+        "case_sha256": "fb7d5c768d215eff782f17d02431b32f65e4de61df981b41d6565397af540f70",
+        "checked_at": "2026-12-17T05:47:41.990582+00:00"
+      },
+      "post_release": {
+        "release_key": "1400d5243bdb985f87b5a6131176518f1cf32ab8cff9dba68a53a2a091c04e49",
+        "source_revision": "8e49aa6cd9d13e058d8414b19d8b95b6eeab09ce",
+        "released_at": "2026-12-17T06:00:54Z",
+        "checked_at": "2026-12-17T06:14:32.424335+00:00",
+        "report_sha256": "ee3ab55467aa11122fb90b578ef7d2fd263646035e0d10e7fc7768272c5ec477"
+      }
     }
   ]
 }

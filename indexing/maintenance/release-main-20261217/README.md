@@ -79,3 +79,36 @@ Its findings are advisory, for the writer and Yann:
 - For millions of vectors, the next test varies how many records pass and whether they sit near the query, against exact filtered search.
 
 This is readiness for the exact candidate. It grants no release, and says nothing yet about indexing or citation.
+
+## After the release
+
+`orchestra-8e49aa6cd9d1-20261217T0552` went live at 06:00:54 UTC. `hd growth indexing-followup` ran at 06:14 UTC against a manifest of `8e49aa6` (`1b68f926…`, template `59efdacd`), release key `1400d524…`. Its private output sits in the HD workspace under `.growth/indexing/2026-12-17/release/`.
+
+**Live.** All 21 published articles returned 200 at their own canonical, matched the released source and allowed search crawlers. Their share images downloaded, and the sitemap had no duplicate or uncatalogued entry. The three drafts and four retired slugs stay out. The web3 and blockchain tags serve `noindex, follow` and aren't in the sitemap.
+
+**Receipt.** The vector article's receipt now carries `post_release` and its live evidence: fingerprint `4bbc9946…`, the same as the reviewed render, and share image `dfe662a5…`, the reviewed bytes. The served 1200×630 card still shows the whole sieve, the five boxes and the mint-edged card, with no text to lose at small sizes. The other twenty articles have no review receipt to promote, because the baseline carries them. future-ui-keep-your-place's receipt names template `e221a5c6`, so it's held too.
+
+**Submitted.** The vector article gained `updatedAt`, which moved its sitemap `lastmod`, so the sitemap went to Search Console (`sc-domain:hyperdrift.io`). Read back: last submitted 06:14:32 UTC, pending download, 47 URLs. Google last downloaded it on 14 December. Bing and IndexNow have no integration, so nothing went there.
+
+**Stored by Google.** All 21 URL inspections were read. The vector article shows "Submitted and indexed", but Google last crawled it on 14 December at 04:07 UTC, so that describes the earlier text. Crawl, citation, referral and enquiry evidence for this revision don't exist yet. Next check: an inspection showing a crawl after 06:00 on 17 December, through the `hd growth visibility` review.
+
+**For the writer.** `updatedAt` says 16 December, but the article's text last changed on 17 December (`e6c1ec0`, `b7a14c9`). The next revision should date itself from its own change.
+
+## For the engine owner
+
+Two things from the `hd-indexer` workflow, `.archon/workflows/hd-indexer.yaml`. The workflow itself hasn't changed.
+
+**The sources step ran on Haiku.** The workflow requests `claude-opus-5-5` for discovery and sources. The provider reported `claude-haiku-5-5` for sources in four runs: `830d9386`, `effb8811`, `854e7523` and `8a8b4f71`. Discovery always resolved to Opus. All nine sources steps resumed the discovery session, and the other five resolved to Opus, so resumption doesn't explain it. Sources is the only node with `WebFetch`, which summarises pages with a smaller model; whether that changes the reported model is untested. Either way, those four source judgements carry the limit of a model the workflow didn't ask for.
+
+**The caps stop long source lists.** Discovery has `maxBudgetUsd: 1` and sources `2`. Six runs stopped at a cap:
+
+| Run | Article | Stopped at | Cost |
+|---|---|---|---|
+| `aa6988f5` | open-agent-orchestration-upstream | discovery, $1 cap | $1.11 |
+| `ee3313c8` | pinecone-weaviate-chroma-agent-retrieval | discovery, $1 cap | $1.70 |
+| `2fb43a38` | production-led-security-maintenance | discovery, $1 cap | $1.13 |
+| `85f534b0` | pinecone-weaviate-chroma-agent-retrieval | sources, $2 cap | $2.77 |
+| `06f7ef98` | open-agent-orchestration-upstream | sources, $2 cap | $2.11 |
+| `c67c6364` | production-led-security-maintenance | sources, $2 cap | $2.19 |
+
+With discovery at $2 and sources at $4, every full run completed. Claude cost per run: `830d9386` $3.56, `b3d83e2a` $4.71, `effb8811` $3.98, `5972a5c7` $4.72, `854e7523` $4.57, `8a8b4f71` $4.61. Sources alone took $2.42 to $3.01, and vector discovery $1.67 to $1.72. The Codex review step reports no cost. Figures come from each run's log under `~/.archon/workspaces/_folder/*/logs/`.
