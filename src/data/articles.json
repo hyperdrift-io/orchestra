@@ -1503,7 +1503,7 @@
     "steps": [],
     "proof": {
       "heading": "Filters and keyword ranking in one query",
-      "description": "Weaviate’s hybrid query fuses BM25F and vector search on the server and applies filters in the same call. It is how Sentinel retrieves in Hydra’s main branch.",
+      "description": "Weaviate’s hybrid query fuses BM25F and vector search on the server and applies filters in the same call.",
       "url": "https://docs.weaviate.io/weaviate/search/hybrid",
       "label": "Read Weaviate’s hybrid search guide"
     },

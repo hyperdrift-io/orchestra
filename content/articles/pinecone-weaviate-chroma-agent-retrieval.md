@@ -46,7 +46,7 @@ Its native hybrid search needs Chroma Cloud. Local Chroma 1.5.9 told us “Searc
 
 With Sentinel’s filters, dense search scored the same on all four stores: MRR 0.947, with the same top three results for every question. The setup made a tie likely. Each store held the same vectors, pgvector at half precision, and the filters left few candidates: 17 chunks for the median question, ten or fewer for 18 of the 41. On this corpus, dense search couldn’t separate the stores.
 
-Without filters, pgvector scored 0.785 on the same vectors. On Sentinel’s own four questions, adding filters to 1024-dimensional pgvector took MRR from 0.375 to 1.00. No stale snapshot ranked first in the filtered runs, which the one-day window guarantees. Before, the open-votes question found no open vote in its top ten, and the incidents question led with a hack from early September.
+Without filters, pgvector scored 0.785 on the same vectors. On Sentinel’s own four questions, adding filters to 1024-dimensional pgvector took MRR from 0.375 to 1.00. No stale snapshot ranked first in the filtered runs. In this corpus the one-day window left only today’s. Before, the open-votes question found no open vote in its top ten, and the incidents question led with a hack from early September.
 
 The window had to be tight. With a two-day window for pools, yesterday’s snapshot still beat today’s on some questions. A one-day window fixed it.
 
@@ -66,7 +66,7 @@ The evidence has limits. Embedded Weaviate is experimental, so a long-running Hy
 
 ## What does Sentinel do now?
 
-Weaviate is the default store in Hydra’s main branch. pgvector, Pinecone and Chroma stay available behind one setting, `HYDRA_VECTOR_STORE`, so we can rerun the comparison as the stores change.
+Weaviate is the default store in Hydra’s main branch. pgvector, Pinecone and Chroma stay available behind one setting, `HYDRA_VECTOR_STORE`, so we can rerun the comparison as the stores change. Hydra’s repository is private, so this section reports our own records.
 
 Sentinel used to ask one similarity question per position, plus the same two general ones, and pass the top three passages to the Analyst with their average similarity as confidence. It now plans questions for each position: its pool, its protocol’s mechanics, open governance votes and recent incidents. Each question carries its own filter. Because the filter already guarantees the protocol, kind and window, the score Sentinel calls confidence now measures freshness alone: 1.0 for a fact observed now, falling to 0.5 at the edge of its window. Every answer carries its evidence, with kind, protocol, age in hours and source URL. When nothing matches, Sentinel says why.
 
