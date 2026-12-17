@@ -1,6 +1,6 @@
 An agent should be able to pick up a job tomorrow without asking you to explain it again. It should have the sources it checked, the decisions you made and the questions still open.
 
-That is why we investigated a gap in [DSPy's conversation history](https://github.com/stanfordnlp/dspy/issues/10675). DSPy helps developers build AI programmes. Its history can retain the words of a conversation while losing other information a model supplied to help it continue. We built a small example to find out what survived a save and reload.
+That is why we investigated a gap in [DSPy's conversation history](https://github.com/stanfordnlp/dspy/issues/10675). DSPy helps developers build AI programs. Its history can retain the words of a conversation while losing other information a model supplied to help it continue. We built a small example to find out what survived a save and reload.
 
 ## What should survive a pause?
 
@@ -18,7 +18,7 @@ We compared two ways of saving the same exchange. The ordinary path kept the vis
 
 Seven offline checks passed on 30 October against [the DSPy version we tested](https://github.com/stanfordnlp/dspy/tree/25162c4fc05c2d2d019b0ffb5b6b2a9f315ec007). We used simulated responses, so this proves that the information survived the journey. It does not show that a live model gave a better answer or saved money.
 
-The code and test instructions are in [our Hyperdrift reference PR](https://github.com/hyperdrift-io/orchestra/pull/5). The [DSPy continuity issue](https://github.com/stanfordnlp/dspy/issues/10675) is still open, and another contributor has [offered tests for saved conversations](https://github.com/stanfordnlp/dspy/issues/10675#issuecomment-6321503189). We haven’t submitted our example to DSPy.
+The code and test instructions are in [our Hyperdrift reference PR](https://github.com/hyperdrift-io/orchestra/pull/5). On 16 December the [DSPy continuity issue](https://github.com/stanfordnlp/dspy/issues/10675) was still open, with two pull requests from other contributors: [#10916](https://github.com/stanfordnlp/dspy/pull/10916) and the draft [#11020](https://github.com/stanfordnlp/dspy/pull/11020), which keeps the model’s complete original message and moves it into History explicitly. Our example tests the same save and reload from outside DSPy and proposes no change to it. Those pull requests are where the fix will be decided.
 
 ## What does this mean for people using agents?
 
