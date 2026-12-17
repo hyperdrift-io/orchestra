@@ -1052,7 +1052,7 @@
     ],
     "proof": {
       "heading": "Code and upstream discussion",
-      "description": "Our saved-conversation example preserved information through a save and reload. Tested offline on 30 October; no live model result or accepted upstream change.",
+      "description": "Our saved-conversation example preserved information through a save and reload. Tested offline against DSPy 25162c4; no live model result or accepted upstream change.",
       "url": "https://github.com/hyperdrift-io/orchestra/pull/5",
       "label": "Read the code and run the checks",
       "related": {
@@ -1097,7 +1097,7 @@
             "url": "https://github.com/stanfordnlp/dspy/issues/10675"
           },
           {
-            "label": "The DSPy version tested on 30 October",
+            "label": "DSPy at commit 25162c4, the version we tested",
             "url": "https://github.com/stanfordnlp/dspy/tree/25162c4fc05c2d2d019b0ffb5b6b2a9f315ec007"
           }
         ],
@@ -1127,8 +1127,8 @@
     "steps": [
       "Pass the ID in-process",
       "Prefer the library's ID",
-      "Share nothing unlisted",
-      "Only where referenced"
+      "Avoid unlisted attributes",
+      "Skip unreferenced signals"
     ],
     "proof": {
       "heading": "Follow one conversation",
@@ -1147,7 +1147,7 @@
     "visualization": {
       "kind": "conversation-trace",
       "takeaway": "One conversation ID, carried from the agent into the model and tool calls nested inside it.",
-      "description": "An illustrative trace of one support conversation in one process. Without propagation, only spans whose own library knows the conversation record its ID, so a query by conversation finds three of six spans. With the rule, the agent framework passes the ID in context and the nested model calls record it too. A remote agent's library has its own session ID, and that value wins. The token metric never carries the ID because GenAI metrics don't reference it. The third view shows why #556 left agent names out of the list: inherited, the remote agent's span would name its caller.",
+      "description": "An illustrative trace of one support conversation in one process. Without propagation, only spans whose own library knows the conversation record its ID, so a query by conversation finds three of six spans. With the rule, the agent framework passes the ID in context and the nested model calls record it too. A remote agent's library keeps its own session ID, as the rule recommends. The token metric stays without the ID because GenAI metrics don't reference it. The third view shows why #556 left agent names out of the list: inherited, the remote agent's span would name its caller.",
       "sources": [
         {
           "label": "Merged pull request #556",

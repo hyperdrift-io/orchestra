@@ -44,8 +44,8 @@ const spans: readonly Span[] = [
 const rules = [
   { id: 'pass', text: 'Pass it to nested calls in the same process' },
   { id: 'prefer', text: 'Prefer the library’s own value' },
-  { id: 'listed', text: 'Share only what’s listed' },
-  { id: 'defined', text: 'Only on signals that reference it' },
+  { id: 'listed', text: 'Avoid sharing what isn’t listed' },
+  { id: 'defined', text: 'Keep it off signals that don’t reference it' },
 ] as const;
 
 type RuleId = (typeof rules)[number]['id'];
@@ -59,7 +59,7 @@ const views: Record<View, { label: string; count: string; lit: readonly RuleId[]
   rule: {
     label: 'With the rule', count: '5 of 6 spans', lit: ['pass', 'prefer', 'defined'],
     title: 'Five of six spans carry it, without walking the trace.',
-    text: 'The framework puts the conversation ID in context, and the model client in the same process records it on both chat spans. The remote agent’s client has its own session ID, and the library’s value wins. The token metric stays without it, because GenAI metrics don’t reference the attribute.',
+    text: 'The framework puts the conversation ID in context, and the model client in the same process records it on both chat spans. The remote agent’s client keeps its own session ID, as the rule recommends. The token metric stays without it, because GenAI metrics don’t reference the attribute.',
   },
   names: {
     label: 'If agent names were inherited', count: '1 wrong agent', lit: ['listed'],
