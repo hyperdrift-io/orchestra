@@ -63,7 +63,7 @@ export default async function ArticlePage({ params }: Props) {
       </div>
       <p>{article.excerpt}</p>
       <div data-article-meta=""><span>{article.byline !== null && <>By {article.byline ?? 'Yann VR'} · </>}{article.minutes} min read{article.publishedAt && <> · Published <time dateTime={article.publishedAt}>{articleDateLabel(article.publishedAt)}</time></>}{article.updatedAt && article.updatedAt !== article.publishedAt && <> · Updated <time dateTime={article.updatedAt}>{articleDateLabel(article.updatedAt)}</time></>}</span><a href="#article-share">Share article ↓</a></div>
-      {article.heroImage && <figure data-article-hero=""><img src={article.heroImage.src} alt={article.heroImage.alt} width={article.heroImage.width} height={article.heroImage.height} fetchPriority="high" /></figure>}
+      {article.heroImage && <figure data-article-hero=""><img src={article.heroImage.src} alt={article.heroImage.alt} width={article.heroImage.width} height={article.heroImage.height} fetchPriority="high" />{article.series === 'local-ai' && article.topic === 'Inference' && <figcaption>{article.image.caption} <a href={article.heroImage.src}>Full-size PNG</a></figcaption>}</figure>}
       <ArticleTags tags={tagsOf(article)} />
       {article.reviewedAt && <small data-reviewed="">Evidence reviewed {articleDateLabel(article.reviewedAt)} · <a href="/articles/ui-accessibility#method">Method and maintenance</a></small>}
     </header>

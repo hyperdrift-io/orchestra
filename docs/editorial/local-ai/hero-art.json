@@ -1,0 +1,38 @@
+{
+  "note": "Recraft V4.1 (recraftv4_1, 16:9, seed 20261217), crisp upscale, cropped to 1.905:1. Composition adapted from https://aidreamhub.com/prompts/premium-product-hero-ad-prompt: one hero object with a few contextual objects that carry the benefit. Founder direction, 17 December 2026: no chart or diagram as hero; charts stay in the body as evidence.",
+  "art": [
+    {
+      "page": "/articles/nvidia-rtx-3090-benchmarks",
+      "file": "public/articles/local-ai/rtx-3090-hero-v1.jpg",
+      "replaces": "scores.png (chart, now in the body)",
+      "idea": "One used card, two systems: dust and a blank shop tag say second-hand, gold and mint light say Windows and Ubuntu.",
+      "prompt": "Create an original wide 16:9 wordless editorial CGI cover for an article about testing one second-hand high-end graphics card on two operating systems. Hero object: a large, slightly worn three-fan desktop graphics card with a dark metal shroud, faint scuffs and a little dust on the fan blades, standing upright on an open bench-test frame with its fans facing the viewer. A blank cream paper shop tag hangs from its bracket on a string, marking it as bought used. Two small boot drives lie on the bench in front of it, one lit gold, one lit mint, as if about to be swapped. The card is split-lit: warm gold from the left, cool mint from the right, meeting on the centre fan. Low three-quarter viewpoint, the card fills about half the frame. Editorial still life with precise luminous CGI surfaces, warm ink #14120E background, ivory #FFF0D7 and warm gold #F5BC67 light on one side, restrained mint #7FD9C4 light on the other. Elegant asymmetric arrangement, refined soft studio lighting, minimal props, shallow depth of field. Whole subject inside the central 80%, readable as a small thumbnail. No words, letters, numbers, labels, logos, brand marks or watermark anywhere, including on the hardware. No hands, people, cursor, mouse pointer, robot, brain, screens with charts, graphs or diagrams. Original conceptual illustration, not a product photo or advert.",
+      "rejected": {
+        "bench-b": "Lamp and cables read as a still life; the two systems are lost.",
+        "bench-c": "Heroic but new-looking; used for the series card instead."
+      }
+    },
+    {
+      "page": "/articles/nvidia-vram-test",
+      "file": "public/articles/local-ai/vram-heat-v1.jpg",
+      "replaces": "vram-art.png (temperature traces)",
+      "idea": "The heat is under the backplate: the memory runs hotter than the cooler suggests.",
+      "prompt": "Create an original wide 16:9 wordless editorial CGI cover for an article about finding hidden heat in a used graphics card's memory. Hero object: a three-fan graphics card with its backplate lifted away and floating slightly above it, revealing rows of small memory chips glowing deep amber with heat underneath, while the rest of the card stays dark and cool in mint light. A thin column of heat shimmer rises from the chips. Low three-quarter viewpoint, dramatic contrast between the hot hidden memory and the cool exterior. Editorial still life with precise luminous CGI surfaces, warm ink #14120E background, ivory #FFF0D7 and warm gold #F5BC67 light on one side, restrained mint #7FD9C4 light on the other. Elegant asymmetric arrangement, refined soft studio lighting, minimal props, shallow depth of field. Whole subject inside the central 80%, readable as a small thumbnail. No words, letters, numbers, labels, logos, brand marks or watermark anywhere, including on the hardware. No hands, people, cursor, mouse pointer, robot, brain, screens with charts, graphs or diagrams. Original conceptual illustration, not a product photo or advert.",
+      "known_flaw": "A sticker on the board carries text-like marks, unreadable at hero size.",
+      "rejected": {
+        "vram-a": "Reads as a generic CPU, not a graphics card.",
+        "vram-c": "Abstract chips; loses the card."
+      }
+    },
+    {
+      "page": "/articles/local-ai",
+      "file": "public/articles/local-ai/series.png",
+      "replaces": "chart and title card",
+      "idea": "The card on the test stand between gold and mint light.",
+      "prompt": "Create an original wide 16:9 wordless editorial CGI cover for an article about what one second-hand graphics card revealed when tested on two operating systems. Hero object: a large three-fan desktop graphics card seen from a low dramatic angle on an open-air test frame, like a car on a dyno. Its fans glow faintly from within. On the left, warm gold light; on the right, cool mint light; the reflection of both colours slides across its brushed metal shroud. A blank cream price tag on a string hangs from the bracket to show it was bought used. Soft haze, a few dust motes in the light beams. Heroic, desirable, slightly cinematic. Editorial still life with precise luminous CGI surfaces, warm ink #14120E background, ivory #FFF0D7 and warm gold #F5BC67 light on one side, restrained mint #7FD9C4 light on the other. Elegant asymmetric arrangement, refined soft studio lighting, minimal props, shallow depth of field. Whole subject inside the central 80%, readable as a small thumbnail. No words, letters, numbers, labels, logos, brand marks or watermark anywhere, including on the hardware. No hands, people, cursor, mouse pointer, robot, brain, screens with charts, graphs or diagrams. Original conceptual illustration, not a product photo or advert.",
+      "rejected": {
+        "hub-a": "Card stood on end, odd structure."
+      }
+    }
+  ]
+}

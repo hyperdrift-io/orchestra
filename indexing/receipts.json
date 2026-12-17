@@ -336,11 +336,11 @@
       "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
       "slug": "pinecone-weaviate-chroma-agent-retrieval",
       "content_sha256": "c2511d26220573013f0b8615326711123f8712c33425f4989e524ff009c4aa04",
-      "template_sha256": "a09b5315344f3e4fa9840f4d5b6feeb1ddf04773b0242fa36805a798a3d4a895",
-      "manifest_sha256": "4bb0d37ad03e3500c670b0febd1803b57a81626de2b28becd554465d66bf9e09",
+      "template_sha256": "c71e023e09056a03fd63c797008be7afd991179578dfd7971bde6c95af14f6ca",
+      "manifest_sha256": "71e5dcf5050f4c4f9486882f68361df4919067a3bacf5ad104931d38b752ff51",
       "case_sha256": "fb7d5c768d215eff782f17d02431b32f65e4de61df981b41d6565397af540f70",
-      "source_revision": "a3e144a5cb20ad47f625fc6ff6aa117843a2bdef",
-      "checked_at": "2026-12-17T08:21:09+00:00",
+      "source_revision": "48970b850b85deab30fd0236aac6492f681d97f2",
+      "checked_at": "2026-12-17T22:50:24+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -465,13 +465,300 @@
         "report_sha256": "ee3ab55467aa11122fb90b578ef7d2fd263646035e0d10e7fc7768272c5ec477"
       },
       "template_review": {
-        "previous_receipt_sha256": "ed5f548a03464ca600454d8d332db4ca7099e4feec59ff8dad9f9aa03dc84bd6",
-        "previous_source_revision": "b7a14c9aef4d9b1ac9433089acf94674c0b77790",
-        "previous_manifest_sha256": "5568aacfe80e14fe02a1dc4238e9f91e36ee0158aefb1374bb5d0576affe7b86",
-        "previous_template_sha256": "59efdacd2574bf1aaa7d63b5197d81b5b98bb90726f7aee18b33f536964a0a2f",
-        "evidence": "indexing/maintenance/release-main-20261217/render-amendment-a3e144a.json",
-        "scope": "The founder article's first-read ending changes only shared template files for this article: its source, render, links, meta, structured data and share-image bytes equal live, the reviewed and released render. Review 8a8b4f71 covers the unchanged article."
+        "previous_receipt_sha256": "6ee5a00878f3b578ad8b1705179a0cbb873204f001f3ee5e02162a08fe3b3d38",
+        "previous_source_revision": "a3e144a5cb20ad47f625fc6ff6aa117843a2bdef",
+        "previous_manifest_sha256": "4bb0d37ad03e3500c670b0febd1803b57a81626de2b28becd554465d66bf9e09",
+        "previous_template_sha256": "a09b5315344f3e4fa9840f4d5b6feeb1ddf04773b0242fa36805a798a3d4a895",
+        "evidence": "indexing/maintenance/nvidia-series-20261217/render-amendment.json",
+        "scope": "The NVIDIA series candidate changes only shared template files for this article: its source, render, links, meta, structured data, visible page text and share-image bytes equal live. Review 8a8b4f71 covers the unchanged article."
       }
+    },
+    {
+      "schema_version": 1,
+      "url": "https://hyperdrift.io/articles/nvidia-rtx-3090-benchmarks",
+      "slug": "nvidia-rtx-3090-benchmarks",
+      "content_sha256": "1190cac57240c56595acd9a8c8bbe4f9fbdd07212121cea0fcea1865d302c3d0",
+      "template_sha256": "c71e023e09056a03fd63c797008be7afd991179578dfd7971bde6c95af14f6ca",
+      "manifest_sha256": "f2281f380c784f2f26b042c7d48203d05ff5e0ee2fc583bbb51327f74d2485cd",
+      "source_revision": "48970b850b85deab30fd0236aac6492f681d97f2",
+      "checked_at": "2026-12-17T23:21:57+00:00",
+      "verdict": "ready",
+      "checks": {
+        "technical": {
+          "status": "pass",
+          "evidence": "Read from the dev preview of this worktree (127.0.0.1:59393, cwd content-nvidia-series) on 17 Dec 2026: 200, self-canonical, no robots meta, title and H1 match seoTitle, description equals the excerpt, Article and BreadcrumbList JSON-LD with datePublished 2026-12-17, og:image 1200 × 630 PNG served 200. Listed in sitemap.xml, llms.txt, feed.json and articles/feed.xml; robots.txt allows / for all agents. No link to the undated gaming guide, which is absent from every discovery surface. Production build render not read here: the release owner reads the built output and live page."
+        },
+        "semantic": {
+          "status": "pass",
+          "evidence": "“Switching operating system and driver moved our Blender score about four times as much as repeating the run.” The opening gives an owner of the same card the comparison rule before any number: a few per cent between two RTX 3090s can come from system and driver. Checked: medians 5,841.09 and 5,967.00, a 125.91 gap against within-system spreads of 23.35 and 32.32 (3.9×); power-cap counts 88/88/89 of 113 and 90/108, 91/106, 91/105; 320 memory-test readings with no thermal flag; image medians 12.06/14.51 s first and 7.55/7.50 s warm; coding 40.8 against 23.6 tokens/s at the longest prompt. It states its limits (one card, open frame, 350 W limit, no game frame times) beside the claims they limit."
+        },
+        "visual": {
+          "status": "pass",
+          "evidence": "Inspected the served 1200 × 630 share PNG: the dusty three-fan card with a blank tag on a steel bench, gold light left and mint right, two boot drives in front. Nothing is clipped and no text needs reading; it carries one card, two systems. The hero JPG is the same artwork, captioned as an illustration. scores.png reads at phone width: six dots, two labelled medians, a 5,800–5,950 axis whose truncation is visible from the tick labels. Alt text describes the result."
+        },
+        "sources": {
+          "status": "pass",
+          "evidence": "First-party: reader-data.zip (SHA-256 3f651a3a…ab8f, 46 members) passes shasum -c SHA256SUMS, and its analyse.py reproduces every figure checked. Blender Open Data medians are a dated extract in the archive (opendata/, captured 05:47 UTC 17 Dec 2026), because opendata.blender.org refused automated fetches (403) in this review. The method link to Blender's scoring page supports the per-run total rule."
+        },
+        "discovery": {
+          "status": "pass",
+          "evidence": "Routes in: /articles, the /articles/local-ai hub (in the sitemap), the indexable /articles/tag/local-ai tag page (four dated articles, over INDEXABLE_FROM = 3), Read next links between the four guides, and the download archive. AEO-REVIEW.md records the target question. These are routes, not evidence of crawling, indexing or citation; Search Console, Bing/IndexNow and generated-answer collection were not used. The record links to all three measured guides and the hub; the guides link back. It answers the card-comparison question, not the OS decision."
+        }
+      },
+      "brief": {
+        "reader_question": "I own or am buying a used RTX 3090: what should its Blender, memory, image-generation and coding numbers look like, and how do I compare mine fairly? Demand for “RTX 3090 benchmark” queries is a hypothesis; Search Console was not read.",
+        "contribution": "Yann VR's measured record of one second-hand 24 GiB RTX 3090 on Windows 11 (driver 610.88) and Ubuntu 26.04.1 (595.112.07), 17 Dec 2026, with the rule that the system and driver move a Blender score more than repetition does. Every figure is reproducible from the public archive and CSVs. Canonical home: https://hyperdrift.io/articles/nvidia-rtx-3090-benchmarks.",
+        "discovery_routes": "Search for RTX 3090 Blender/OptiX scores and used-card checks (hypothesis); answer engines quoting a dated, sourced score table; the hub and the three guides; the downloadable data. LinkedIn shares through Traction need their own approval.",
+        "growth_contribution": "Hypothesis, unmeasured: an engineer comparing hardware for local AI uses the record, then “Discuss your GPU workload” to bring their own task. Trust comes from the open data. No baseline; count qualified enquiries, not clicks.",
+        "next_step": "Run Blender Benchmark 3.3.0 with Blender 5.3.0, OptiX only, three complete runs, and compare your median total and per-scene rates with ours on the same OS; or ask which task to measure on your own hardware.",
+        "owner": "Yann VR owns the series, its position and wording, and approved the release on 17 Dec 2026. The hd-builder owns the release and its record. The HD indexer owns this pre-release review and post-release discovery follow-up. Hyperdrift's Growth Manager judges any enquiry. This receipt grants no release, submission or messaging authority.",
+        "follow_up": "Baseline: none; new URL. After the authorised release, read the production page and share image back, run hd growth sitemap orchestra, and record submitted, crawled, indexed, cited (3–5 fresh sessions per question, reported as a rate), referred visits and qualified enquiries as separate evidence. A failed read stays unknown. Trigger to revisit: comparable Windows measurements under one driver branch, or a new Blender/driver release that changes the comparison."
+      },
+      "findings": [
+        "Template nit, all four: og:image:alt joins title and alt as \"…NVIDIA?. A …\" (question mark then full stop). Shared renderer, already noted on the Pinecone receipt; fix in a later template batch.",
+        "Article JSON-LD names Hyperdrift as author and carries no dateModified, consistent with the rest of the catalogue.",
+        "Out of scope, for the editorial owner: docs/editorial/local-ai/README.md still says native Windows runs remain open for the local AI guide, and lists the held gaming guide. The article now carries Windows measurements; the internal record is stale, the public page is not.",
+        "Duplication judged: this record repeats headline figures from the three guides by design. It answers card comparison and links each figure to the guide that explains it; keep both."
+      ],
+      "images": [
+        {
+          "url": "https://hyperdrift.io/articles/nvidia-rtx-3090-benchmarks/opengraph-image?v=bde5aea13b95",
+          "sha256": "4387f58e403a7a8c60eb41597c2bca8048d3800b707b24ead9e3172f106a37c2",
+          "observed": "dev preview render"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/local-ai/rtx-3090-hero-v1.jpg",
+          "sha256": "e56d883de0cf68a7cff87fbfc3e855f67963322019187351c4e8f5a40428ef38"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/local-ai/scores.png",
+          "sha256": "b19d8352fcdbb8af32d85f79ba39602e23bbe22bf0c82b0a9ee154bddcb34041"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/local-ai/reader-data.zip",
+          "sha256": "3f651a3ae222c0e156f1235b8092bfa516dc68394a1ac6ba762090c04305ab8f"
+        }
+      ],
+      "review": {
+        "mode": "hd-indexer manual review",
+        "archon_run": null,
+        "note": "No Archon indexing-review run; the evidence above is this reviewer's own reading of the article, data archive, render and sources."
+      },
+      "release": "not_authorised_by_review"
+    },
+    {
+      "schema_version": 1,
+      "url": "https://hyperdrift.io/articles/nvidia-blender-windows-vs-linux",
+      "slug": "nvidia-blender-windows-vs-linux",
+      "content_sha256": "e9f0c678ffa66438af8c14839927b15a767483b0820b97ebe961e95dae84979a",
+      "template_sha256": "c71e023e09056a03fd63c797008be7afd991179578dfd7971bde6c95af14f6ca",
+      "manifest_sha256": "f2281f380c784f2f26b042c7d48203d05ff5e0ee2fc583bbb51327f74d2485cd",
+      "source_revision": "48970b850b85deab30fd0236aac6492f681d97f2",
+      "checked_at": "2026-12-17T23:21:57+00:00",
+      "verdict": "ready",
+      "checks": {
+        "technical": {
+          "status": "pass",
+          "evidence": "Read from the dev preview of this worktree (127.0.0.1:59393, cwd content-nvidia-series) on 17 Dec 2026: 200, self-canonical, no robots meta, title and H1 match seoTitle, description equals the excerpt, Article and BreadcrumbList JSON-LD with datePublished 2026-12-17, og:image 1200 × 630 PNG served 200. Listed in sitemap.xml, llms.txt, feed.json and articles/feed.xml; robots.txt allows / for all agents. No link to the undated gaming guide, which is absent from every discovery surface. Production build render not read here: the release owner reads the built output and live page."
+        },
+        "semantic": {
+          "status": "pass",
+          "evidence": "The answer leads: Ubuntu scored 2.16% higher in one session per system, every Ubuntu scene beat every Windows scene, and the driver changed with the OS, so the result ranks two installations, not Linux. The “surprise was the clock” observation (1,905 against 1,920 MHz at the median under load) earns attention. Checked against analyse.py: run totals, scene medians 2,226.92/2,260.53, 1,974.86/2,030.38, 1,637.01/1,676.09; 1,115 samples over 30.041504 s = 2,226.92; 2.16% and 2.11% baselines; Open Data comparisons 3.12% and 2.04%; 658 readings. It names what would change the conclusion (reversed boot order, same driver branch) and cites Puget's renderer-dependent result as the limit."
+        },
+        "visual": {
+          "status": "pass",
+          "evidence": "Inspected the served share PNG: the Junk Shop render fills the card with thin dark bars top and bottom; the shopkeeper, robot and counter are whole, and the in-scene signs are part of the artwork, not text a reader needs. It is a real OptiX render from the tested scene set, credited in the body (CC BY-SA retained). blender.png: three paired bars with values, legible at phone width; alt text gives all six medians. Classroom and Monster stills carry their credits."
+        },
+        "sources": {
+          "status": "pass",
+          "evidence": "First-party: reader-data.zip (SHA-256 3f651a3a…ab8f, 46 members) passes shasum -c SHA256SUMS, and its analyse.py reproduces every figure checked. Opened 17 Dec 2026: Puget Systems (15 Dec 2025, RTX 5080 and RTX PRO 6000 Blackwell Max-Q, Ubuntu 24.04) reports Cycles GPU differences within run-to-run variation and a 10–12% Windows lead in V-Ray RTX, as the article says. Blender Open Data medians (5,847.73 over 16 Linux, 5,664.20 over 21 Windows) come from the archive's dated snapshot; the live query returned 403 to this reviewer. Blender manual, Open Data scoring, NVIDIA nvidia-smi and Microsoft WDDM links are documentation for definitions, not re-opened."
+        },
+        "discovery": {
+          "status": "pass",
+          "evidence": "Routes in: /articles, the /articles/local-ai hub (in the sitemap), the indexable /articles/tag/local-ai tag page (four dated articles, over INDEXABLE_FROM = 3), Read next links between the four guides, and the download archive. AEO-REVIEW.md records the target question. These are routes, not evidence of crawling, indexing or citation; Search Console, Bing/IndexNow and generated-answer collection were not used. It is the first guide in the series and links to the memory test, local AI guide, benchmark record and hub."
+        }
+      },
+      "brief": {
+        "reader_question": "Is Blender faster on Windows or Linux with an NVIDIA GPU? Searchers and answer engines meet this question often (hypothesis; no query data read).",
+        "contribution": "Measured on one RTX 3090 with Blender 5.3.0 and OptiX: Ubuntu 2.16% ahead in one session per system, with different drivers, so no causal OS estimate; the public Open Data medians answer a different question; changing renderer can matter more. Canonical home: https://hyperdrift.io/articles/nvidia-blender-windows-vs-linux.",
+        "discovery_routes": "Search questions such as “Blender Windows vs Linux”, “Cycles OptiX Linux faster” (hypotheses); answer engines needing a dated measured answer with a stated limit; the hub, tag page and benchmark record; the data archive.",
+        "growth_contribution": "Hypothesis, unmeasured: a studio or engineer deciding where to run GPU work reads a careful method and asks via “Talk to us” which part of their workflow to run locally. Educational first; count qualified enquiries only.",
+        "next_step": "Run three complete Blender Benchmark runs per system with OptiX only, compare medians against your within-system spread, and reverse the boot order before trusting a gap.",
+        "owner": "Yann VR owns the series, its position and wording, and approved the release on 17 Dec 2026. The hd-builder owns the release and its record. The HD indexer owns this pre-release review and post-release discovery follow-up. Hyperdrift's Growth Manager judges any enquiry. This receipt grants no release, submission or messaging authority.",
+        "follow_up": "Baseline: none; new URL. After the authorised release, read the production page and share image back, run hd growth sitemap orchestra, and record submitted, crawled, indexed, cited (3–5 fresh sessions per question, reported as a rate), referred visits and qualified enquiries as separate evidence. A failed read stays unknown. Trigger to revisit: comparable Windows measurements under one driver branch, or a new Blender/driver release that changes the comparison."
+      },
+      "findings": [
+        "Template nit, all four: og:image:alt joins title and alt as \"…NVIDIA?. A …\" (question mark then full stop). Shared renderer, already noted on the Pinecone receipt; fix in a later template batch.",
+        "Article JSON-LD names Hyperdrift as author and carries no dateModified, consistent with the rest of the catalogue.",
+        "Out of scope, for the editorial owner: docs/editorial/local-ai/README.md still says native Windows runs remain open for the local AI guide, and lists the held gaming guide. The article now carries Windows measurements; the internal record is stale, the public page is not.",
+        "The share card shows CC BY-SA artwork without an attribution line on the card itself; attribution and licence are in the article body. Acceptable for an excerpt card; Yann may prefer a credit in og:image:alt.",
+        "The live Open Data query could not be re-read (403); the dated snapshot in the archive is the evidence. Recheck by hand if a reader disputes the medians."
+      ],
+      "images": [
+        {
+          "url": "https://hyperdrift.io/articles/nvidia-blender-windows-vs-linux/opengraph-image?v=eed1001eb9a0",
+          "sha256": "8cbfd64ce48d94247284635d5793ec81f3154c4f66e585e920be8f87df01d3e3",
+          "observed": "dev preview render"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/local-ai/junkshop.png",
+          "sha256": "8d782abbc4aff567bd01ac0c14a51e859c8f047f917603d2ef9b235e134aa62e"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/local-ai/blender.png",
+          "sha256": "2bdb69a3dc150ef96f6e07a4639c519143449b79c029bdf61690c454f455f411"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/local-ai/classroom.jpg",
+          "sha256": "f0e9afacadc1a371f53d51be101c29dfacaa76c54f9b9669562a2baddb6999c8"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/local-ai/monster.jpg",
+          "sha256": "063b38d98b80ac856defeb0be8c024a38ab27084b5468bd454161b6e376660c8"
+        }
+      ],
+      "review": {
+        "mode": "hd-indexer manual review",
+        "archon_run": null,
+        "note": "No Archon indexing-review run; the evidence above is this reviewer's own reading of the article, data archive, render and sources."
+      },
+      "release": "not_authorised_by_review"
+    },
+    {
+      "schema_version": 1,
+      "url": "https://hyperdrift.io/articles/nvidia-vram-test",
+      "slug": "nvidia-vram-test",
+      "content_sha256": "b7f4adb2cdab924c1ee883837f4792bbb241f35601317fe8a824499581caf015",
+      "template_sha256": "c71e023e09056a03fd63c797008be7afd991179578dfd7971bde6c95af14f6ca",
+      "manifest_sha256": "f2281f380c784f2f26b042c7d48203d05ff5e0ee2fc583bbb51327f74d2485cd",
+      "source_revision": "48970b850b85deab30fd0236aac6492f681d97f2",
+      "checked_at": "2026-12-17T23:21:57+00:00",
+      "verdict": "ready",
+      "checks": {
+        "technical": {
+          "status": "pass",
+          "evidence": "Read from the dev preview of this worktree (127.0.0.1:59393, cwd content-nvidia-series) on 17 Dec 2026: 200, self-canonical, no robots meta, title and H1 match seoTitle, description equals the excerpt, Article and BreadcrumbList JSON-LD with datePublished 2026-12-17, og:image 1200 × 630 PNG served 200. Listed in sitemap.xml, llms.txt, feed.json and articles/feed.xml; robots.txt allows / for all agents. No link to the undated gaming guide, which is absent from every discovery surface. Production build render not read here: the release owner reads the built output and live page."
+        },
+        "semantic": {
+          "status": "pass",
+          "evidence": "Opens on the observation a buyer can use: core 69°C, memory junction 96°C, and nvidia-smi on Ubuntu left the memory reading blank. Then the useful mechanism: the tester's 15-second pause dropped the junction by 24°C while memory stayed full, so a screenshot can mislead. Checked in the archive: last Ubuntu row 05:42:06 at 69/96°C; Windows rows 06:40:27 and 06:40:42 fall 96→72°C at 22,947 MiB and 297→24 W; Ubuntu 60→80°C in nine seconds, first 96°C at 3:46; 162 and 158 samples; standard PASS lines in both logs, Ubuntu final PASS, Windows stopped by the 480-second limit; 22,528/6 rounded to 3,712 MiB gives 21.75 GiB. Limits are explicit: open frame, eight minutes, no safe-temperature claim."
+        },
+        "visual": {
+          "status": "pass",
+          "evidence": "Inspected the served share PNG: an exploded card with the backplate lifted and memory chips glowing, gold to dark gradient. Whole subject in frame, no text, and it shows exactly the hidden-heat idea. Captioned as an illustration on the page. temperature.png: two panels, clear legend, the 15 s pause annotated, readable on a phone; alt text states the result."
+        },
+        "sources": {
+          "status": "pass",
+          "evidence": "First-party: reader-data.zip (SHA-256 3f651a3a…ab8f, 46 members) passes shasum -c SHA256SUMS, and its analyse.py reproduces every figure checked. Opened 17 Dec 2026: memtest_vulkan v0.5.0 Readme says rare errors may need 2–3 hours, and describes the standard test, as the article says. Not re-opened: HWiNFO 6.42 forum changelog (403 to automated fetch) and the LACT NVAPI source; the article cites both as where its method came from, at a pinned commit for LACT. Recheck HWiNFO by hand if challenged."
+        },
+        "discovery": {
+          "status": "pass",
+          "evidence": "Routes in: /articles, the /articles/local-ai hub (in the sitemap), the indexable /articles/tag/local-ai tag page (four dated articles, over INDEXABLE_FROM = 3), Read next links between the four guides, and the download archive. AEO-REVIEW.md records the target question. These are routes, not evidence of crawling, indexing or citation; Search Console, Bing/IndexNow and generated-answer collection were not used. It sits between the Blender and local AI guides and links both."
+        }
+      },
+      "brief": {
+        "reader_question": "How do I test the video memory of a used NVIDIA card on Windows or Linux, and what temperature should I read? Demand is a hypothesis.",
+        "contribution": "A repeatable method (memtest_vulkan, a separate temperature log including memory junction through NVAPI) and two warnings from our logs: nvidia-smi can omit the memory sensor, and the tester's pause hides the heat. Canonical home: https://hyperdrift.io/articles/nvidia-vram-test.",
+        "discovery_routes": "Search questions such as “test GPU VRAM Linux”, “RTX 3090 memory junction temperature”, “used GPU memory test” (hypotheses); answer engines; hub, tag page and Read next; the archive with logs.",
+        "growth_contribution": "Hypothesis, unmeasured: hardware-minded engineers trust the series and some ask which workflow to run locally. No baseline; count qualified enquiries only.",
+        "next_step": "Start a temperature log that includes memory junction, run memtest_vulkan past its five-minute verdict, and read the log for errors and for the pause before trusting a peak.",
+        "owner": "Yann VR owns the series, its position and wording, and approved the release on 17 Dec 2026. The hd-builder owns the release and its record. The HD indexer owns this pre-release review and post-release discovery follow-up. Hyperdrift's Growth Manager judges any enquiry. This receipt grants no release, submission or messaging authority.",
+        "follow_up": "Baseline: none; new URL. After the authorised release, read the production page and share image back, run hd growth sitemap orchestra, and record submitted, crawled, indexed, cited (3–5 fresh sessions per question, reported as a rate), referred visits and qualified enquiries as separate evidence. A failed read stays unknown. Trigger to revisit: comparable Windows measurements under one driver branch, or a new Blender/driver release that changes the comparison."
+      },
+      "findings": [
+        "Template nit, all four: og:image:alt joins title and alt as \"…NVIDIA?. A …\" (question mark then full stop). Shared renderer, already noted on the Pinecone receipt; fix in a later template batch.",
+        "Article JSON-LD names Hyperdrift as author and carries no dateModified, consistent with the rest of the catalogue.",
+        "Out of scope, for the editorial owner: docs/editorial/local-ai/README.md still says native Windows runs remain open for the local AI guide, and lists the held gaming guide. The article now carries Windows measurements; the internal record is stale, the public page is not."
+      ],
+      "images": [
+        {
+          "url": "https://hyperdrift.io/articles/nvidia-vram-test/opengraph-image?v=bcf7266a568c",
+          "sha256": "9130d5c79fa081ad61ed521ded646b806d833019713aaa7ffbe54f4b13e8330a",
+          "observed": "dev preview render"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/local-ai/vram-heat-v1.jpg",
+          "sha256": "0f55e115f05ed2d839053730e83361954fed189d7c01d6d4d0f446551ebb71d8"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/local-ai/temperature.png",
+          "sha256": "db43c768a6b51f3aa96d96d2dcfeb4cbf2e5cbfa447cc6417ae9d9eab7cf2176"
+        }
+      ],
+      "review": {
+        "mode": "hd-indexer manual review",
+        "archon_run": null,
+        "note": "No Archon indexing-review run; the evidence above is this reviewer's own reading of the article, data archive, render and sources."
+      },
+      "release": "not_authorised_by_review"
+    },
+    {
+      "schema_version": 1,
+      "url": "https://hyperdrift.io/articles/nvidia-local-ai-windows-vs-linux",
+      "slug": "nvidia-local-ai-windows-vs-linux",
+      "content_sha256": "75e4f53b920679fc1fcfcb7c80afc7539551cb678b8e436670435cb3341b1067",
+      "template_sha256": "c71e023e09056a03fd63c797008be7afd991179578dfd7971bde6c95af14f6ca",
+      "manifest_sha256": "f2281f380c784f2f26b042c7d48203d05ff5e0ee2fc583bbb51327f74d2485cd",
+      "source_revision": "48970b850b85deab30fd0236aac6492f681d97f2",
+      "checked_at": "2026-12-17T23:21:57+00:00",
+      "verdict": "ready",
+      "checks": {
+        "technical": {
+          "status": "pass",
+          "evidence": "Read from the dev preview of this worktree (127.0.0.1:59393, cwd content-nvidia-series) on 17 Dec 2026: 200, self-canonical, no robots meta, title and H1 match seoTitle, description equals the excerpt, Article and BreadcrumbList JSON-LD with datePublished 2026-12-17, og:image 1200 × 630 PNG served 200. Listed in sitemap.xml, llms.txt, feed.json and articles/feed.xml; robots.txt allows / for all agents. No link to the undated gaming guide, which is absent from every discovery surface. Production build render not read here: the release owner reads the built output and live page."
+        },
+        "semantic": {
+          "status": "pass",
+          "evidence": "The opening answers the query in its title: images within 2% once loaded, a coding assistant 10% to 42% slower on Windows as prompts grew, identical tokens on both, different drivers so no OS-alone claim. The production section turns it into a decision: a Linux-only serving runtime settles it. Recomputed from the CSVs: coding medians 45.7/44.4/40.8 against 41.3/33.7/23.6 tokens/s (9.7%, 24.2%, 42.1% fewer), first token 2.84 against 3.02 s (+6.5%), totals 3.78 against 4.67 s (+23%), task spread ≤1.10 tokens/s; image first-launch medians 12.06/14.51 s, warm 7.55/7.50 s, per-launch sums 74.66–76.12 and 74.57–74.75 s; 1024 single 7.54/7.40, 1536 18.83/18.49 (2.50× time for 2.25× pixels), pairs 14.62/14.47 s; all nine responses failed the fenced check and passed after removing fences."
+        },
+        "visual": {
+          "status": "pass",
+          "evidence": "Inspected the served share PNG: the actual seed-0 benchmark output (origami fox before an open case with a three-fan card), square image centred with dark side bars; whole subject visible, no text. The caption says it came from the benchmark, so the art doubles as evidence of the workload. ai-speed.png: titled, signed percentages with absolute values beside each bar, legible on a phone; its 7.47/7.51 s ten-image row is the median of the three launch medians, matching its subtitle."
+        },
+        "sources": {
+          "status": "pass",
+          "evidence": "First-party: reader-data.zip (SHA-256 3f651a3a…ab8f, 46 members) passes shasum -c SHA256SUMS, and its analyse.py reproduces every figure checked; CSVs recomputed. Opened 17 Dec 2026: vLLM GPU install page (developer preview docs) lists OS: Linux, as the article dates and qualifies; Puget Systems (1 Apr 2024, RTX 4080) found a small Ubuntu lead, Ubuntu ahead with SDPA and last with xFormers in ComfyUI, and slightly faster ComfyUI on Windows with HAGS off; the Z-Image-Turbo model card's Diffusers example uses 9 steps for 8 DiT forwards. Qwen2.5-Coder model card not re-opened; it is cited as the model's home."
+        },
+        "discovery": {
+          "status": "pass",
+          "evidence": "Routes in: /articles, the /articles/local-ai hub (in the sitemap), the indexable /articles/tag/local-ai tag page (four dated articles, over INDEXABLE_FROM = 3), Read next links between the four guides, and the download archive. AEO-REVIEW.md records the target question. These are routes, not evidence of crawling, indexing or citation; Search Console, Bing/IndexNow and generated-answer collection were not used. It links to the Blender guide, memory test, benchmark record and hub."
+        }
+      },
+      "brief": {
+        "reader_question": "Should I run local AI on Windows or Linux with an NVIDIA GPU? A common decision for developers building local inference (hypothesis; no query data read).",
+        "contribution": "Measured on one RTX 3090: image generation is a wash once loaded; a coding assistant's generation rate falls behind on Windows as context grows; a required serving runtime such as vLLM can decide first. All requests, timings, images and the ComfyUI workflow are downloadable. Canonical home: https://hyperdrift.io/articles/nvidia-local-ai-windows-vs-linux.",
+        "discovery_routes": "Search and answer-engine questions such as “Windows vs Linux for local LLM”, “ComfyUI Windows or Linux”, “RTX 3090 tokens per second” (hypotheses); the hub, tag page and benchmark record; the CSVs and workflow JSON.",
+        "growth_contribution": "Hypothesis, unmeasured: the most commercially relevant guide; teams planning local AI ask via “Talk to us” which part of their workflow to run locally. No baseline; count qualified enquiries only.",
+        "next_step": "Time your own workload on both systems with the same model files, separating first-token wait from generation rate, and check whether your serving runtime already requires Linux.",
+        "owner": "Yann VR owns the series, its position and wording, and approved the release on 17 Dec 2026. The hd-builder owns the release and its record. The HD indexer owns this pre-release review and post-release discovery follow-up. Hyperdrift's Growth Manager judges any enquiry. This receipt grants no release, submission or messaging authority.",
+        "follow_up": "Baseline: none; new URL. After the authorised release, read the production page and share image back, run hd growth sitemap orchestra, and record submitted, crawled, indexed, cited (3–5 fresh sessions per question, reported as a rate), referred visits and qualified enquiries as separate evidence. A failed read stays unknown. Trigger to revisit: comparable Windows measurements under one driver branch, or a new Blender/driver release that changes the comparison."
+      },
+      "findings": [
+        "Template nit, all four: og:image:alt joins title and alt as \"…NVIDIA?. A …\" (question mark then full stop). Shared renderer, already noted on the Pinecone receipt; fix in a later template batch.",
+        "Article JSON-LD names Hyperdrift as author and carries no dateModified, consistent with the rest of the catalogue.",
+        "Out of scope, for the editorial owner: docs/editorial/local-ai/README.md still says native Windows runs remain open for the local AI guide, and lists the held gaming guide. The article now carries Windows measurements; the internal record is stale, the public page is not."
+      ],
+      "images": [
+        {
+          "url": "https://hyperdrift.io/articles/nvidia-local-ai-windows-vs-linux/opengraph-image?v=0409b15590c1",
+          "sha256": "e658456f2f49f5df49422c748869c509c48c2e23382a267ffccba95ff85770b3",
+          "observed": "dev preview render"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/local-ai/fox-0.png",
+          "sha256": "ac611ded13f6401dea4d4b97d4a839bab08fc7cad0403739f88eed4973415963"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/local-ai/ai-speed.png",
+          "sha256": "8a7e78f2875dbb1e07cbc65ab2a9da721e92cbd093ee72a5d4e12d7fa9534bc1"
+        }
+      ],
+      "review": {
+        "mode": "hd-indexer manual review",
+        "archon_run": null,
+        "note": "No Archon indexing-review run; the evidence above is this reviewer's own reading of the article, data archive, render and sources."
+      },
+      "release": "not_authorised_by_review"
     }
   ]
 }

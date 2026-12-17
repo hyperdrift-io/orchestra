@@ -7,3 +7,13 @@
 [data-link-preview-panel] [data-link-preview-actions] :is(a,button) { font: inherit; font-size: .85rem; background: transparent; color: var(--gold-light); border: 0; cursor: pointer; }
 [data-link-preview-touch], [data-link-preview-document] a { color: var(--gold-light); }
 [data-link-preview-document] { line-height: 1.8; }
+
+/* A reviewed text note needs only the space its evidence occupies. */
+[data-link-preview-panel][popover]:has([data-link-preview-document]) { width: min(62ch, calc(100vw - 2rem)); height: auto; bottom: auto; max-height: calc(100dvh - 2rem); }
+[data-link-preview-panel]:has([data-link-preview-document]) [data-link-preview-viewport] { flex: 0 1 auto; }
+[data-link-preview-panel] [data-link-preview-document] { flex: 0 1 auto; padding: 1rem 1.25rem; line-height: 1.6; }
+[data-link-preview-document] > :last-child { margin-bottom: 0; }
+@media (max-width:640px) {
+  [data-link-preview-panel][popover]:has([data-link-preview-document]) { inset: auto .5rem .5rem; width: auto; max-height: calc(100dvh - 1rem); }
+  [data-link-preview-panel] [data-link-preview-document] { padding: .8rem; }
+}

@@ -1,3 +1,4 @@
+import { ArticleFoldTarget } from './ArticleFoldTarget';
 import { ArticlePermalink } from '@/lib/article-experience/components';
 import { articleLabels } from '@/lib/article-reading';
 import { Fragment, type ReactNode } from 'react';
@@ -19,6 +20,7 @@ function Inline({ text, sourceNotes = true }: { text: string; sourceNotes?: bool
       const href = link[2];
       if (enquiryLink.test(href)) return <Fragment key={index}>{link[1]}</Fragment>;
       if (!/^(https:\/\/|\/(?!\/)|#)/.test(href)) return <Fragment key={index}>{link[1]}</Fragment>;
+      if (/^\/articles\/local-ai\/[a-z0-9-]+\.(?:csv|json|zip)$/.test(href)) return <a key={index} href={href} download>{link[1]}</a>;
       if (sourceNotes && citationStaysText(href)) return <span key={index} data-citation-text="">{link[1]}</span>;
       const note = sourceNotes ? articleSourceNote(href.split('#')[0]) : undefined;
       return <ArticleSourceLink key={index} href={href} note={note} body={note?.content && note.content.split('\n\n').map((paragraph, at) => <p key={at}>{paragraph}</p>)} labels={articleLabels} intent={sourceNotes ? 'preview' : 'navigate'}>{link[1]}</ArticleSourceLink>;
@@ -33,7 +35,14 @@ function Inline({ text, sourceNotes = true }: { text: string; sourceNotes?: bool
 export function ArticleBody({ blocks, share, visualization, figures, sourceNotes = true }: { blocks: ArticleBlock[]; share?: Share; visualization?: ReactNode; figures?: Record<string, ReactNode>; sourceNotes?: boolean }) {
   const explicitVisual = blocks.some((block) => block.kind === 'visual' && block.visual === 'primary');
   const insertAt = explicitVisual ? -1 : blocks.findIndex((block) => block.kind === 'quote');
-  return <div id="article-body" data-article-body="">{blocks.map((block, index) => {
+  return <div id="article-body" data-article-body="">{blocks.some((block) => block.kind === 'fold') && <ArticleFoldTarget />}{blocks.map((block, index) => {
+    if (block.kind === 'fold') return <details key={index} data-technical-note="" id={block.id}>
+      <summary>{block.summary}</summary>
+      {block.paragraphs.map(({ id, text }) => <p key={id} id={id} tabIndex={-1}>
+        <Inline text={text} sourceNotes={sourceNotes} />
+        {share && <ArticlePermalink canonical={share.url} anchor={id} label={articleLabels.paragraphLink} labels={articleLabels} />}
+      </p>)}
+    </details>;
     if (block.kind === 'heading') return <h2 key={index} id={block.id} tabIndex={-1}>{block.text}{share && block.id && <ArticlePermalink canonical={share.url} anchor={block.id} label={articleLabels.sectionLink} labels={articleLabels} />}</h2>;
     if (block.kind === 'quote') {
       const quote = <blockquote><p><Inline text={block.text} /></p></blockquote>;

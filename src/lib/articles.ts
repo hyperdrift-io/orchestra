@@ -10,7 +10,8 @@ import { articleShareImage } from './share-metadata';
 import { interfaceFigure } from './ui-accessibility-figures';
 import { articleSeries } from './article-series';
 
-export type ArticleBlock = { kind: 'heading' | 'paragraph' | 'quote'; text: string; id?: string } |
+type Fold = { kind: 'fold'; summary: string; id: string; paragraphs: { text: string; id: string }[] };
+export type ArticleBlock = Fold | { kind: 'heading' | 'paragraph' | 'quote'; text: string; id?: string } |
   { kind: 'image'; src: string; alt: string } | { kind: 'visual'; visual: string };
 
 /** `{{visual:<kind>}}` on its own line places a catalogue figure in the body. */
@@ -20,7 +21,26 @@ export const figureId = (kind: string) => `article-visual-${kind}`;
 /** Our editorial source uses only headings, paragraphs, quotations and images. No raw HTML is executed. */
 function parseBody(source: string, overrides: AnchorOverrides): ArticleBlock[] {
   const idFor = createAnchorIds(overrides);
-  return source.trim().split(/\n\s*\n/).map((text) => {
+  const blocks: ArticleBlock[] = [];
+  let fold: Fold | undefined;
+  for (const text of source.trim().split(/\n\s*\n/)) {
+    const start = text.match(/^<details><summary>([^<>]+)<\/summary>$/);
+    if (start && !fold) {
+      fold = { kind: 'fold', summary: start[1], id: idFor(start[1], 'heading'), paragraphs: [] };
+    } else if (fold && text === '</details>') {
+      blocks.push(fold);
+      fold = undefined;
+    } else if (fold) {
+      if (start || text.startsWith('## ') || visualMarker.test(text)) throw Error('Expected only paragraphs inside a technical note.');
+      fold.paragraphs.push({ text, id: idFor(text, 'paragraph') });
+    } else {
+      blocks.push(parseBlock(text));
+    }
+  }
+  if (fold) throw Error('Unclosed technical note');
+  return blocks;
+
+  function parseBlock(text: string): ArticleBlock {
     const marker = text.trim().match(visualMarker);
     if (marker) return { kind: 'visual', visual: marker[1] };
     const image = text.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
@@ -31,7 +51,7 @@ function parseBody(source: string, overrides: AnchorOverrides): ArticleBlock[] {
     }
     if (text.startsWith('> ')) return { kind: 'quote', text: text.slice(2) };
     return { kind: 'paragraph', text: text.replace(/\n/g, ' '), id: idFor(text, 'paragraph') };
-  });
+  }
 }
 
 export const getArticle = cache((slug: string) => {
@@ -47,7 +67,7 @@ export const getArticle = cache((slug: string) => {
 export const articleSearchEntries = cache((): SearchEntry[] => visibleArticles().map((article) => {
   const source = readFileSync(join(process.cwd(), 'content', 'articles', `${article.slug}.md`), 'utf8');
   const { slug, title, excerpt, topic, example, exampleStatus, oss, heroImage } = article;
-  return { slug, title, excerpt, topic, example, exampleStatus, oss, heroImage, tags: tagsOf(article), text: plainText([article.seoTitle ?? '', article.shareLine, source.replace(/^\{\{visual:[a-z-]+\}\}$/gm, '')].join('\n')) };
+  return { slug, title, excerpt, topic, example, exampleStatus, oss, heroImage, tags: tagsOf(article), text: plainText([article.seoTitle ?? '', article.shareLine, source.replace(/<\/?(?:details|summary)>/g, '').replace(/^\{\{visual:[a-z-]+\}\}$/gm, '')].join('\n')) };
 }));
 
 export function collectionJsonLd(name: string, description: string, url: string, list: ArticleSummary[]) {

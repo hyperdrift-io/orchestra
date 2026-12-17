@@ -16,6 +16,9 @@ const config: NextConfig = {
   },
   async redirects() {
     return [
+      { source: '/articles/rtx-3090-windows-vs-ubuntu-blender', destination: '/articles/nvidia-blender-windows-vs-linux', permanent: true },
+      { source: '/articles/used-rtx-3090-vram-test', destination: '/articles/nvidia-vram-test', permanent: true },
+      { source: '/articles/rtx-3090-local-ai-windows-vs-linux', destination: '/articles/nvidia-local-ai-windows-vs-linux', permanent: true },
       // Historical MCP Maker links now reach the scoped Orchestra offer and its evidence.
       { source: '/mcp-maker', destination: '/work#work-nextrole', permanent: true },
       { source: '/services/mcp-maker', destination: '/work#work-nextrole', permanent: true },

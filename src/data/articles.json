@@ -1699,5 +1699,347 @@
     "shareArtworkOnly": true,
     "publishedAt": null,
     "order": 28
+  },
+  {
+    "slug": "nvidia-blender-windows-vs-linux",
+    "title": "Is Blender faster on Windows or Linux with NVIDIA?",
+    "seoTitle": "Is Blender faster on Windows or Linux with NVIDIA?",
+    "topic": "Blender",
+    "excerpt": "A second-hand NVIDIA GeForce RTX 3090 scored 2.16% higher on Ubuntu despite a lower GPU clock. Six Blender 5.3.0 runs in one session per system show where the lead held and what the drivers leave open.",
+    "shareLine": "A second-hand NVIDIA GeForce RTX 3090 rendered faster in Blender on Ubuntu while running a lower median GPU clock under load.",
+    "order": 29,
+    "readNext": "nvidia-vram-test",
+    "example": "OptiX",
+    "exampleStatus": "OptiX",
+    "ctaLabel": "Talk to us",
+    "invite": "Which part of your workflow would you like to run locally?",
+    "tags": [
+      "local-ai"
+    ],
+    "steps": [],
+    "proof": {
+      "description": "Each bar shows the middle of three rates for one scene. The overall score uses the middle of three run totals.",
+      "heading": "Blender scores by scene",
+      "url": "https://opendata.blender.org/about/#benchmark-score",
+      "label": "Blender scoring"
+    },
+    "media": null,
+    "heroImage": {
+      "src": "/articles/local-ai/junkshop.png",
+      "alt": "A colourful workshop packed with spare parts in Alex Treviño’s The Junk Shop",
+      "width": 1200,
+      "height": 600
+    },
+    "image": {
+      "src": "/articles/local-ai/junkshop.png",
+      "alt": "A colourful workshop packed with spare parts in Alex Treviño’s The Junk Shop",
+      "width": 1200,
+      "height": 600,
+      "caption": "A colourful workshop packed with spare parts in Alex Treviño’s The Junk Shop"
+    },
+    "shareArtworkOnly": true,
+    "visualization": {
+      "kind": "editorial",
+      "image": "/articles/local-ai/blender.png",
+      "alt": "Median samples per minute, Windows then Ubuntu. Monster 2,226.9 and 2,260.5, Junkshop 1,974.9 and 2,030.4, Classroom 1,637.0 and 1,676.1.",
+      "title": "Blender scores by scene",
+      "description": "Each bar shows the middle of three rates for one scene. The overall score uses the middle of three run totals.",
+      "takeaway": "Median samples per minute, Windows then Ubuntu. Monster 2,226.9 and 2,260.5, Junkshop 1,974.9 and 2,030.4, Classroom 1,637.0 and 1,676.1.",
+      "evidenceLabel": "Blender 5.3.0 · six measured runs",
+      "download": "/articles/local-ai/blender.png",
+      "reviewed": "17 December 2026",
+      "sources": [
+        {
+          "label": "Blender scoring",
+          "url": "https://opendata.blender.org/about/#benchmark-score"
+        }
+      ]
+    },
+    "series": "local-ai",
+    "seriesOrder": 1,
+    "publishedAt": "2026-12-17",
+    "byline": null,
+    "evidenceFiles": [
+      "/articles/local-ai/classroom.jpg",
+      "/articles/local-ai/monster.jpg",
+      "/articles/local-ai/reader-data.zip"
+    ]
+  },
+  {
+    "slug": "nvidia-vram-test",
+    "title": "How to test NVIDIA video memory on Windows and Linux",
+    "seoTitle": "How to test NVIDIA video memory on Windows and Linux",
+    "topic": "Memory",
+    "excerpt": "A second-hand NVIDIA GeForce RTX 3090 read 69°C at the core and 96°C at the memory junction. How we tested its memory for errors on Windows and Linux, and why a 15-second pause hides the heat.",
+    "shareLine": "A 15-second pause cooled the memory of a second-hand NVIDIA GeForce RTX 3090 by 24°C while it was still nearly full.",
+    "order": 30,
+    "readNext": "nvidia-local-ai-windows-vs-linux",
+    "example": "GDDR6X",
+    "exampleStatus": "GDDR6X",
+    "ctaLabel": "Talk to us",
+    "invite": "Which part of your workflow would you like to run locally?",
+    "tags": [
+      "local-ai"
+    ],
+    "steps": [],
+    "proof": {
+      "description": "We recorded the core, hotspot and memory junction about three seconds apart during eight minutes of memtest_vulkan.",
+      "heading": "Memory and core temperatures",
+      "url": "/articles/local-ai/reader-data.zip",
+      "label": "Measurements and test logs (ZIP)"
+    },
+    "media": null,
+    "heroImage": {
+      "src": "/articles/local-ai/vram-heat-v1.jpg",
+      "alt": "A graphics card with its backplate lifted away, revealing memory chips glowing hot while the fans and shroud stay cool.",
+      "width": 1800,
+      "height": 945
+    },
+    "image": {
+      "src": "/articles/local-ai/vram-heat-v1.jpg",
+      "alt": "A graphics card with its backplate lifted away, revealing memory chips glowing hot while the fans and shroud stay cool.",
+      "width": 1800,
+      "height": 945,
+      "caption": "Illustration: the heat sits under the backplate."
+    },
+    "shareArtworkOnly": true,
+    "visualization": {
+      "kind": "editorial",
+      "image": "/articles/local-ai/temperature.png",
+      "alt": "The memory junction reached 96°C on both systems. The 15-second pause let the memory cool by 24°C on each boot.",
+      "title": "Memory and core temperatures",
+      "description": "We recorded the core, hotspot and memory junction about three seconds apart during eight minutes of memtest_vulkan.",
+      "takeaway": "The memory junction reached 96°C on both systems. The 15-second pause let the memory cool by 24°C on each boot.",
+      "evidenceLabel": "Windows · 162 samples / Ubuntu · 158 samples",
+      "download": "/articles/local-ai/temperature.png",
+      "reviewed": "17 December 2026",
+      "sources": [
+        {
+          "url": "/articles/local-ai/reader-data.zip",
+          "label": "Measurements and test logs (ZIP)"
+        },
+        {
+          "label": "memtest_vulkan",
+          "url": "https://github.com/GpuZelenograd/memtest_vulkan/blob/v0.5.0/Readme.md"
+        }
+      ]
+    },
+    "series": "local-ai",
+    "seriesOrder": 2,
+    "publishedAt": "2026-12-17",
+    "byline": null,
+    "evidenceFiles": [
+      "/articles/local-ai/reader-data.zip"
+    ]
+  },
+  {
+    "slug": "nvidia-windows-vs-linux-gaming",
+    "title": "How to compare NVIDIA gaming on Windows and Linux",
+    "seoTitle": "How to compare NVIDIA gaming on Windows and Linux",
+    "topic": "Gaming",
+    "excerpt": "On Linux a Windows game can fail before its frame rate matters. Then frame times on the same route show what an average hides: the hitch you feel.",
+    "shareLine": "A game can average 123.6 fps and still hitch for a tenth of a second. Here’s how to catch it.",
+    "order": 31,
+    "readNext": "nvidia-local-ai-windows-vs-linux",
+    "example": "Frame times",
+    "exampleStatus": "Test design",
+    "ctaLabel": "Talk to us",
+    "invite": "Which part of your workflow would you like to run locally?",
+    "tags": [
+      "local-ai"
+    ],
+    "steps": [],
+    "proof": {
+      "description": "Each bar shows the Windows lead over CachyOS for the same resolution and rendering mode. The two pairs use separate sets of rasterised and ray-traced measurements.",
+      "heading": "The RTX 5070 Ti comparison",
+      "url": "https://www.computerbase.de/artikel/grafikkarten/linux-windows-11-gaming-benchmarks-2026-q4.100283/seite-2",
+      "label": "ComputerBase"
+    },
+    "media": null,
+    "heroImage": {
+      "src": "/articles/local-ai/game-art.png",
+      "alt": "A series of frames turning around a corner",
+      "width": 1800,
+      "height": 945
+    },
+    "image": {
+      "src": "/articles/local-ai/game-art.png",
+      "alt": "A series of frames turning around a corner",
+      "width": 1800,
+      "height": 945,
+      "caption": "A series of frames turning around a corner"
+    },
+    "shareArtworkOnly": true,
+    "visualization": {
+      "kind": "editorial",
+      "image": "/articles/local-ai/gaming.png",
+      "alt": "ComputerBase measured a smaller Windows lead at 4K than at 1440p on its RTX 5070 Ti.",
+      "title": "The RTX 5070 Ti comparison",
+      "description": "Each bar shows the Windows lead over CachyOS for the same resolution and rendering mode. The two pairs use separate sets of rasterised and ray-traced measurements.",
+      "takeaway": "ComputerBase measured a smaller Windows lead at 4K than at 1440p on its RTX 5070 Ti.",
+      "evidenceLabel": "ComputerBase · different GPU",
+      "download": "/articles/local-ai/gaming.png",
+      "reviewed": "17 December 2026",
+      "sources": [
+        {
+          "label": "ComputerBase",
+          "url": "https://www.computerbase.de/artikel/grafikkarten/linux-windows-11-gaming-benchmarks-2026-q4.100283/seite-2"
+        }
+      ]
+    },
+    "publishedAt": null,
+    "byline": null,
+    "evidenceFiles": []
+  },
+  {
+    "slug": "nvidia-local-ai-windows-vs-linux",
+    "title": "Windows or Linux for local AI with NVIDIA?",
+    "seoTitle": "Windows or Linux for local AI with NVIDIA?",
+    "topic": "Inference",
+    "excerpt": "On a second-hand NVIDIA GeForce RTX 3090, Windows and Ubuntu made images within 2% of each other once the model was loaded. A coding assistant generated 10% fewer tokens per second on Windows with a short prompt and 42% fewer with a long one.",
+    "shareLine": "On a second-hand NVIDIA GeForce RTX 3090, a coding assistant generated 10% fewer tokens per second on Windows with a short prompt and 42% fewer with a long one, while loaded image generation stayed within 2% of Ubuntu.",
+    "order": 32,
+    "readNext": "nvidia-rtx-3090-benchmarks",
+    "example": "Image generation",
+    "exampleStatus": "Measured",
+    "ctaLabel": "Talk to us",
+    "invite": "Which part of your workflow would you like to run locally?",
+    "tags": [
+      "local-ai"
+    ],
+    "steps": [],
+    "proof": {
+      "description": "Start the first clock at process launch. Time subsequent requests from submission until ComfyUI reports a saved image. The operating system may still cache model files between launches.",
+      "heading": "Windows speed relative to Ubuntu",
+      "url": "/articles/local-ai/ubuntu-image-times.csv",
+      "label": "33 image timings (CSV)"
+    },
+    "media": null,
+    "heroImage": {
+      "src": "/articles/local-ai/fox-0.png",
+      "alt": "An orange origami fox looks up at a three-fan graphics card in an open computer case.",
+      "width": 1024,
+      "height": 1024
+    },
+    "image": {
+      "src": "/articles/local-ai/fox-0.png",
+      "alt": "An orange origami fox looks up at a three-fan graphics card in an open computer case.",
+      "width": 1024,
+      "height": 1024,
+      "caption": "Generated with Z-Image-Turbo on Ubuntu, launch 1, seed 0. This illustration came from the benchmark."
+    },
+    "shareArtworkOnly": true,
+    "visualization": {
+      "kind": "editorial",
+      "image": "/articles/local-ai/ai-speed.png",
+      "alt": "Bar chart of Windows speed relative to Ubuntu on our RTX 3090. Image rows use the median of three launches, coding rows the median of three tasks. Image generation with the model loaded: Windows 0.5% to 2.0% faster. Coding assistant generation rate: Windows produced 10% fewer tokens per second with about 500 tokens of code, 24% fewer with about 4,000 and 42% fewer with about 12,000.",
+      "title": "Windows speed relative to Ubuntu",
+      "description": "Image rows compare seconds per image once ComfyUI had loaded the model. Coding rows compare tokens generated per second after the first. Each coding length holds three different tasks. Windows ran driver 610.88 and Ubuntu 595.112.07.",
+      "takeaway": "With the model loaded, Windows made images up to 2% faster than Ubuntu. The coding assistant generated 10%, 24% and 42% fewer tokens per second on Windows as the prompt grew from about 500 to 12,000 tokens.",
+      "evidenceLabel": "Windows and Ubuntu · three launches or tasks each",
+      "download": "/articles/local-ai/ai-speed.png",
+      "reviewed": "17 December 2026",
+      "sources": [
+        {
+          "url": "/articles/local-ai/ubuntu-image-times.csv",
+          "label": "33 Ubuntu image timings (CSV)"
+        },
+        {
+          "url": "/articles/local-ai/ubuntu-image-sizes.csv",
+          "label": "Ubuntu sizes and batches (CSV)"
+        },
+        {
+          "url": "/articles/local-ai/ubuntu-coding.csv",
+          "label": "Ubuntu coding requests (CSV)"
+        },
+        {
+          "url": "/articles/local-ai/windows-image-times.csv",
+          "label": "33 Windows image timings (CSV)"
+        },
+        {
+          "url": "/articles/local-ai/windows-image-sizes.csv",
+          "label": "Windows sizes and batches (CSV)"
+        },
+        {
+          "url": "/articles/local-ai/windows-coding.csv",
+          "label": "Windows coding requests (CSV)"
+        },
+        {
+          "label": "Model card",
+          "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"
+        }
+      ]
+    },
+    "series": "local-ai",
+    "seriesOrder": 3,
+    "publishedAt": "2026-12-17",
+    "byline": null,
+    "evidenceFiles": [
+      "/articles/local-ai/fox-0.png",
+      "/articles/local-ai/fox-10.png",
+      "/articles/local-ai/fox-5.png",
+      "/articles/local-ai/fox-comfyui.json",
+      "/articles/local-ai/fox-large-1.png",
+      "/articles/local-ai/fox-pair-1.png",
+      "/articles/local-ai/fox-pair-2.png",
+      "/articles/local-ai/fox-single-1.png",
+      "/articles/local-ai/ubuntu-coding.csv",
+      "/articles/local-ai/ubuntu-image-sizes.csv",
+      "/articles/local-ai/ubuntu-image-times.csv",
+      "/articles/local-ai/windows-coding.csv",
+      "/articles/local-ai/windows-image-sizes.csv",
+      "/articles/local-ai/windows-image-times.csv"
+    ]
+  },
+  {
+    "slug": "nvidia-rtx-3090-benchmarks",
+    "topic": "Benchmarks",
+    "series": "local-ai",
+    "seriesOrder": 5,
+    "order": 33,
+    "example": "RTX 3090",
+    "exampleStatus": "Measured",
+    "ctaLabel": "Discuss your GPU workload",
+    "invite": "Which task would you like to measure on your own hardware?",
+    "tags": [
+      "local-ai"
+    ],
+    "steps": [],
+    "proof": {
+      "description": "Three runs per system on one 24 GiB card.",
+      "url": "https://opendata.blender.org/about/#benchmark-score",
+      "label": "How Blender scores each run"
+    },
+    "media": null,
+    "heroImage": {
+      "src": "/articles/local-ai/rtx-3090-hero-v1.jpg",
+      "width": 1800,
+      "height": 945,
+      "alt": "A dusty second-hand graphics card with a blank shop tag stands on a test bench, lit gold on one side and mint on the other, with two boot drives in front of it."
+    },
+    "image": {
+      "src": "/articles/local-ai/rtx-3090-hero-v1.jpg",
+      "width": 1800,
+      "height": 945,
+      "alt": "A dusty second-hand graphics card with a blank shop tag stands on a test bench, lit gold on one side and mint on the other, with two boot drives in front of it.",
+      "caption": "Illustration: one used card, two systems."
+    },
+    "shareArtworkOnly": true,
+    "byline": null,
+    "title": "NVIDIA GeForce RTX 3090 benchmark results",
+    "excerpt": "Switching OS and driver moved a second-hand NVIDIA GeForce RTX 3090’s Blender score four times as much as repeating the run. Blender, memory, image and coding results with the files to check your own card.",
+    "shareLine": "Switching OS and driver moved a second-hand NVIDIA GeForce RTX 3090’s Blender score four times as much as repeating the run.",
+    "seoTitle": "NVIDIA GeForce RTX 3090 benchmark results",
+    "publishedAt": "2026-12-17",
+    "readNext": "nvidia-blender-windows-vs-linux",
+    "evidenceFiles": [
+      "/articles/local-ai/reader-data.zip",
+      "/articles/local-ai/ubuntu-coding.csv",
+      "/articles/local-ai/ubuntu-image-sizes.csv",
+      "/articles/local-ai/ubuntu-image-times.csv",
+      "/articles/local-ai/windows-coding.csv",
+      "/articles/local-ai/windows-image-sizes.csv",
+      "/articles/local-ai/windows-image-times.csv"
+    ]
   }
 ]

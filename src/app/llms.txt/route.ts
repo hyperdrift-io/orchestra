@@ -32,6 +32,7 @@ export function GET(){return new Response(`# Hyperdrift
 ${french.map(([title,description,path])=>`- [${title}](https://hyperdrift.io${path}): ${description}`).join('\n')}
 
 ## Published articles
+${allArticles().some(a=>a.href==='/articles/nvidia-rtx-3090-benchmarks')?'\n- [Windows or Linux for your NVIDIA GPU?](https://hyperdrift.io/articles/local-ai)\n':''}
 
 ${allArticles().map(a=>`- [${a.title}](https://hyperdrift.io${a.href}): ${a.excerpt}`).join('\n')}
 `,{headers:{'Content-Type':'text/plain; charset=utf-8'}})}

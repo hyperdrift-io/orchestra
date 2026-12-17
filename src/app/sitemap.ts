@@ -18,6 +18,7 @@ export default function sitemap():MetadataRoute.Sitemap{return [
  // The French pages went live with their reviewed copy on 9 December 2026.
  ...translatedPages.map(([,fr])=>({url:origin+fr,lastModified:new Date(changed[fr]??'2026-12-09'),...languages.get(fr)})),
  ...indexableTags().map(tag=>({url:tagUrl(tag.slug)})),
+ ...(publishedArticles().some(article=>article.series==='local-ai')?[{url:origin+'/articles/local-ai',lastModified:new Date('2026-12-17')}]:[]),
  // A series hub joins the sitemap with its first published part.
  ...(publishedArticles().some(article=>article.series==='grow-your-app')?[{url:origin+'/articles/grow-your-app'}]:[]),
  ...publishedArticles().map(article=>({url:origin+'/articles/'+article.slug,lastModified:new Date(article.updatedAt||article.publishedAt!)})),

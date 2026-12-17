@@ -19,7 +19,15 @@ export function observeArticle(bodyId: string, entries: ArticleEntry[], onActive
     frame = 0;
     const anchorOffset = sections.reduce((offset, section) => Math.max(offset, parseFloat(getComputedStyle(section.element).scrollMarginTop) || 0), 0);
     const line = Math.max(Math.min(120, window.innerHeight * .2), anchorOffset + 2);
-    const current = sections.filter(section => section.element.getBoundingClientRect().top <= line).at(-1);
+    // The final section may never reach the reading line on a tall display.
+    const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1;
+    const visible = sections.filter(({ element }) => {
+      const { top, bottom } = element.getBoundingClientRect();
+      return bottom > 0 && top < window.innerHeight;
+    });
+    const requested = atEnd && !userScroll && visible.find(section => '#' + section.id === location.hash);
+    const current = requested || (atEnd && visible.at(-1)) ||
+      sections.filter(section => section.element.getBoundingClientRect().top <= line).at(-1);
     onActive(current?.id || null);
     clearTimeout(timer);
     if (!userScroll || !current || body.getBoundingClientRect().bottom <= line) return;

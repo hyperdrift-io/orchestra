@@ -1,0 +1,483 @@
+{
+ "live_release": "orchestra-b584d85feb41-20261217T0853 (docs/RELEASES.md)",
+ "candidate": "uncommitted worktree content/nvidia-series on 48970b8, after the hero art changes",
+ "observed": "2026-12-17T22:50:24+00:00",
+ "method": "Loopback production build of the candidate (next build under Node 22.23.3, ARTICLE_PREVIEW=false in .next/required-server-files.json), served with next start on 127.0.0.1:3919. Each of the 21 dated public articles read live with growth.indexer fetch_public and on loopback with preview_fetcher (growth.indexer at HD origin/main 838b3f9c (indexer last changed eef91297)). Compared public_fingerprint plus every meta tag, every anchor with its text and section, hreflang alternates, the whole visible page text and JSON-LD; og:image bytes fetched from both. content_sha256 from scripts/check-article-indexing.mjs --manifest at the candidate and the prior baseline or receipt.",
+ "template_before": "a09b5315344f3e4fa9840f4d5b6feeb1ddf04773b0242fa36805a798a3d4a895",
+ "template_after": "c71e023e09056a03fd63c797008be7afd991179578dfd7971bde6c95af14f6ca",
+ "template_files_changed_since_48970b8": [
+  "next.config.ts",
+  "src/app/(reading)/articles/[slug]/page.tsx",
+  "src/app/(reading)/articles/local-ai/page.tsx",
+  "src/app/articles.css",
+  "src/app/link-preview.css",
+  "src/app/llms.txt/route.ts",
+  "src/app/sitemap.ts",
+  "src/components/ArticleBody.tsx",
+  "src/components/ArticleFoldTarget.tsx",
+  "src/components/LinkPreview.tsx",
+  "src/data/article-tags.json",
+  "src/lib/article-experience/browser.ts",
+  "src/lib/article-experience/source.json",
+  "src/lib/article-series.ts",
+  "src/lib/article-source-notes.ts",
+  "src/lib/articles.ts"
+ ],
+ "catalogue_change": "src/data/articles.json: only the five nvidia-* entries changed; no public entry changed.",
+ "manifest_sha256": "71e5dcf5050f4c4f9486882f68361df4919067a3bacf5ad104931d38b752ff51",
+ "summary": {
+  "dated_public_articles": 21,
+  "render_identical": 21,
+  "share_images_identical": 21,
+  "other_differences": 0,
+  "new_articles_needing_receipts": [
+   "nvidia-blender-windows-vs-linux",
+   "nvidia-vram-test",
+   "nvidia-local-ai-windows-vs-linux",
+   "nvidia-rtx-3090-benchmarks"
+  ]
+ },
+ "articles": [
+  {
+   "slug": "delegation-with-boundaries",
+   "url": "https://hyperdrift.io/articles/delegation-with-boundaries",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "76da0c4f4f24696686ec33e46303c6a00507647f723b1603c7badca5becfac57",
+   "candidate_fingerprint": "76da0c4f4f24696686ec33e46303c6a00507647f723b1603c7badca5becfac57",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/delegation-with-boundaries/opengraph-image?v=44cdd6384479",
+    "candidate_url": "https://hyperdrift.io/articles/delegation-with-boundaries/opengraph-image?v=44cdd6384479",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "d1f5d63f2ceac60fee60bdf9f24be2a305ecae962db8ef0225a374a087b24949",
+    "candidate_sha256": "d1f5d63f2ceac60fee60bdf9f24be2a305ecae962db8ef0225a374a087b24949",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "evidence-that-starts-work",
+   "url": "https://hyperdrift.io/articles/evidence-that-starts-work",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "621fef65d46ccdeea59d51cec0d319a4ac2af8c595fb4de77d3be31b137d20de",
+   "candidate_fingerprint": "621fef65d46ccdeea59d51cec0d319a4ac2af8c595fb4de77d3be31b137d20de",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/evidence-that-starts-work/opengraph-image?v=2fa7c5088250",
+    "candidate_url": "https://hyperdrift.io/articles/evidence-that-starts-work/opengraph-image?v=2fa7c5088250",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "2129d61117fc4752b60a388e7807d5f5e82b917350c7039c7f3c3669ad60870b",
+    "candidate_sha256": "2129d61117fc4752b60a388e7807d5f5e82b917350c7039c7f3c3669ad60870b",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "lakebase-vs-document-databases",
+   "url": "https://hyperdrift.io/articles/lakebase-vs-document-databases",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "bbe5c2f6a3751d16b07303ebb8bf3c9378e9d0d4e8f353074c315a59abec9f1d",
+   "candidate_fingerprint": "bbe5c2f6a3751d16b07303ebb8bf3c9378e9d0d4e8f353074c315a59abec9f1d",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/lakebase-vs-document-databases/opengraph-image?v=6b9684ef7acb",
+    "candidate_url": "https://hyperdrift.io/articles/lakebase-vs-document-databases/opengraph-image?v=6b9684ef7acb",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "ed14bf0a7fe9a5356ef93f4fdabe3090875d8dcf8db641d0856b9fd8ae956505",
+    "candidate_sha256": "ed14bf0a7fe9a5356ef93f4fdabe3090875d8dcf8db641d0856b9fd8ae956505",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "langchain-databricks-appkit-sse",
+   "url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "1907d947c83525e404df8df2212a783679b349b2ca6174566bc18d1115bd6360",
+   "candidate_fingerprint": "1907d947c83525e404df8df2212a783679b349b2ca6174566bc18d1115bd6360",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse/opengraph-image?v=bdc75d4ee210",
+    "candidate_url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse/opengraph-image?v=bdc75d4ee210",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "efd9ceb04888ac6535bfa2565968e447e89748879e137519ef22c9e02826324c",
+    "candidate_sha256": "efd9ceb04888ac6535bfa2565968e447e89748879e137519ef22c9e02826324c",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "the-first-officer",
+   "url": "https://hyperdrift.io/articles/the-first-officer",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "6caae78e410d89d9c1f573e34e3c2ce23cab9137a8155d042122d8a59c118082",
+   "candidate_fingerprint": "6caae78e410d89d9c1f573e34e3c2ce23cab9137a8155d042122d8a59c118082",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/the-first-officer/opengraph-image?v=a901cad70f17",
+    "candidate_url": "https://hyperdrift.io/articles/the-first-officer/opengraph-image?v=a901cad70f17",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "71848463a9d459e170033bcb32a35cbfbb1d9f742aa10af645668d6742564482",
+    "candidate_sha256": "71848463a9d459e170033bcb32a35cbfbb1d9f742aa10af645668d6742564482",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "is-ui-holding-us-back",
+   "url": "https://hyperdrift.io/articles/is-ui-holding-us-back",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "692a6aaefc0ad285d229377b72a8e3c9a0c41e6c32c529734a88abb4c7ca3389",
+   "candidate_fingerprint": "692a6aaefc0ad285d229377b72a8e3c9a0c41e6c32c529734a88abb4c7ca3389",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/is-ui-holding-us-back/opengraph-image?v=4809e762b5a1",
+    "candidate_url": "https://hyperdrift.io/articles/is-ui-holding-us-back/opengraph-image?v=4809e762b5a1",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "fea219acbc49190b068985af6a596919a651e3f299e200d925829a15df5cfe92",
+    "candidate_sha256": "fea219acbc49190b068985af6a596919a651e3f299e200d925829a15df5cfe92",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "web-accessibility-can-people-finish",
+   "url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "0eb4f8942d96f74b2b3f99d548aa6c802f0f1fe812c82736c30ad7dab30c2e22",
+   "candidate_fingerprint": "0eb4f8942d96f74b2b3f99d548aa6c802f0f1fe812c82736c30ad7dab30c2e22",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish/opengraph-image?v=52aec8a77aff",
+    "candidate_url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish/opengraph-image?v=52aec8a77aff",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "c6d2d45fbdd54de3f79025991fa02b1b1a17dd59cc28540008198039c1155d04",
+    "candidate_sha256": "c6d2d45fbdd54de3f79025991fa02b1b1a17dd59cc28540008198039c1155d04",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "webmcp-actions-on-the-page",
+   "url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "982743763a79b43beba70808c953e426076ab305a40913022f4b392ea77f5104",
+   "candidate_fingerprint": "982743763a79b43beba70808c953e426076ab305a40913022f4b392ea77f5104",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page/opengraph-image?v=a35d88a4ed8d",
+    "candidate_url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page/opengraph-image?v=a35d88a4ed8d",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "9b320f2ba152f11620857094b54174e69df7ce2cf8cb008c52b9587069112141",
+    "candidate_sha256": "9b320f2ba152f11620857094b54174e69df7ce2cf8cb008c52b9587069112141",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "hands-free-app-control",
+   "url": "https://hyperdrift.io/articles/hands-free-app-control",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "58dcd3dfbdedbff8987ba817743b38311971b8f39eb40ebc20c6e53b102cabc1",
+   "candidate_fingerprint": "58dcd3dfbdedbff8987ba817743b38311971b8f39eb40ebc20c6e53b102cabc1",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/hands-free-app-control/opengraph-image?v=ee37b8ed0f1c",
+    "candidate_url": "https://hyperdrift.io/articles/hands-free-app-control/opengraph-image?v=ee37b8ed0f1c",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "a4c609890d75a5bb37046b577aee8cf749429989ca018e7f05186f3777d153ce",
+    "candidate_sha256": "a4c609890d75a5bb37046b577aee8cf749429989ca018e7f05186f3777d153ce",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "voice-through-mcp",
+   "url": "https://hyperdrift.io/articles/voice-through-mcp",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "a8fdf7271c7a8686aecbc553ec48f798ecadeeb8be9eb3a148cfedfe6b22a818",
+   "candidate_fingerprint": "a8fdf7271c7a8686aecbc553ec48f798ecadeeb8be9eb3a148cfedfe6b22a818",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/voice-through-mcp/opengraph-image?v=15d31a3c4606",
+    "candidate_url": "https://hyperdrift.io/articles/voice-through-mcp/opengraph-image?v=15d31a3c4606",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "c8ecf555f805d890c2cb406d141f711fcdb853e806796fca0619b93d589f5974",
+    "candidate_sha256": "c8ecf555f805d890c2cb406d141f711fcdb853e806796fca0619b93d589f5974",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "future-ui-keep-your-place",
+   "url": "https://hyperdrift.io/articles/future-ui-keep-your-place",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "f26d8dc485b5769df71bcc32b18c100aa711f7ef9e65e2394f8c1369300aee04",
+   "candidate_fingerprint": "f26d8dc485b5769df71bcc32b18c100aa711f7ef9e65e2394f8c1369300aee04",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/future-ui-keep-your-place/opengraph-image?v=6791b4da05a4",
+    "candidate_url": "https://hyperdrift.io/articles/future-ui-keep-your-place/opengraph-image?v=6791b4da05a4",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "0d63a4f06076209f682ee72d2fd58bb03c98b8efdc15fe0c77c5b2e8d3a29fce",
+    "candidate_sha256": "0d63a4f06076209f682ee72d2fd58bb03c98b8efdc15fe0c77c5b2e8d3a29fce",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "production-led-security-maintenance",
+   "url": "https://hyperdrift.io/articles/production-led-security-maintenance",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "4b5b83436610c4ae710f566b8361938807e68e6c03a06a89dd1eecdca20fcdd0",
+   "candidate_fingerprint": "4b5b83436610c4ae710f566b8361938807e68e6c03a06a89dd1eecdca20fcdd0",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/production-led-security-maintenance/opengraph-image?v=3919eaf25718",
+    "candidate_url": "https://hyperdrift.io/articles/production-led-security-maintenance/opengraph-image?v=3919eaf25718",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "bb96a5733530711576981b211a587aa5ff5d4063ede078fc88045a49bd633cb5",
+    "candidate_sha256": "bb96a5733530711576981b211a587aa5ff5d4063ede078fc88045a49bd633cb5",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "app-operations-after-launch",
+   "url": "https://hyperdrift.io/articles/app-operations-after-launch",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "3bf4cfe515bebd56207d7f262786f8cf6d34eced0962a6265c7ec25f5a0a344d",
+   "candidate_fingerprint": "3bf4cfe515bebd56207d7f262786f8cf6d34eced0962a6265c7ec25f5a0a344d",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/app-operations-after-launch/opengraph-image?v=eb1dbe535fec",
+    "candidate_url": "https://hyperdrift.io/articles/app-operations-after-launch/opengraph-image?v=eb1dbe535fec",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "465b32e2071d96251933fff5524bda84d18340002be0dd15fc38210be9b622b2",
+    "candidate_sha256": "465b32e2071d96251933fff5524bda84d18340002be0dd15fc38210be9b622b2",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "agent-driven-ui-intelligence-and-action",
+   "url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "a8b66b5e9d8193e5d6ac6f4087de1582d770bd6fa49b8c756474fba524978e9d",
+   "candidate_fingerprint": "a8b66b5e9d8193e5d6ac6f4087de1582d770bd6fa49b8c756474fba524978e9d",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action/opengraph-image?v=952bf8a1e9be",
+    "candidate_url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action/opengraph-image?v=952bf8a1e9be",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "ddcee8eaef80be7be33ec236299d6807311d5f93ee0d6eb005ed720ccf325251",
+    "candidate_sha256": "ddcee8eaef80be7be33ec236299d6807311d5f93ee0d6eb005ed720ccf325251",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "dspy-reasoning-continuity",
+   "url": "https://hyperdrift.io/articles/dspy-reasoning-continuity",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "6d99c3237eef8909e7b26e34234887f462bbb93d9250570ce657c134ade1675f",
+   "candidate_fingerprint": "6d99c3237eef8909e7b26e34234887f462bbb93d9250570ce657c134ade1675f",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/dspy-reasoning-continuity/opengraph-image?v=78e49b02a6b9",
+    "candidate_url": "https://hyperdrift.io/articles/dspy-reasoning-continuity/opengraph-image?v=78e49b02a6b9",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "0ea2f0399d030411e8bfc44aa89faab4a58824961503956797f9984df83fa806",
+    "candidate_sha256": "0ea2f0399d030411e8bfc44aa89faab4a58824961503956797f9984df83fa806",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "opentelemetry-genai-conversation-id",
+   "url": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "53b966a57c290a3dc075813451b1b5343ef13331f2ab5fd79f4319773741d6ac",
+   "candidate_fingerprint": "53b966a57c290a3dc075813451b1b5343ef13331f2ab5fd79f4319773741d6ac",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id/opengraph-image?v=c4f43920862a",
+    "candidate_url": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id/opengraph-image?v=c4f43920862a",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "ec55952cf0a0550dab28c0506eb7cbf0ff7a00648d42da1fb0bf9a2e13dbfaef",
+    "candidate_sha256": "ec55952cf0a0550dab28c0506eb7cbf0ff7a00648d42da1fb0bf9a2e13dbfaef",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "give-motivated-founders-a-fair-chance",
+   "url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "1f4746e7687d3f2d4089289dee726fea143ba099630c55fc11e174a66bf33e2e",
+   "candidate_fingerprint": "1f4746e7687d3f2d4089289dee726fea143ba099630c55fc11e174a66bf33e2e",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance/opengraph-image?v=e21f9a5e5ffa",
+    "candidate_url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance/opengraph-image?v=e21f9a5e5ffa",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "e273395a05b9d5d84cdb1735feb8dcbffe99b9ca3093913f021b524b597c95fe",
+    "candidate_sha256": "e273395a05b9d5d84cdb1735feb8dcbffe99b9ca3093913f021b524b597c95fe",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "alignment-before-rules",
+   "url": "https://hyperdrift.io/articles/alignment-before-rules",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "224bf92b64568fc195a20def894250d4a926f3909b1b812144e54b2a811c1eff",
+   "candidate_fingerprint": "224bf92b64568fc195a20def894250d4a926f3909b1b812144e54b2a811c1eff",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/alignment-before-rules/opengraph-image?v=f99957582978",
+    "candidate_url": "https://hyperdrift.io/articles/alignment-before-rules/opengraph-image?v=f99957582978",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "b4e6cf20a35903e9f9ae9cbdfbf8d6632824d100fc2815749430f94476466808",
+    "candidate_sha256": "b4e6cf20a35903e9f9ae9cbdfbf8d6632824d100fc2815749430f94476466808",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "open-agent-orchestration-upstream",
+   "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "e83c80701c6b46ac46810ea1011144ec7ec42a6bbaf3d508b6c831015e7c262e",
+   "candidate_fingerprint": "e83c80701c6b46ac46810ea1011144ec7ec42a6bbaf3d508b6c831015e7c262e",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3",
+    "candidate_url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "bd1a378fddfc580c522a2f8ad9e0ccaef35bbe0f23fa8ff2b01ebff184232b13",
+    "candidate_sha256": "bd1a378fddfc580c522a2f8ad9e0ccaef35bbe0f23fa8ff2b01ebff184232b13",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "too-much-eval-is-evil",
+   "url": "https://hyperdrift.io/articles/too-much-eval-is-evil",
+   "content_equal_prior": true,
+   "prior": "baseline",
+   "live_fingerprint": "78352d38119d3cd1a6a3b01004fabd678d91245e8d217fc014a7ec183ba0e3cf",
+   "candidate_fingerprint": "78352d38119d3cd1a6a3b01004fabd678d91245e8d217fc014a7ec183ba0e3cf",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/too-much-eval-is-evil/opengraph-image?v=d88d97ad1a7b",
+    "candidate_url": "https://hyperdrift.io/articles/too-much-eval-is-evil/opengraph-image?v=d88d97ad1a7b",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "d81770dcdf277d57f1fe7ce49eafc17ad6f743f5cce268b268c6f30801736035",
+    "candidate_sha256": "d81770dcdf277d57f1fe7ce49eafc17ad6f743f5cce268b268c6f30801736035",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "nvidia-series-20261217-template",
+   "decision": "amended: template only"
+  },
+  {
+   "slug": "pinecone-weaviate-chroma-agent-retrieval",
+   "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
+   "content_equal_prior": true,
+   "prior": "receipt",
+   "live_fingerprint": "4bbc9946b205ec0a83e34a7cf5732cfb23f10fe861da2206ddb322338cd479fd",
+   "candidate_fingerprint": "4bbc9946b205ec0a83e34a7cf5732cfb23f10fe861da2206ddb322338cd479fd",
+   "fingerprints_equal": true,
+   "share_image": {
+    "live_url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975",
+    "candidate_url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975",
+    "live_status": 200,
+    "candidate_status": 200,
+    "live_sha256": "dfe662a5aed9c93580ffca5a978c54e6cf5d1f9a36d4c6fb9796d620af104a9c",
+    "candidate_sha256": "dfe662a5aed9c93580ffca5a978c54e6cf5d1f9a36d4c6fb9796d620af104a9c",
+    "bytes_equal": true
+   },
+   "changed_fields": {},
+   "entry": "receipt template_review",
+   "decision": "receipt rebound: template only"
+  }
+ ]
+}

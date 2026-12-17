@@ -8,7 +8,8 @@ export function LinkPreview({ href, content, citation, ...props }: PublicLinkPro
   if (citation && !content && citationStaysText(href)) return <span data-citation-text="">{props.children}</span>;
   const note = articleSourceNote(href.split('#')[0]);
   const resolved = content ?? (note && { title: note.title, publisher: note.by,
-    view: note.preview === 'unavailable' ? { kind: 'unavailable' as const }
+    view: note.content ? { kind: 'content' as const, body: note.content.split('\n\n').map((text, i) => <p key={i}>{text}</p>) }
+      : note.preview === 'unavailable' ? { kind: 'unavailable' as const }
       : { kind: note.preview === 'pdf' ? 'pdf' as const : 'page' as const, src: href } });
   return <SharedLinkPreview {...props} href={href} content={resolved} labels={articleLabels} />;
 }

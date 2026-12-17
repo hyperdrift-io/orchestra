@@ -54,5 +54,9 @@
   "blockchain": {
     "label": "Blockchain",
     "description": "On-chain and protocol data as agent knowledge: pool snapshots, documentation, governance and security incidents, retrieved by date."
+  },
+  "local-ai": {
+    "label": "Local AI",
+    "description": "Choosing and testing hardware for models you run on your own computer."
   }
 }
