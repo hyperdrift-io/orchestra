@@ -3,252 +3,333 @@
   "receipts": [
     {
       "schema_version": 1,
-      "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
-      "slug": "pinecone-weaviate-chroma-agent-retrieval",
-      "content_sha256": "ba40bbbc0ebc17540eca21e8565fa6db83d830a4567846def8e864f14b579d87",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
-      "manifest_sha256": "93b8183838a723fd151b5be62e3beff0e5008bb8cbda3168104db296d4e35476",
-      "case_sha256": "3814566a9e7091b8b8a78c23eecca3e584c5ee681fb704d1fc62f0e0e2234134",
-      "source_revision": "e22e401c45ae04a1c868d246e9007bba4d00ee17",
-      "checked_at": "2026-12-16T01:05:12.934041+00:00",
+      "url": "https://hyperdrift.io/articles/future-ui-keep-your-place",
+      "slug": "future-ui-keep-your-place",
+      "content_sha256": "a326aafc02d493d3f40928a65d63d706f1e369d0848b76c1653f8639b251dfdc",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+      "manifest_sha256": "98b73ea854fd453aa38db1b6ac415dceaee67b4a4ff25a3f0b923fcd06925451",
+      "case_sha256": "da0cf3fee8deccae62952b6c1e83b1a80933d96b9d15b0fd6fedb63e22f63d8b",
+      "source_revision": "292f46fcc326010bfea3309026653103ff49007d",
+      "checked_at": "2026-12-17T03:14:07.129197+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
           "status": "pass",
-          "evidence": "The candidate and public page returned HTTP 200 at the same canonical URL. Their rendered fingerprints match. The article, metadata and referenced files retain their reviewed hashes."
+          "evidence": "Rendered metadata, retrieval, assets and discovery checks have no observed blocker."
         },
         "semantic": {
           "status": "pass",
-          "evidence": "The article answers the migration question: test filters on the current store first, add keyword search for the remaining misses, then choose a store for operating reasons. The opening names Sentinel, explains why a stale Aave snapshot matters and gives Hydra’s choice. The closing gives readers a test they can run, including a latest-by-pool-ID control. OpenSearch, MongoDB, Qdrant and Milvus are clearly separated from the four measured stores. The 14 December preview contains all 37 normalised source prose blocks; its SEO title, description, Yann VR byline and Article metadata agree with the candidate. This establishes preview consistency, not a production release."
+          "evidence": "“The selected candidates, evidence and decisions belong to the task” answers the reader’s question. The grants example makes that answer testable: after a keyboard correction and a dropped voice session, can the person inspect the two remaining grants and their sources without repeating the request? “A read-only permission should remain read-only” adds what persistence alone misses: switching routes must not enlarge anyone’s authority. The title, H1 and description express the same position, and the Article names Yann VR as author and Hyperdrift as publisher. The body calls the shortlist proposed, limits Radar to shared page state and asks teams to compare completion and help needed against the current route. It claims no measured accessibility gain."
         },
         "visual": {
           "status": "pass",
-          "evidence": "Inspected all three supplied local images. The hero JPEG shows a gold sieve full of ivory cards, five matching boxes behind it and one mint-edged card clearly separated in the foreground. The artwork-only share PNG retains the whole sieve, the boxes and the selected card, with narrow dark side margins; no headline or label is clipped. The wide mesh strip centres a mint library, a gold magnifier inside a dense wireframe and a pale clock, with ample space on both sides. The magnifier is less distinct than the clock, but none of the symbols is cut off. The images illustrate filtering, retrieval and freshness; neither the boxes nor the icons encode benchmark results. The 14 December layout review rechecked the served sharing image against its recorded hash and crop."
+          "evidence": "Inspected all four local images. The served sharing card (0d63a4f…) fits the hero artwork between narrow dark side bars. The microphone, speaker, keyboard and connecting lines to one tray remain visible; no headline or labels are cut off. The hero JPG fills its wider frame with the same composition. Both read as several ways to reach one workspace; the unlabelled tiles do not explain the grant decision on their own. The shallow mesh banner centres a complete wireframe book, eye and checked box with wide empty margins. Its fine lines are decorative, not instructions. The continuity figure supplies the explanation: all five stages, both comparison rows, the symbol key and the footer are in frame and legible at the supplied size. Two grant marks, a decision tick and two evidence dots persist through “Session drops” and “Return later”. The footer explicitly says “DESIGN GOAL · PROPOSED SCENARIO · NOT AN OBSERVED RESULT”."
         },
         "sources": {
           "status": "pass",
-          "evidence": "The direction is supported by documented first-party measurements, not independent replication. At Hydra commit 527fb7e, filtering the same 1024-dimensional pgvector configuration raised MRR from 0.785 to 0.947; 0.811 was the older 2048-dimensional exact-search result. All four filtered dense runs reached 0.947. Filtered hybrid scored 1.000 on Pinecone and on Chroma with Hydra’s own BM25, 0.988 on Weaviate and 0.915 with PostgreSQL full-text ranking. The separate 1 December record supports the 1.6-second Sentinel step and the explicit unknown for Lido, not a better Analyst decision. [Weaviate’s hybrid guide](https://docs.weaviate.io/weaviate/search/hybrid) supports the one-query rationale; its [embedded guide](https://docs.weaviate.io/deploy/installation-guides/embedded) qualifies the deployment choice. The supplied 14 December excerpts support the announced [Chroma cutoffs](https://www.trychroma.com/cloud-wind-down) and [Pinecone Local retirement](https://docs.pinecone.io/guides/production/mock-the-api), not a live service test. Beyond the vendor citations, [BEIR](https://arxiv.org/abs/2104.08663) found BM25 a robust baseline across 18 datasets. That supports testing lexical retrieval on the reader’s workload, not transferring Hydra’s store rankings to it."
+          "evidence": "The supplied investigation supports the article’s qualified direction, including a check beyond its citations. PR #327 dates the pinned WebMCP explainer to its 2 October merge. Its Token Redemption section requires the same origin and browsing context and leaves transfer of additional state to the site. Its lifetime estimate is tentative, not a 60-second guarantee. The published NAUR text identifies itself as a 3 September 2022 Group Draft Note, not a baseline or endorsement; §6.2 supports multiple methods and a route that does not require switching. The wider check distinguishes WCAG 2.2 SC 3.3.7 (repeated entry within the same process) from SC 2.2.5 (continuing after re-authentication without data loss). Microsoft HAX G9 supports efficient correction; G12 concerns recent interactions, not durable storage across agents. None establishes the proposed return-later result. The companion accounts also fit their use: Radar’s controls and tools call shared workspace functions; First Officer reports after two Cargo sandbox probes; Voice through MCP labels its cross-app experiment “not yet run”."
         },
         "discovery": {
           "status": "pass",
-          "evidence": "The English preview has one self-canonical URL, linked from Articles and the agents tag and present in the sitemap, RSS, JSON Feed and llms.txt. The preview permits Googlebot, Bingbot and OAI-SearchBot. No duplicate canonical entry was reported. The Lakebase read-next is adjacent database reading, not another measured answer to Sentinel’s retrieval question. The editorial record identifies legacy drafts, not a verified competing public URL. Organic demand remains a hypothesis; Search Console was not queried. Submission, crawl, indexing, citation, visits and qualified enquiries are not established by this preview."
+          "evidence": "For preview revision 292f46f, the article returns 200 without redirect, is self-canonical, and has the series hub at breadcrumb position 2 and in Article.isPartOf. The article index, hub and UI, accessibility and agents tags link in. Part 5 links with “what should survive when the interface changes”: its question is how to correct a scoped cross-app draft, while this page is the preferred home for task continuity after a surface or session changes. Radar answers the narrower shared-page question. The canonical URL appears in the sitemap, RSS, JSON Feed and llms.txt; the checked robots policy allows Googlebot, Bingbot and OAI-SearchBot. These are discovery routes, not evidence of a production breadcrumb change, indexing, citation or demand."
         }
       },
       "brief": {
-        "reader_question": "When our agent returns yesterday’s facts or misses an exact identifier, should we change its filters, add keyword search or switch databases? Founder feedback prompted the broader comparison; organic search demand is a hypothesis.",
-        "contribution": "Yann VR’s answer is to test filters before switching stores. On 41 team-labelled questions over 365 chunks, filtering the same 1024-dimensional pgvector search raised mean reciprocal rank from 0.785 to 0.947. Filtered dense search scored 0.947 on all four stores. With filters, hybrid search reached 1.000 on Pinecone and on Chroma with the team’s own BM25, 0.988 on Weaviate and 0.915 on pgvector with Postgres full-text ranking. Hydra chose Weaviate for one native filtered hybrid query and local development, not for the highest score. These are documented first-party measurements, not independent replication. OpenSearch, MongoDB, Qdrant and Milvus are documented alternatives, not benchmark entrants.",
-        "discovery_routes": "The English canonical destination is https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval. The preview links to it from Articles and the agents tag and lists it in the sitemap, RSS, JSON Feed and llms.txt. Questions about stale agent results or Pinecone versus Weaviate versus Chroma are plausible search and answer-engine routes. Personal or company LinkedIn posts are possible only with separate approval.",
-        "growth_contribution": "Hypothesis: teams can use the test to decide whether a migration is worth the work. The commercial signal would be a confirmed enquiry from a team bringing its current store, real questions and a retrieval problem Hyperdrift can help solve. No enquiry or customer outcome has been measured.",
-        "next_step": "Label the right answers to 30–40 questions your agent actually asks. For exact lookups, try fetching the latest eligible row by ID as a control. Test kind, protocol, status and freshness filters on your current store, then add keyword search and inspect which answers move. If misses remain, bring those questions and the store to “Discuss your agent retrieval”.",
-        "owner": "Yann VR owns the article and its recommendation. The HD indexer owns preview and post-release discovery checks. The Hyperdrift publisher owns the authorised release and its receipt; Hyperdrift’s Growth Manager owns enquiry qualification and the growth assessment.",
-        "follow_up": "The 14 December preview returned 200 at the self-canonical URL. All 37 normalised source prose blocks were present; the rendered title, description and author metadata preserve the article’s question, result and byline. The share crop keeps the sieve and selected card visible; it and the mesh illustration are editorial art, not evidence. After authorised release, independently compare production with this candidate. Record submission, crawl, indexing and search impressions separately; check citations, referred visits and human-qualified enquiries on their own evidence. Search Console was not queried. Preview eligibility establishes none of those outcomes."
+        "reader_question": "When a person switches how they interact halfway through a task (speaking a request, editing by keyboard, listening through a screen reader, handing part to an agent), what should the interface keep so they don't start again? Main readers: product and design teams adding voice or agents to an existing app. That audience and the search demand behind this question are hypotheses. Search Console query data wasn't read.",
+        "contribution": "Yann VR's position, closing the six-part series The future of UI and accessibility: the task should survive a change of interface, not the conversation that created it.\n\n- **Continuity:** the selection, the evidence, the person's decisions and their corrections belong to the task. They survive a dropped voice session, a replaced agent or a wrong generated explanation.\n- **Same authority on every route:** keeping an item by button or by tool has the same effect, and read-only stays read-only by voice.\n- **What is evidence and what isn't:** the grants shortlist is a proposed scenario, not an observed result. Radar shows only a shared page state. The WebMCP continuation explainer is a proposal, limited to the same origin and about a 60-second token. W3C's natural-language accessibility note already covers multimodal access, and the article applies it to continuity.\n- **What to test next:** move a task between inputs, including a correction and a failure. Compare it with the current route, record where help was needed, and let people with relevant access needs shape and judge the task.",
+        "discovery_routes": "**Canonical home:** https://hyperdrift.io/articles/future-ui-keep-your-place. It is self-canonical, returns 200 and has no redirects.\n\n**Internal routes, all observed in the audit:**\n- /articles\n- The series hub /articles/ui-accessibility, which is also the middle breadcrumb item and the Article's isPartOf series\n- The tag pages /articles/tag/ui, /accessibility and /agents\n- The \"Read next\" link and the in-text link \"what should survive when the interface changes\" from /articles/voice-through-mcp (part 5)\n- The sitemap, RSS feed, JSON Feed and llms.txt\n\n**Crawler access:** robots allows Googlebot, Bingbot and OAI-SearchBot.\n\n**Candidate questions (hypotheses):**\n- The future of UI and accessibility\n- Keeping task state across voice, keyboard and screen reader\n- Multimodal interfaces that keep the person's decisions\n- Continuing a WebMCP tool call across pages\n\n**Unavailable or not approved:** Bing/IndexNow submission and citation collection have no integration yet, so they're recorded as unavailable. LinkedIn or other distribution needs separate approval.",
+        "growth_contribution": "**Hypothesis.** This is mainly an educational and credibility piece. Product teams adding agents or voice use it to check whether people can still finish a task when they change input. A few may use the article's own call to action, \"Discuss where your users lose their place\", to bring a concrete workflow where users lose their place.\n\nThis audience only partly overlaps the mission's core reader, founders whose product already has traction. Judge it by qualified enquiries it starts, not by reach. No visit, enquiry or customer outcome from this article has been measured, and technical eligibility establishes no ranking or citation.",
+        "next_step": "Pick one task in your app and switch input partway through: speak, then use the keyboard, then a screen reader, then lose the session and come back. Note where the selection, the decisions or the evidence are lost, and make that state belong to the task. If you want help with that task, use the article's enquiry, \"Discuss where your users lose their place\".",
+        "owner": "- **Yann VR:** wrote the article and owns its position and wording.\n- **HD indexer:** owns the pre-release check and the discovery follow-up after release.\n- **Publisher:** owns the authorised release and its receipt.\n- **Hyperdrift's Growth Manager:** judges any enquiry the article brings.\n\nThis brief grants no release, submission, scheduling or messaging authority.",
+        "follow_up": "**Before release (still open, so the receipt isn't ready):**\n- **Candidate scope:** the candidate is built from orchestra main 292f46f with the shared renderer change. Article text, links, images and metadata match the live 22a05c2. The page the audit fetched (preview mode) already shows the series hub as the middle BreadcrumbList item, so confirm against the live deploy whether that is actually a change before recording it as one.\n- **Sharing image:** visual review is pending for the served Open Graph image (1200×630, sha256 0d63a4f…). Check crop, legibility and meaning. Do the same for the hero JPG and the continuity and mesh SVGs.\n- **Source claims:** review is pending for each claim.\n  - WebMCP continuation explainer at commit 6891d0e: same-origin, single browsing context, about 60-second token lifetime. The explainer says it \"does not create new accessibility considerations\".\n  - W3C NAUR: a Group Draft Note from 3 September 2022. Confirm \"draft\" is labelled as current and that the 2022 date is acceptable.\n  - Radar, First Officer and Voice through MCP companion pages.\n- **Rejected link:** resolve the one link the audit rejected as unsafe or unresolved (source_url_rejected). It is most likely the contact link with a query and anchor.\n- **Out-of-scope links:** check the several links marked outside the preview scope.\n\n**After an authorised release:**\n- Compare production with this candidate.\n- Record each of these as separate, dated evidence: submitted, crawled, indexed (Google URL Inspection, the stored version), cited, referred visits and qualified enquiries.\n- Run citation checks in 3–5 fresh sessions per question per engine and record the rate.\n- Mark Bing and IndexNow as unavailable until there's an integration.\n- Search Console query data wasn't read for this review, so organic demand stays a hypothesis until it is."
       },
       "findings": [
-        "Keep the recommendation; narrow its explanation. Replace “semantic similarity can’t tell them apart” with “similarity alone did not reliably rank today’s snapshot first.” For inc-3, the same 120-day filter produced rank two under dense search and rank one under hybrid. Report that movement without saying shared vocabulary caused it: no term attribution or lexical-only control is shown.",
-        "Use the SEO title’s “for an AI agent” in the first heading so the question retains its scope outside the page. Replace “Chroma is the quickest start” with what was actually observed: local Chroma loaded this corpus in 0.1 seconds. Load time is not setup time.",
-        "Describe Weaviate’s one second-place answer as too small a difference to drive Hydra’s choice, not evidence of statistical equivalence. Keep the 0.5 ms local and 367 ms London-to-us-east-1 medians beside their deployment conditions. Label the chart’s scores as Hydra measurements and the vendor links as implementation guides.",
-        "For requests for all open votes, report recall at the number of passages handed to the Analyst alongside first-relevant rank. For exact lookups, retain the latest-eligible-row control: a freshness window can admit more than one row. For keyword misses, try a lexical-only baseline before attributing gains to fusion.",
-        "In the Pinecone section, name the two-index workflow as the implementation tested rather than implying it is the current default; distinguish the untested paths in the [current hybrid guide](https://docs.pinecone.io/guides/search/hybrid-search). Keep Chroma’s dates as announced cutoffs, not observed availability.",
-        "After authorised release, compare production with this preview and check whether a legacy public copy actually exists before proposing consolidation. Track human-qualified enquiries from teams bringing a retrieval workload separately from search visibility. This receipt grants no release authority.",
-        "Narrow two claims. “Semantic similarity can’t tell them apart” should say it did not reliably put the current snapshot first. “Shared vocabulary lifted the right answer” should say the answer moved up after fusion; no lexical-only run or term-contribution analysis establishes why. A freshness window also does not guarantee the latest row when two snapshots are eligible. Keep the proposed latest-by-pool-ID control.",
-        "Keep the 0.5 ms local Weaviate and 367 ms London-to-us-east-1 Pinecone medians attached to their deployments. The latter includes two indexes and hosted sparse inference. Neither engine speed nor statistical equivalence follows; one second-place result was simply too small a difference to drive Hydra’s decision.",
-        "For scale testing, vary filter selectivity as well as corpus size and compare approximate results with exact retrieval. Keep OpenSearch, MongoDB, Qdrant and Milvus in the untested shortlist, not the score chart. Keep Sentinel’s freshness score distinct from confidence that a fact is correct.",
-        "The 14 December preview contains all 37 normalised source prose blocks. Its description attributes the result to the team, and the supplied chart description distinguishes the two pgvector baselines and credits Hydra’s Chroma BM25. The inspected share crop retains the sieve and selected card; it, the hero and the mesh are illustrations, not evidence. This review makes no production or indexing claim."
+        "Keep the design direction. Refine the test using NAUR §6.2 REQ 5: can someone complete the shortlist entirely by their preferred method as well as switch voluntarily? Saving the shortlist is not enough if inspecting its sources forces a switch.",
+        "Beside “Later, you return to the same shortlist”, distinguish the design goal from conformance. SC 3.3.7 does not require storage between sessions; SC 2.2.5 (AAA) concerns an expired authenticated session, not every lost voice connection. Use HAX G9 beside the correction test rather than citing short-term memory as proof of persistence.",
+        "Keep the pinned proposal and label NAUR as a Group Draft Note in the prose as well as the figure notes. The supplied check supports those dated claims, not the latest WebMCP implementation or NAUR editor’s draft. Recheck those before making a present-day capability claim.",
+        "The discovery routes pass, but the enquiry destination has not been verified. Identify the rejected URL and classify the out-of-preview links before closing the brief; do not assume the rejected link is the CTA. Check that the article-specific contact link reaches the promised enquiry without submitting it.",
+        "The supplied render is a preview. Compare its three-item breadcrumb with production before recording a live change. After an authorised release, keep submission, crawl, indexing, citation, referred visits and qualified enquiries separate. Search Console query data was not read; demand remains a hypothesis.",
+        "The sources support the article's direction, so no other direction is called for. Every source I read either backs the position or shows exactly where it goes beyond the standards, and the article already frames that extension honestly as 'a direction for design'.",
+        "Refinement: NAUR REQ 5 asks for a mode where the user doesn't need to switch input. The article should say continuity also protects people who stay on one input, so switching isn't presented as the norm.",
+        "Refinement: WCAG requires state to survive within a process (3.3.7, Level A) and after re-authentication (2.2.5, AAA). It doesn't require it across sessions. The article's 'return later' step is an aspiration beyond conformance and should be labelled that way.",
+        "Strengthening: the WebMCP explainer says its proposal creates no new accessibility considerations and cancels continuation on different user instructions. Primary text therefore confirms that browser-level continuation won't carry the person's corrections. That is the article's central point.",
+        "Currency: the WebMCP explainer is pinned to merge commit 6891d0e (2 October 2026), and the merge note promises follow-up changes. Recheck the explainer on main before any revision and keep the 'proposal' label. NAUR is dated 3 September 2022. I didn't check for a newer editor's draft at https://w3c.github.io/naur/.",
+        "Not verified in this session: WCAG 2.2's current W3C Recommendation status, and the authorship of the HAX CHI 2019 paper. Neither supports anything until checked.",
+        "Further reading, not opened and not used as evidence: Sharon Oviatt, 'Ten myths of multimodal interaction' (Communications of the ACM, 1999), on mode switching and error recovery. It's worth reading through an HTML version before citing.",
+        "The audit's rejected link (source_url_rejected) is not a cited source. Source currency is resolved here, but the indexing receipt remains pending its other open items: visual review of the images and the out-of-scope links."
       ],
       "source_review": {
         "status": "reviewed",
         "direction": "supported",
         "evidence": [
-          "Keep the recommendation: test eligibility filters on the current store before migrating. In Hydra’s 30 November 2026 run (commit `527fb7e`), filtering the same 1024-dimensional pgvector search raised MRR from 0.785 to 0.947; all four filtered dense runs reached 0.947. The 0.811 result used 2048 dimensions and exact search, so it is historical context, not the filter control. These are documented first-party measurements on 41 team-labelled questions and 365 chunks, not independent replication.",
-          "The hybrid results support an operating choice, not a database leaderboard: Pinecone 1.000, Chroma with Hydra’s in-process BM25 1.000, Weaviate 0.988, and pgvector with PostgreSQL full-text ranking 0.915. The query record for `inc-3` confirms that its single labelled incident moved from second to first on Weaviate with the same 120-day filter. It establishes the rank change, not which term caused it.",
-          "Weaviate’s guide shows BM25F and vector results fused in a hybrid query and includes a filter in that call. Its deployment guide marks embedded mode experimental. These support Hydra’s local-development rationale; the team’s run record, not the vendor, supports the claim that Sentinel used it. [Hybrid query and filter examples](https://docs.weaviate.io/weaviate/search/hybrid) · [Embedded deployment](https://docs.weaviate.io/deploy/installation-guides/embedded)",
-          "The separate 1 December Sentinel run documents two current pool snapshots, an open vote aged 54 hours, an explicit unknown for untracked Lido, and 1.6 seconds including embedding. It tested the evidence handed to the Analyst, not the Analyst’s judgement or a portfolio outcome."
+          "WebMCP Continuation Tokens explainer (Mark A. Foltz), commit 6891d0e. I read it at https://github.com/webmachinelearning/webmcp/blob/6891d0e857a0b35d8478aa8a01958565fb5466cd/continuations-explainer.md. Quoted passages:\n- \"Redemption fails if the document is not same-origin and part of the same browsing context.\"\n- The token lifetime \"will probably fall around 60 seconds.\"\n- \"The token is implicitly canceled by the browser if the agent abandoned the task, received different user instructions\"\n- \"The site is responsible for passing this token (along with any other additional state required…)\"\n- \"This proposal does not create new accessibility considerations.\"\nThis supports two of the article's claims: the proposal has limits on where and when it can resume, and preserving the person's state remains work for the app.",
+          "PR #327 (https://github.com/webmachinelearning/webmcp/pull/327). Opened on 28 September 2026 and merged on 2 October 2026 as 6891d0e. The merge note says further changes will come in follow-up PRs. A post-merge comment on 5 October mentions a demo that resumes after cross-document navigation. This supports the article's '2 October' date. The commit page itself showed no date.",
+          "W3C Natural Language Interface Accessibility User Requirements, Group Draft Note dated 3 September 2022, not endorsed by W3C. I read it at https://www.w3.org/TR/naur/. Relevant requirements:\n- §6.2 REQ 3: \"Support multiple input devices and methods\"\n- §6.2 REQ 5: \"Provide a mode of operation in which the user does not need to switch from one input or output mechanism\"\n- §6.6.5 REQ 25: \"Provide means of reversing actions that can be made reversible\"\n- §6.6.6 REQ 26–27: present spoken and on-screen information concurrently.\nThe note has no requirement about preserving session or task state. This supports the article's claim that W3C covers different means of input and output, and that the article is extending it to continuity rather than inventing multimodal access.",
+          "WCAG 2.2 Understanding SC 3.3.7 Redundant Entry, Level A (https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html). Information previously entered and required again \"in the same process\" must be auto-populated or available to select. It cites mental fatigue for people with cognitive and learning disabilities. It \"does not add a requirement to store information between sessions.\"",
+          "WCAG 2.2 Understanding SC 2.2.5 Re-authenticating, Level AAA (https://www.w3.org/WAI/WCAG22/Understanding/re-authenticating.html): \"When an authenticated session expires, the user can continue the activity without loss of data after re-authenticating.\" This is the closest normative analogue to 'if the voice session disconnects, the shortlist should remain'.",
+          "Microsoft HAX Guidelines for Human-AI Interaction (https://www.microsoft.com/en-us/haxtoolkit/library/), described there as coming from a 2019 CHI paper:\n- G9 \"Support efficient correction: Make it easy to edit, refine, or recover when the AI system is wrong.\"\n- G12 \"Remember recent interactions: Maintain short-term memory and allow the user to make efficient references to that memory.\"\nThese support the article's emphasis on correction and keeping decisions when an agent is replaced or an explanation is wrong."
         ],
         "citation_notes": [
-          "Beside the chart, cite the dated Hydra run for the scores and label vendor links “How each search works.” Beside MRR: “This measures how early the first relevant result appears. For a request for all open votes, also report recall at the number of passages the Analyst receives.” [ir-measures: reciprocal rank](https://ir-measur.es/en/latest/measures.html#rr)",
-          "In the Pinecone section, replace “standard indexes” with “the legacy vector-index API we tested.” The current guide recommends the Documents API for new text workloads and distinguishes filtering then ranking from fusing two rankings. The local emulator reached end of life on 7 October 2026; a local request mock remains, but cannot test actual retrieval. [Hybrid search overview](https://docs.pinecone.io/guides/search/hybrid-search) · [Testing guide](https://docs.pinecone.io/guides/production/mock-the-api)",
-          "Beside Chroma’s local error, distinguish the team’s observation on 1.5.9 from the documented Cloud Search API. Keep the dates as announcements: on 23 October Chroma scheduled writes to end on 7 December 2026 and reads on 22 December; open-source ChromaDB continues. The notice is not an availability test. [Chroma Search API](https://docs.trychroma.com/cloud/search-api/overview) · [Wind-down timeline](https://www.trychroma.com/cloud-wind-down)",
-          "Beside `ts_rank_cd`: “PostgreSQL’s built-in ranking functions do not use corpus-wide statistics. We tested this ranker and fusion configuration, not every Postgres hybrid option.” Keep “We didn’t isolate the cause.” [PostgreSQL 19, ranking search results](https://www.postgresql.org/docs/19/textsearch-controls.html#TEXTSEARCH-RANKING)",
-          "Further reading for “How should you choose?”, not evidence for Hydra’s scores: Thakur et al. tested ten retrieval systems across 18 datasets and found BM25 a robust baseline. That is a reason to try lexical-only retrieval alongside dense and hybrid, not to expect the same ordering on DeFi questions. [BEIR, authors’ HTML abstract, revised 21 October 2021](https://arxiv.org/abs/2104.08663)"
+          "'A 2 October WebMCP proposal' → keep the commit-pinned link and add one clause for currency: \"an explainer merged on 2 October (PR #327), with further changes expected\". Source note: \"Continuation Tokens explainer, M. A. Foltz, WebMCP Community Group repository, merged 2 October 2026. Same-origin and same browsing context, one-time redemption, token lifetime 'probably around 60 seconds', cancelled if the agent receives different user instructions.\"",
+          "After 'Keeping a call alive would address one interruption': consider adding that the explainer cancels the token when the user gives different instructions and leaves passing state to the site. That turns 'remains work for the app' from an assertion into something the cited document says itself.",
+          "W3C sentence → relabel the source as \"W3C's Natural Language Interface Accessibility User Requirements (Group Draft Note, 2022)\". Cite §6.2 REQ 3 for multiple input methods. Cite REQ 5 so the article doesn't imply people must switch: continuity serves those who switch and those who stay on one input. Source note: \"Not endorsed by W3C, a work in progress. No requirement on preserving task or session state.\"",
+          "'If the voice session disconnects, the shortlist should remain' → add WCAG 2.2 SC 2.2.5 Re-authenticating (AAA) as the closest existing requirement. Optionally add SC 3.3.7 Redundant Entry (A) beside 'more than exposing a new control'.",
+          "'Later, you return to the same shortlist' → state that this goes beyond WCAG, citing the 3.3.7 intent: 'does not add a requirement to store information between sessions'. That keeps the design position and the conformance requirement separate.",
+          "'inspect an outcome and recover from a mistake' → cite NAUR §6.6.5 REQ 25 (reversible actions) and HAX G9 'Support efficient correction'. HAX G12 'Remember recent interactions' fits 'if an agent is replaced, the person's decisions should remain'. The page I read doesn't name the authors (usually cited as Amershi et al., CHI 2019), so confirm before citing them."
         ],
         "findings": [
-          "Narrow two claims. “Semantic similarity can’t tell them apart” should say it did not reliably put the current snapshot first. “Shared vocabulary lifted the right answer” should say the answer moved up after fusion; no lexical-only run or term-contribution analysis establishes why. A freshness window also does not guarantee the latest row when two snapshots are eligible. Keep the proposed latest-by-pool-ID control.",
-          "Keep the 0.5 ms local Weaviate and 367 ms London-to-us-east-1 Pinecone medians attached to their deployments. The latter includes two indexes and hosted sparse inference. Neither engine speed nor statistical equivalence follows; one second-place result was simply too small a difference to drive Hydra’s decision.",
-          "For scale testing, vary filter selectivity as well as corpus size and compare approximate results with exact retrieval. Keep OpenSearch, MongoDB, Qdrant and Milvus in the untested shortlist, not the score chart. Keep Sentinel’s freshness score distinct from confidence that a fact is correct.",
-          "The 14 December preview contains all 37 normalised source prose blocks. Its description attributes the result to the team, and the supplied chart description distinguishes the two pgvector baselines and credits Hydra’s Chroma BM25. The inspected share crop retains the sieve and selected card; it, the hero and the mesh are illustrations, not evidence. This review makes no production or indexing claim."
+          "The sources support the article's direction, so no other direction is called for. Every source I read either backs the position or shows exactly where it goes beyond the standards, and the article already frames that extension honestly as 'a direction for design'.",
+          "Refinement: NAUR REQ 5 asks for a mode where the user doesn't need to switch input. The article should say continuity also protects people who stay on one input, so switching isn't presented as the norm.",
+          "Refinement: WCAG requires state to survive within a process (3.3.7, Level A) and after re-authentication (2.2.5, AAA). It doesn't require it across sessions. The article's 'return later' step is an aspiration beyond conformance and should be labelled that way.",
+          "Strengthening: the WebMCP explainer says its proposal creates no new accessibility considerations and cancels continuation on different user instructions. Primary text therefore confirms that browser-level continuation won't carry the person's corrections. That is the article's central point.",
+          "Currency: the WebMCP explainer is pinned to merge commit 6891d0e (2 October 2026), and the merge note promises follow-up changes. Recheck the explainer on main before any revision and keep the 'proposal' label. NAUR is dated 3 September 2022. I didn't check for a newer editor's draft at https://w3c.github.io/naur/.",
+          "Not verified in this session: WCAG 2.2's current W3C Recommendation status, and the authorship of the HAX CHI 2019 paper. Neither supports anything until checked.",
+          "Further reading, not opened and not used as evidence: Sharon Oviatt, 'Ten myths of multimodal interaction' (Communications of the ACM, 1999), on mode switching and error recovery. It's worth reading through an HTML version before citing.",
+          "The audit's rejected link (source_url_rejected) is not a cited source. Source currency is resolved here, but the indexing receipt remains pending its other open items: visual review of the images and the out-of-scope links."
         ]
       },
       "images": [
         {
-          "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975",
-          "sha256": "dfe662a5aed9c93580ffca5a978c54e6cf5d1f9a36d4c6fb9796d620af104a9c"
+          "url": "https://hyperdrift.io/articles/future-ui-keep-your-place/opengraph-image?v=6791b4da05a4",
+          "sha256": "0d63a4f06076209f682ee72d2fd58bb03c98b8efdc15fe0c77c5b2e8d3a29fce"
         },
         {
-          "url": "https://hyperdrift.io/articles/mesh/pinecone-weaviate-chroma-agent-retrieval.svg",
-          "sha256": "1c80fb94ff6b28c23e4025a281fcde65118178eb49fc025257508c5275ef4407",
-          "rendered_from_sha256": "f2f5f623f45da65b6ca5064cd610f4ece3e9da41ec0afb9b657ec5a46dd37d80"
+          "url": "https://hyperdrift.io/articles/mesh/future-ui-keep-your-place.svg",
+          "sha256": "97fcd5a6982af17842ba7eb14e3c674c0da91dc60de3d0a60f41e0d198030171",
+          "rendered_from_sha256": "c61f12d73470abb11bfe1598352f7e0abdeb9c2862d444136291679b0fba1f05"
         },
         {
-          "url": "https://hyperdrift.io/articles/vector-databases/filters-sieve-v1.jpg",
-          "sha256": "760dff6550ec3131fe7f8907182137bab9408a7b399e0cb4e26f2c2849f4f8b8"
+          "url": "https://hyperdrift.io/articles/orchestra/keep-your-place-v1.jpg",
+          "sha256": "6514d560908f5ba0560cefd279d29ffa8a2742115d9c579cb29dbbff5c97b472"
+        },
+        {
+          "url": "https://hyperdrift.io/articles/ui-accessibility/continuity.svg",
+          "sha256": "d7a57b7919111be829419062338aac2df6aea7bf7710fe35d59cbd9c70753f3b",
+          "rendered_from_sha256": "6512abdbeb4a723a222c9924e0eddfca75575f5bb9ce3f89fe47bc2f57cdd884"
         }
       ],
       "live": {
-        "mode": "live",
-        "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
-        "checked_at": "2026-12-14T00:52:55.740799+00:00",
-        "fingerprint_sha256": "702aa0a0726bb17a41376d9e529b6fd54cbef90769417ffda1f0215e17a289c0",
+        "state": "checked",
+        "status": 200,
+        "final_url": "https://hyperdrift.io/articles/future-ui-keep-your-place",
+        "fingerprint_sha256": "f26d8dc485b5769df71bcc32b18c100aa711f7ef9e65e2394f8c1369300aee04",
+        "body_sha256": "824b267127a71f72f118a6862399be958f11bce9245a932cf653c6bcb358f9c6",
+        "checked_at": "2026-12-17T03:02:45.707139+00:00",
+        "url": "https://hyperdrift.io/articles/future-ui-keep-your-place",
+        "redirects": [],
+        "canonical": [
+          "https://hyperdrift.io/articles/future-ui-keep-your-place"
+        ],
+        "title": [
+          "The future of UI and accessibility: keep the task, change the interface — Hyperdrift"
+        ],
+        "description": [
+          "Speak, inspect, correct and continue. A future interface should preserve the task when the person changes how they interact."
+        ],
+        "headings": [
+          "Your work should survive a change of interface"
+        ],
+        "language": "en",
+        "alternates": [],
+        "metadata": {
+          "": [
+            ""
+          ],
+          "viewport": [
+            "width=device-width, initial-scale=1"
+          ],
+          "description": [
+            "Speak, inspect, correct and continue. A future interface should preserve the task when the person changes how they interact."
+          ],
+          "og:title": [
+            "Your work should survive a change of interface"
+          ],
+          "og:description": [
+            "Speak, inspect, correct and continue. A future interface should preserve the task when the person changes how they interact."
+          ],
+          "og:url": [
+            "https://hyperdrift.io/articles/future-ui-keep-your-place"
+          ],
+          "og:site_name": [
+            "Hyperdrift"
+          ],
+          "og:locale": [
+            "en_GB"
+          ],
+          "og:image": [
+            "https://hyperdrift.io/articles/future-ui-keep-your-place/opengraph-image?v=6791b4da05a4"
+          ],
+          "og:image:secure_url": [
+            "https://hyperdrift.io/articles/future-ui-keep-your-place/opengraph-image?v=6791b4da05a4"
+          ],
+          "og:image:width": [
+            "1200"
+          ],
+          "og:image:height": [
+            "630"
+          ],
+          "og:image:type": [
+            "image/png"
+          ],
+          "og:image:alt": [
+            "Your work should survive a change of interface. One retained shortlist remains connected to a microphone, keyboard and speaker."
+          ],
+          "og:type": [
+            "article"
+          ],
+          "article:published_time": [
+            "2026-10-06T00:00:00Z"
+          ],
+          "article:modified_time": [
+            "2026-11-15T21:15:44Z"
+          ],
+          "article:author": [
+            "Yann VR"
+          ],
+          "twitter:card": [
+            "summary_large_image"
+          ],
+          "twitter:title": [
+            "Your work should survive a change of interface"
+          ],
+          "twitter:description": [
+            "Speak, inspect, correct and continue. A future interface should preserve the task when the person changes how they interact."
+          ],
+          "twitter:image": [
+            "https://hyperdrift.io/articles/future-ui-keep-your-place/opengraph-image?v=6791b4da05a4"
+          ],
+          "twitter:image:secure_url": [
+            "https://hyperdrift.io/articles/future-ui-keep-your-place/opengraph-image?v=6791b4da05a4"
+          ],
+          "twitter:image:width": [
+            "1200"
+          ],
+          "twitter:image:height": [
+            "630"
+          ],
+          "twitter:image:type": [
+            "image/png"
+          ],
+          "twitter:image:alt": [
+            "Your work should survive a change of interface. One retained shortlist remains connected to a microphone, keyboard and speaker."
+          ]
+        },
+        "robots": [
+          ""
+        ],
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Organization",
+                "@id": "https://hyperdrift.io/#organization",
+                "name": "Hyperdrift",
+                "url": "https://hyperdrift.io",
+                "logo": "https://hyperdrift.io/assets/hyperdrift-logo.svg",
+                "founder": {
+                  "@type": "Person",
+                  "name": "Yann Vallery-Radot",
+                  "sameAs": "https://www.linkedin.com/in/yannvr/"
+                },
+                "sameAs": [
+                  "https://github.com/hyperdrift-io"
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://hyperdrift.io/#website",
+                "name": "Hyperdrift",
+                "url": "https://hyperdrift.io",
+                "publisher": {
+                  "@id": "https://hyperdrift.io/#organization"
+                },
+                "inLanguage": [
+                  "en-GB",
+                  "fr-FR"
+                ]
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "headline": "Your work should survive a change of interface",
+                "description": "Speak, inspect, correct and continue. A future interface should preserve the task when the person changes how they interact.",
+                "author": {
+                  "@type": "Person",
+                  "name": "Yann VR",
+                  "url": "https://hyperdrift.io"
+                },
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "Hyperdrift",
+                  "url": "https://hyperdrift.io"
+                },
+                "mainEntityOfPage": "https://hyperdrift.io/articles/future-ui-keep-your-place",
+                "keywords": "AI agents, Accessibility, UI",
+                "image": "https://hyperdrift.io/articles/future-ui-keep-your-place/opengraph-image?v=6791b4da05a4",
+                "datePublished": "2026-10-06T00:00:00Z",
+                "dateModified": "2026-11-15T21:15:44Z",
+                "isPartOf": {
+                  "@type": "CreativeWorkSeries",
+                  "name": "The future of UI and accessibility",
+                  "url": "https://hyperdrift.io/articles/ui-accessibility"
+                }
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Articles",
+                    "item": "https://hyperdrift.io/articles"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "The future of UI and accessibility",
+                    "item": "https://hyperdrift.io/articles/ui-accessibility"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Your work should survive a change of interface",
+                    "item": "https://hyperdrift.io/articles/future-ui-keep-your-place"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "article_text_sha256": "a0b427fad3632aa8dd269f153e1ef16841c51e9dce59a5ac626cf193f299f3b4",
+        "source_match": {
+          "state": "consistent",
+          "meaning": "Normalised source prose presence only; exact content acceptance requires review",
+          "blocks": 24,
+          "unmatched_blocks": 0,
+          "unmatched_examples": []
+        },
+        "article_text_characters": 8561,
+        "findings": [],
+        "mode": "preview",
+        "robots_allowed": {
+          "Googlebot": true,
+          "Bingbot": true,
+          "OAI-SearchBot": true
+        },
         "images": [
           {
-            "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975",
-            "sha256": "dfe662a5aed9c93580ffca5a978c54e6cf5d1f9a36d4c6fb9796d620af104a9c"
+            "url": "https://hyperdrift.io/articles/future-ui-keep-your-place/opengraph-image?v=6791b4da05a4",
+            "sha256": "0d63a4f06076209f682ee72d2fd58bb03c98b8efdc15fe0c77c5b2e8d3a29fce"
           }
         ]
       },
       "release": "not_authorised_by_review",
-      "archon_run": "2809086a-a9ce-4a5c-a8b7-02bc35eec948",
-      "original_review": {
-        "receipt_sha256": "418c2e337296712adeb0b0033b91a346b8d90055e3835754e10072ebdc25a74d",
-        "archon_run": "2809086a-a9ce-4a5c-a8b7-02bc35eec948",
-        "case_sha256": "3814566a9e7091b8b8a78c23eecca3e584c5ee681fb704d1fc62f0e0e2234134",
-        "checked_at": "2026-12-14T00:45:27.215896+00:00"
-      },
-      "post_release": {
-        "release_key": "aeef5c7409c5d81080ac940090f5f79e00d9a197dfba1587aee4d6524ed29ba8",
-        "source_revision": "336029ef3e7952ba64dd612d6ff3f6e6a6468f27",
-        "released_at": "2026-12-14T00:52:26Z",
-        "checked_at": "2026-12-14T00:55:12.556180+00:00",
-        "report_sha256": "665aaf53327563e8dd7ca98d6e4aab88ed044f1cdc419d5aa30d874894af3d08"
-      },
-      "template_review": {
-        "previous_receipt_sha256": "7e70cdf6d905e5b93d59fbdbc1c68b7d6cf260a684a6db44dabe0d8a7108b652",
-        "previous_source_revision": "ab5c7e1de515f7e07d74c8891530bc5eba8f1f31",
-        "previous_manifest_sha256": "28e335029107028ea54b59a6b6e582409210d17c3d13350c8a1a54d24618ef9b",
-        "evidence": "indexing/maintenance/traction-semver-20261216/render-preservation.json",
-        "scope": "The semver lock update preserves all article sources, assets and rendered fingerprints. Existing reviews cover the unchanged articles."
-      }
-    },
-    {
-      "schema_version": 1,
-      "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
-      "slug": "open-agent-orchestration-upstream",
-      "content_sha256": "42f5b92b895a49623ddc757e10b01e508d117a93b8b3c97c90d5142b5041fcd7",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
-      "manifest_sha256": "93b8183838a723fd151b5be62e3beff0e5008bb8cbda3168104db296d4e35476",
-      "case_sha256": "e8c8fd6ce4521db246b3e9e47e0059c21b90df4395419fcd4cbf0190a2735979",
-      "source_revision": "e22e401c45ae04a1c868d246e9007bba4d00ee17",
-      "checked_at": "2026-12-16T01:05:12.934041+00:00",
-      "verdict": "ready",
-      "checks": {
-        "technical": {
-          "status": "pass",
-          "evidence": "The candidate and public page returned HTTP 200 at the same canonical URL. Their rendered fingerprints match. The article, metadata and referenced files retain their reviewed hashes."
-        },
-        "semantic": {
-          "status": "pass",
-          "evidence": "The candidate answers the ownership question with a test a small team can repeat: compare the model requested in YAML with the model named in the run record, then try to identify that step’s calls in a second tool. The Opus/Haiku discrepancy shows why both records matter. “We have yet to trace a recorded step all the way” keeps the proposed test separate from what Hyperdrift demonstrated. The 14 December preview contained all 14 normalised candidate blocks, including that limit and the Codex cost exclusion. Its H1, search title, description and Yann VR author metadata agree with the brief. This is a preview judgement, not a claim of byte-identical production content."
-        },
-        "visual": {
-          "status": "pass",
-          "evidence": "Inspected all three supplied images with view_image. The hero JPEG shows a gold-edged cartridge projecting from the left dock towards a dark socket on the right. The outer housings run off the frame, but the four nodes on the mint path, cartridge tip and receiving opening are clear. The versioned share PNG preserves that composition between narrow dark side bars; there is no headline or other text to clip. The wide mesh header keeps all three connected symbols inside the frame with ample space on either side. The mint checklist and pale magnifier read clearly; the book is harder to distinguish inside the dense gold mesh. Its alt text supplies that detail. These are illustrations of portability and inspection, not evidence that a workflow transferred. The 14 December layout review rechecked the served sharing image against its recorded hash and crop."
-        },
-        "sources": {
-          "status": "pass",
-          "evidence": "The supplied 14 December investigation supports the article’s direction. [OpenTelemetry #556](https://github.com/open-telemetry/semantic-conventions-genai/pull/556) clarified optional same-process conversation-ID propagation, not runtime behaviour; the commit comparison and [v0.1.0 release](https://github.com/open-telemetry/semantic-conventions-genai/releases/tag/v0.1.0) establish inclusion. [knapg’s #764](https://github.com/open-telemetry/semantic-conventions-genai/pull/764) cited it and merged on 9 December for inference metrics, not inference spans. The [offer on #717](https://github.com/open-telemetry/semantic-conventions-genai/issues/717#issuecomment-7127234060), open [mock PR #518](https://github.com/open-telemetry/semantic-conventions-conformance/pull/518) and open [provider-pages PR #807](https://github.com/open-telemetry/semantic-conventions-genai/pull/807) support the sequence and distinguish the contributors. The SDK result and 198 passing tests were author-reported against a mock. [Archon #6437](https://github.com/coleam00/Archon/pull/6437) and [v0.18.0](https://github.com/coleam00/Archon/releases/tag/v0.18.0) support median reporting: the three test scores gave a mean of 520 minutes and a median of 120, not observed editorial turnaround. Separately, Hyperdrift’s Change 1 receipt reconciles three plus two drafts, 297 + 146 seconds and $0.99 + $0.53 reported, excluding Codex. That documents one change and what its record said about Haiku; it is neither independent replication of provider routing nor a ten-change cost estimate."
-        },
-        "discovery": {
-          "status": "pass",
-          "evidence": "Keep this self-canonical URL for the ownership test. Its inline link and read-next entry defer the narrower propagation question to the [conversation-ID article](https://hyperdrift.io/articles/opentelemetry-genai-conversation-id); the evidence gives no reason to consolidate them. The article index and agents and operations tag pages link in. The canonical URL occurs in the sitemap, XML feed, JSON feed and llms.txt with no duplicate URL reported. The preview permits Googlebot, Bingbot and OAI-SearchBot. These are routes to the answer, not evidence of indexing, citation or demand. “Discuss your agent orchestration” gives a team that finds a missing record a relevant next step; qualified enquiries remain unmeasured."
-        }
-      },
-      "brief": {
-        "reader_question": "How can our engineering team change the model for one workflow step, check which model actually ran, and inspect its calls outside the provider? Small teams already running agents are the intended readers. Demand is a hypothesis: no query, citation or enquiry measurements were supplied for this URL.",
-        "contribution": "Keep Yann VR’s position, written as Hyperdrift’s “we”: teams should own their workflow, run record and telemetry, and decide where each goes. The strongest example is the classification step: the workflow requested Opus; Archon’s record showed Haiku served it. Hyperdrift documented two runs, five drafts and 443 seconds for this change, with $1.52 reported excluding Codex. That is a first-party observation, not independent replication or a typical cost. OpenTelemetry #556, released in v0.1.0, describes optional in-process conversation-ID propagation; knapg’s merged #764 cites that work. Hyperdrift’s Vertex mock test #518 remained open on 14 December. Archon #6437 shipped median score reporting in v0.18.0; the two-hour median came from test inputs. Hyperdrift has not yet linked one recorded step to its calls in a second tool. Keep the [orchestration article](https://hyperdrift.io/articles/open-agent-orchestration-upstream) as the canonical home for the ownership question.",
-        "discovery_routes": "The article index and the agents and operations tag pages link in. The URL also appears in the sitemap, XML and JSON feeds, and llms.txt. The article links out to the [conversation-ID article](https://hyperdrift.io/articles/opentelemetry-genai-conversation-id) for the narrower tracing question. Search and answer-engine questions about checking which model ran or reading an agent run outside its provider are routes to test. Upstream PRs are relevant community evidence, not demonstrated referrals to the article. Hold LinkedIn profile and Page posts for Yann’s approval of each post.",
-        "growth_contribution": "Hypothesis: a team that finds a missing record or trace link may bring that specific workflow to Hyperdrift for review. A confirmed enquiry that a person qualifies for fit would support that hypothesis. A readable preview, crawler access or a CTA click does not establish ranking, citation or customer value.",
-        "next_step": "Pick one completed change. Compare a step in its workflow with the run record. If your instrumentation exports traces through OTLP, open the trace in a second tool. Use the conversation ID to find candidate calls; tie a call to the step only through a parent–child span relationship or an explicit step reference. If neither exists, note where the trail stops. Bring that example to “Discuss your agent orchestration” if a review would help.",
-        "owner": "Yann VR owns the wording and position and approves distribution. The publisher owns release authority; hd-indexer owns discovery checks and follow-up; the site growth manager judges qualified enquiries. This review authorises no release, submission or messaging.",
-        "follow_up": "The 14 December preview returned 200 at the self-canonical URL and contained all 14 normalised source blocks. Its heading, description and author metadata fit the candidate. The mesh header is illustrative; the 1200 × 630 share card preserves the hero’s cartridge and receiving dock without clipping any text. Neither image demonstrates portability. After authorised release, independently check the deployed body, metadata and versioned card. Record submission, crawl and index status separately; Search Console was not requested. Check actual queries, sampled answer citations, referred visits and human-qualified enquiries rather than treating unknowns as zero. For the ten-change trial, retain this article as observation one and compare time, tokens, reported cost, releases without verified review and corrections after approval once the remaining changes are observed."
-      },
-      "findings": [
-        "Keep the direction: inspectability is the supported benefit. Readable YAML does not demonstrate execution by another engine, and [OTLP](https://opentelemetry.io/docs/specs/otlp/) transports telemetry rather than defining workflows or supplying a missing step identifier.",
-        "In the final test, replace “parent–child span link” with “Match the recorded step to its span, then follow its child spans, or look for an explicit reference to the step.” A conversation ID narrows the search; a parent relationship is distinct from a Span Link. [OpenTelemetry traces](https://opentelemetry.io/docs/concepts/signals/traces/) supports that distinction. [Google’s Dapper study](https://research.google/pubs/dapper-a-large-scale-distributed-systems-tracing-infrastructure/) also explains why sampling and instrumentation coverage matter: an absent span is not proof that no call occurred.",
-        "Narrow “the mock’s Vertex responses” to “the mock’s ordinary, non-streaming Vertex text response,” the case actually tested. Link the Archon release beside “From version 0.18.0.” If retaining the discussion of the next review, use the median to describe the middle observation, not to forecast duration or total cost. [NIST, Measures of Location](https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm)",
-        "After authorised release, verify the deployed correction and versioned share card separately. Search Console was not requested. Record actual crawl, indexing, citations, referred visits and human-qualified enquiries separately; none follows from preview readiness. This review grants no release or distribution authority.",
-        "No change of direction is needed. The useful ownership test is whether the team can inspect what actually ran. Readable YAML does not establish that another engine can execute it unchanged. Keep the article’s explicit limit: Hyperdrift has not yet followed one recorded step to its model and tool calls in a second system.",
-        "The supplied 14 December preview returned 200 and contained all 14 normalised candidate prose blocks, including the cost exclusion and the missing-trace qualification. Its heading and metadata frame ownership as the goal. The mesh and cartridge illustrations are not portability evidence. This comparison is to the observed preview, not a post-release verification.",
-        "Unopened alternate endpoint: the [GitHub comment API](https://api.github.com/repos/open-telemetry/semantic-conventions-genai/issues/comments/7127234060) was inaccessible through the retrieval tool. The same comment was readable in the issue’s HTML discussion; the API response was not used."
-      ],
-      "source_review": {
-        "status": "reviewed",
-        "direction": "supported",
-        "evidence": [
-          "Keep the requested-versus-served model example. Archon documents repository-readable YAML workflows and an audit trail. Hyperdrift’s supplied Change 1 receipt records a specific difference the YAML could not show: the classification step requested Opus, but the run record identified Haiku. That is a documented first-party observation, not independent verification of provider routing. [Archon README](https://github.com/coleam00/Archon)",
-          "The two-run figures reconcile: 297 + 146 = 443 seconds, three drafts plus two = five, and $0.99 + $0.53 = $1.52 reported. Codex supplied no price. The receipt supports elapsed run time and partial reported cost for one change, not total editorial cost, typical performance or a result across ten changes.",
-          "OpenTelemetry #556 merged on 30 October 2026 and is included in the 21 November v0.1.0 release. It clarifies optional, same-process propagation of `gen_ai.conversation.id`; an instrumented library’s own value takes precedence. It changed guidance, not runtime behaviour. On 9 December, knapg’s separate #764 merged: it cites #556 and adds the innermost available agent name to client inference metrics, not inference spans. [#556](https://github.com/open-telemetry/semantic-conventions-genai/pull/556) · [v0.1.0 release](https://github.com/open-telemetry/semantic-conventions-genai/releases/tag/v0.1.0) · [#764](https://github.com/open-telemetry/semantic-conventions-genai/pull/764)",
-          "The Vertex paragraph is supported for an ordinary, non-streaming mock response. The author offered the test on #717 and reported that `google-genai==2.34.0` read `ON_DEMAND` and all 198 mock tests passed. That is an author-run test, not evidence about live Vertex traffic. The mock PR and another contributor’s provider-documentation PR were both open on 14 December 2026. [Issue comment](https://github.com/open-telemetry/semantic-conventions-genai/issues/717#issuecomment-7127234060) · [mock #518](https://github.com/open-telemetry/semantic-conventions-conformance/pull/518) · [provider pages #807](https://github.com/open-telemetry/semantic-conventions-genai/pull/807)",
-          "Archon #6437 merged on 1 December 2026 and shipped in v0.18.0 on 2 December. Its author reports the same result on SQLite and PostgreSQL: for 60, 120 and 1,380 minutes, n = 3, mean = 520 minutes and median = 120. These are test inputs. The report exposes both statistics; an individual card displays the selected one. [Archon #6437](https://github.com/coleam00/Archon/pull/6437) · [v0.18.0 release](https://github.com/coleam00/Archon/releases/tag/v0.18.0)"
-        ],
-        "citation_notes": [
-          "At the final reader test, replace “parent–child span link” with “parent–child span relationship”. Suggested wording: “Use the conversation ID to find candidate calls. Match the recorded step to its span, then follow its child spans; an explicit reference to that step can also establish the match.” OpenTelemetry distinguishes a parent from a Span Link. OTLP transports telemetry to a compatible receiver; it does not supply the missing step identifier or specify a workflow format. [OpenTelemetry trace model](https://opentelemetry.io/docs/specs/otel/overview/#traces) · [OTLP specification](https://opentelemetry.io/docs/specs/otlp/)",
-          "Beside “From version 0.18.0”, link the [Archon release note](https://github.com/coleam00/Archon/releases/tag/v0.18.0); retain the PR beside the database test. Beside the mean/median explanation, a short source note suffices: “A long wait pulls the mean upwards. The median describes the middle observation, not the total time spent or a forecast for the next review.” [NIST, Measures of Location](https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm)",
-          "Further reading, not evidence for Hyperdrift’s run: Google’s Dapper team describes sampling and instrumenting common libraries in its production tracing system. This gives readers a practical reason to check what was instrumented and retained before interpreting a missing span. Version read: Google Research’s HTML abstract, 2010. [Sigelman et al., Dapper](https://research.google/pubs/dapper-a-large-scale-distributed-systems-tracing-infrastructure/)"
-        ],
-        "findings": [
-          "No change of direction is needed. The useful ownership test is whether the team can inspect what actually ran. Readable YAML does not establish that another engine can execute it unchanged. Keep the article’s explicit limit: Hyperdrift has not yet followed one recorded step to its model and tool calls in a second system.",
-          "The supplied 14 December preview returned 200 and contained all 14 normalised candidate prose blocks, including the cost exclusion and the missing-trace qualification. Its heading and metadata frame ownership as the goal. The mesh and cartridge illustrations are not portability evidence. This comparison is to the observed preview, not a post-release verification.",
-          "Unopened alternate endpoint: the [GitHub comment API](https://api.github.com/repos/open-telemetry/semantic-conventions-genai/issues/comments/7127234060) was inaccessible through the retrieval tool. The same comment was readable in the issue’s HTML discussion; the API response was not used."
-        ]
-      },
-      "images": [
-        {
-          "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3",
-          "sha256": "bd1a378fddfc580c522a2f8ad9e0ccaef35bbe0f23fa8ff2b01ebff184232b13"
-        },
-        {
-          "url": "https://hyperdrift.io/articles/mesh/open-agent-orchestration-upstream.svg",
-          "sha256": "b1c5a4978b8cb4f84c5afd9bee73da8f350c0dce26ca80cdb4b9de3e0a4afc22",
-          "rendered_from_sha256": "3e0a593a7a9030ee2be71ff4794c06098b6aeccf606173b69b766988af358eeb"
-        },
-        {
-          "url": "https://hyperdrift.io/articles/orchestra/portable-workflow-v1.jpg",
-          "sha256": "c91e908ce4c59fb8d9b55d08aeec1830df4b6c553660a7950ea13f00f429452a"
-        }
-      ],
-      "live": {
-        "mode": "live",
-        "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
-        "checked_at": "2026-12-14T00:52:54.655334+00:00",
-        "fingerprint_sha256": "6dcbe3acfb05304d378e004f4bdefee0b37e2118df02f715140d277d192a6a96",
-        "images": [
-          {
-            "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3",
-            "sha256": "bd1a378fddfc580c522a2f8ad9e0ccaef35bbe0f23fa8ff2b01ebff184232b13"
-          }
-        ]
-      },
-      "release": "not_authorised_by_review",
-      "archon_run": "d67f08e8-2040-4120-8286-24065ac3233a",
-      "original_review": {
-        "receipt_sha256": "bbd286a85b3d1a6854a2f73e3f5050c594c141fd691a4517afadfc2560edb61f",
-        "archon_run": "d67f08e8-2040-4120-8286-24065ac3233a",
-        "case_sha256": "e8c8fd6ce4521db246b3e9e47e0059c21b90df4395419fcd4cbf0190a2735979",
-        "checked_at": "2026-12-14T00:47:11.710343+00:00"
-      },
-      "post_release": {
-        "release_key": "aeef5c7409c5d81080ac940090f5f79e00d9a197dfba1587aee4d6524ed29ba8",
-        "source_revision": "336029ef3e7952ba64dd612d6ff3f6e6a6468f27",
-        "released_at": "2026-12-14T00:52:26Z",
-        "checked_at": "2026-12-14T00:55:12.558789+00:00",
-        "report_sha256": "665aaf53327563e8dd7ca98d6e4aab88ed044f1cdc419d5aa30d874894af3d08"
-      },
-      "template_review": {
-        "previous_receipt_sha256": "eb1590c79b75a191a0983f8df2c1827c4eeb9a1b357e745a98589610cea36298",
-        "previous_source_revision": "ab5c7e1de515f7e07d74c8891530bc5eba8f1f31",
-        "previous_manifest_sha256": "28e335029107028ea54b59a6b6e582409210d17c3d13350c8a1a54d24618ef9b",
-        "evidence": "indexing/maintenance/traction-semver-20261216/render-preservation.json",
-        "scope": "The semver lock update preserves all article sources, assets and rendered fingerprints. Existing reviews cover the unchanged articles."
-      }
+      "archon_run": "cb9ac46e-cf70-4a57-96fa-a278fc2fcec3"
     }
   ]
 }

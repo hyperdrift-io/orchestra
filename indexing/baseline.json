@@ -21,7 +21,7 @@
     {
       "url": "https://hyperdrift.io/articles/delegation-with-boundaries",
       "content_sha256": "fff7060ae4c5c25a78e66a4a85c3a626560c421d35adae04dbca206a88e87ad4",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
       "observed_at": "2026-12-03T00:26:39.138945+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -44,7 +44,7 @@
     {
       "url": "https://hyperdrift.io/articles/evidence-that-starts-work",
       "content_sha256": "c1706f0d42527e43d571732dd3030208b3a54ffb81614c4346cbc793880b517d",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
       "observed_at": "2026-12-03T00:26:39.742942+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -67,7 +67,7 @@
     {
       "url": "https://hyperdrift.io/articles/lakebase-vs-document-databases",
       "content_sha256": "57ee561c378eea9afb2b507cbccaaa6b7bfc479716188e6d2d05167e0a4187f5",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
       "observed_at": "2026-12-03T00:26:40.242760+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -90,7 +90,7 @@
     {
       "url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse",
       "content_sha256": "e346585b04d4395c9f5935641cbd008d8bb78c6afbcc3ca49f082414bd7d000d",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
       "observed_at": "2026-12-03T00:26:40.768535+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -113,7 +113,7 @@
     {
       "url": "https://hyperdrift.io/articles/the-first-officer",
       "content_sha256": "f25906bfe7082ad8e923752e6d03b811a4d8181bcf36b3d447d659c481e2b57f",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
       "observed_at": "2026-12-03T00:26:41.345159+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -322,7 +322,7 @@
     {
       "url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action",
       "content_sha256": "0e2102721be442e3190a0584e5920662f301749bd3be30c11b728281a98913e4",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
       "observed_at": "2026-12-03T00:26:46.890308+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -391,7 +391,7 @@
     {
       "url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance",
       "content_sha256": "8d3325f55020e96296d0fa99612912eea7aa0e5754b99e8a45835d754ee4db55",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
       "observed_at": "2026-12-03T00:26:48.533513+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -414,7 +414,7 @@
     {
       "url": "https://hyperdrift.io/articles/alignment-before-rules",
       "content_sha256": "d385916e1360b21b340787479c12e81bf2341624d696f90e5000a3d0c3bb0faa",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
       "observed_at": "2026-12-03T00:26:49.053234+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -460,7 +460,7 @@
     {
       "url": "https://hyperdrift.io/articles/too-much-eval-is-evil",
       "content_sha256": "1e0b579ba521f22cf1d34dd5925a85e75c455fb3d583c9071daa6dd984a0e079",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
       "observed_at": "2026-12-03T00:26:50.040067+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -1111,6 +1111,20 @@
       "render_evidence": "indexing/maintenance/traction-semver-20261216/render-preservation.json",
       "article_count": 19,
       "retained_review_receipts": 2,
+      "semantic_fingerprints_equal": true,
+      "render_normalisations": []
+    },
+    {
+      "id": "release-main-20261217",
+      "observed_at": "2026-12-17T03:00:45.573714+00:00",
+      "purpose": "Keep the nine unchanged public articles whose render matches live through the release of current main; the other twelve have fresh review receipts.",
+      "installed_source_revision": "22a05c2036f6f5687ac55afe153ee3948fec76ab",
+      "candidate_source_revision": "292f46fcc326010bfea3309026653103ff49007d",
+      "previous_baseline_sha256": "382eb88995080a03471a90768246286b898953e0ecd3c2740cd749a739cabb62",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+      "render_evidence": "indexing/maintenance/release-main-20261217/render-preservation.json",
+      "article_count": 9,
+      "retained_review_receipts": 0,
       "semantic_fingerprints_equal": true,
       "render_normalisations": []
     }
