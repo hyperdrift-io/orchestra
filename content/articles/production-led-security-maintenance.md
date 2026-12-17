@@ -50,7 +50,7 @@ What is usually missing is the agreement between them: who maintains the live se
 
 ## Where we stand
 
-We checked our platform against these rules. Its maintenance configuration schedules a watchdog on the server every five minutes and a health check every day at 07:15 UTC. The health check audits each live Node app’s deployed lockfile with `npm audit --omit=dev`. An uptime check outside the server runs every five minutes from a workstation, so it pauses when that machine sleeps. Every release passes readiness checks before it counts as live. Applying a dependency patch remains an authorised decision. The complete repair, carry-back and regression-gate sequence above is a proposed operating model, part of our work on [running a live app with its founder](/articles/app-operations-after-launch).
+We checked our platform against these rules. Its maintenance configuration runs a daily dependency audit (`npm audit --omit=dev`) of each live Node app’s deployed lockfile, at 07:15 UTC. The same run checks the Python engine’s installed packages against PyPI’s advisory data, and a production dependency audit runs every hour. Uptime checks also run from outside the server. On the server, a watchdog runs every five minutes and a health check daily, and every release passes readiness checks before it counts as live. Applying a dependency patch remains an authorised decision. The complete repair, carry-back and regression-gate sequence above is a proposed operating model, part of our work on [running a live app with its founder](/articles/app-operations-after-launch).
 
 ## Start with one service
 

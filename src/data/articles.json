@@ -1068,7 +1068,7 @@
       "height": 160,
       "caption": "Editorial mesh illustration · Explore the workflow in the article."
     },
-    "reviewedAt": "2026-11-18",
+    "reviewedAt": "2026-12-17",
     "publishedAt": "2026-11-18",
     "headerImage": {
       "src": "/articles/mesh/dspy-reasoning-continuity.svg",
@@ -1166,7 +1166,7 @@
           "url": "https://github.com/open-telemetry/semantic-conventions-genai/pull/556#discussion_r4363137924"
         }
       ],
-      "reviewed": "30 October 2026",
+      "reviewed": "17 December 2026",
       "evidenceLabel": "Illustrative trace · rules quoted from the merged section",
       "download": "/articles/opentelemetry/conversation-trace.png"
     },
@@ -1233,7 +1233,7 @@
             "url": "https://github.com/open-telemetry/semantic-conventions-genai/blob/6f98aef121ae3d5f224c5084d9fb4433bc6f7f67/.github/POLICIES.md"
           }
         ],
-        "reviewed": "30 October 2026",
+        "reviewed": "17 December 2026",
         "evidenceLabel": "Dates and events from the public pull request",
         "download": "/articles/opentelemetry/review-timeline.png"
       }
@@ -1242,7 +1242,7 @@
       "project": "OpenTelemetry",
       "status": "Merged upstream"
     },
-    "reviewedAt": "2026-10-30",
+    "reviewedAt": "2026-12-17",
     "publishedAt": "2026-10-31T14:00:00Z",
     "headerImage": {
       "src": "/articles/mesh/opentelemetry-genai-conversation-id.svg",
@@ -1416,7 +1416,7 @@
       "status": "#556, Archon #6437 and conformance #518 merged"
     },
     "byline": null,
-    "reviewedAt": "2026-12-14",
+    "reviewedAt": "2026-12-17",
     "publishedAt": "2026-11-27T01:10:00Z",
     "updatedAt": "2026-12-17T00:00:00Z",
     "headerImage": {

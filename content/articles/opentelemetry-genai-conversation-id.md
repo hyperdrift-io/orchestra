@@ -20,7 +20,7 @@ OpenTelemetry's [Python GenAI utility](https://github.com/open-telemetry/opentel
 
 ## Who reads this ID?
 
-OpenTelemetry is the open standard for traces, metrics and logs. It graduated in the CNCF in May 2026, when the CNCF ranked its project velocity second only to Kubernetes. Its semantic conventions are the shared names: when every library records the model in `gen_ai.request.model`, any backend can read telemetry from any of them without a custom mapping.
+OpenTelemetry is the open standard for traces, metrics and logs. It graduated in the CNCF in May 2026, when the CNCF ranked its project velocity second only to Kubernetes. Its semantic conventions are the shared names: every library that follows them records the requested model in `gen_ai.request.model`, so their telemetry uses the same field.
 
 The GenAI conventions moved into [their own repository](https://github.com/open-telemetry/semantic-conventions-genai) in May, and by 30 October 269 pull requests had merged there. Its reference scenarios then checked the conventions against 30 Python libraries, from the OpenAI and Anthropic clients to LangChain, CrewAI, Google ADK and Pydantic AI. On the reading side, Datadog, Honeycomb, Grafana Cloud, Dynatrace, Opik, W&B Weave and Pydantic Logfire document grouping an agent conversation by `gen_ai.conversation.id`.
 

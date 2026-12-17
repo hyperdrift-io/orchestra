@@ -10,8 +10,8 @@ type Attribute = 'agent' | 'conversation';
 const stops: readonly { date: string; who?: string; title: string; text: string; scope: readonly Attribute[]; form: string; approval?: boolean }[] = [
   { date: '1 Oct', title: 'Opened', text: 'An 18-line summary of where two attributes already appear.', scope: ['agent', 'conversation'], form: 'Summary' },
   { date: '12 Oct', who: 'Liudmila Molkova', title: 'Make it normative', text: 'Proposed rules for propagation, and links to the canonical definitions instead of repeating them.', scope: ['agent', 'conversation'], form: 'Summary' },
-  { date: '13 Oct', who: 'Liudmila Molkova', title: 'Revised and approved', text: 'A change like this also needs an approval from a reviewer at a second company.', scope: ['agent', 'conversation'], form: 'Rules', approval: true },
-  { date: '23 Oct', who: 'Trask Stalnaker', title: 'The wrong agent', text: 'An inherited agent name can label a remote agent with its caller’s name. The SIG continues agent naming in #385.', scope: ['agent', 'conversation'], form: 'Rules' },
+  { date: '13 Oct', who: 'Liudmila Molkova', title: 'Revised and approved', text: 'At the time, a change like this also needed an approval from a reviewer at a second company.', scope: ['agent', 'conversation'], form: 'Rules', approval: true },
+  { date: '23 Oct', who: 'Trask Stalnaker', title: 'The wrong agent', text: 'An inherited agent name can label a remote agent with its caller’s name. The SIG continued agent naming in #385, still a draft on 17 December.', scope: ['agent', 'conversation'], form: 'Rules' },
   { date: '27 Oct', title: 'Agent name removed', text: 'The list keeps the conversation ID only.', scope: ['conversation'], form: 'Rules' },
   { date: '30 Oct', who: 'Trask Stalnaker · Liudmila Molkova', title: 'Approved and merged', text: 'Two wording suggestions applied, approvals from both reviewers, merged at 22:56 UTC.', scope: ['conversation'], form: 'Four rules', approval: true },
 ];

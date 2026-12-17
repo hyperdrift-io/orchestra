@@ -64,7 +64,7 @@ const views: Record<View, { label: string; count: string; lit: readonly RuleId[]
   names: {
     label: 'If agent names were inherited', count: '1 wrong agent', lit: ['listed'],
     title: 'Ask for the Refunds agent and the trace returns nothing.',
-    text: 'The client span invokes the remote Refunds agent, but an inherited name says Support, its caller. Review caught this, so the merged list carries the conversation ID only and agent naming continues in draft #385.',
+    text: 'The client span invokes the remote Refunds agent, but an inherited name says Support, its caller. Review caught this, so #556 merged with the conversation ID only. On 9 December, #764 added the agent name back with a guard against this case.',
   },
 };
 
