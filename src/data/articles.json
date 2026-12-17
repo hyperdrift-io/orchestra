@@ -1125,7 +1125,7 @@
     "situation": "workflow",
     "readNext": "agent-driven-ui-intelligence-and-action",
     "steps": [
-      "Pass the ID in-process",
+      "Can pass the ID in-process",
       "Prefer the library's ID",
       "Avoid unlisted attributes",
       "Skip unreferenced signals"

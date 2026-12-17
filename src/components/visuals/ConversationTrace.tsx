@@ -42,7 +42,7 @@ const spans: readonly Span[] = [
 ];
 
 const rules = [
-  { id: 'pass', text: 'Pass it to nested calls in the same process' },
+  { id: 'pass', text: 'Can pass it to nested calls in the same process' },
   { id: 'prefer', text: 'Prefer the library’s own value' },
   { id: 'listed', text: 'Avoid sharing what isn’t listed' },
   { id: 'defined', text: 'Keep it off signals that don’t reference it' },

@@ -16,7 +16,7 @@ The merged section in the [GenAI overview](https://github.com/open-telemetry/sem
 
 That last rule is there to keep the ID off metrics. A label per conversation would start a new series for every conversation.
 
-OpenTelemetry's [Python GenAI utility](https://github.com/open-telemetry/opentelemetry-python-genai/pull/726) has passed the ID this way since September: an operation without its own conversation ID takes the one from the enclosing context. The merged section makes that the convention for every instrumentation, in any language.
+OpenTelemetry's [Python GenAI utility](https://github.com/open-telemetry/opentelemetry-python-genai/pull/726) has passed the ID this way since September: an operation without its own conversation ID takes the one from the enclosing context. The merged section lets every instrumentation do the same, in any language.
 
 ## Who reads this ID?
 
