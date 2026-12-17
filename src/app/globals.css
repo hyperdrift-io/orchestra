@@ -407,37 +407,7 @@ body > header em, [data-site-footer] em { font-style: normal; }
 main > section { position: relative; padding: 0; border: 0; }
 main > section > figure { margin: 0; }
 main > section picture img { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; }
-:is(#proof, section#contact) > figure { aspect-ratio: 16 / 9; }
-
-/* — The proof: the footprints are the work (screencraft/proof) */
-#proof { background: var(--ink); counter-reset: work; }
-#proof > h2 { margin-inline: var(--edge); padding-block-start: var(--sp-xl); max-inline-size: 24ch; font-size: var(--fs-h2); }
-#proof > p { margin: 1.5rem var(--edge) 0; max-inline-size: 62ch; color: var(--cream-2); line-height: 1.7; }
-#proof > ol {
-  list-style: none;
-  margin: 0;
-  padding: var(--sp-l) var(--edge) var(--sp-xl);
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
-  gap: var(--sp-m);
-}
-#proof li { counter-increment: work; padding: var(--sp-s) var(--sp-m) var(--sp-m); background: var(--ink-elev); border-block-start: 2px solid var(--gold); }
-#proof h3::before { content: counter(work); margin-inline-end: 0.5rem; font: 600 0.62em var(--font-body); color: var(--gold); vertical-align: 0.2em; }
-#proof li p { margin-block-start: var(--sp-2xs); font-size: var(--fs-meta); }
-#proof li p:last-child { display: flex; flex-wrap: wrap; gap: var(--sp-2xs) var(--sp-s); margin-block-start: var(--sp-xs); }
-#proof li a { color: var(--gold-light); border-block-end-color: var(--gold-line); }
-#proof li details { margin-block: 1rem; }
-#proof li summary { color: var(--gold-light); font-size: .9rem; }
-#proof li iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; margin-top: 1rem; }
-
-/* Credit and stage lines inside the new cards: readable sans, sentence case */
-#proof li > p:nth-of-type(2), #proof li > p:nth-of-type(3) {
-  font-family: var(--font-body);
-  font-size: var(--fs-meta);
-  letter-spacing: 0.01em;
-  text-transform: none;
-  color: var(--cream-3);
-}
+section#contact > figure { aspect-ratio: 16 / 9; }
 
 /* — The enquiry: you say where, we go (screencraft/enquiry) */
 section#contact { background: var(--ink); }
@@ -477,8 +447,6 @@ main > footer > p { margin-block-start: var(--sp-l); }
 @media (max-width: 760px) {
   body > header nav a:nth-child(-n + 2) { display: none; }
 
-  #proof > h2 { position: static; max-inline-size: none; padding-block-start: var(--sp-m); }
-
   section#contact > h2 { position: static; max-inline-size: none; padding-block-start: var(--sp-m); font-size: clamp(2.1rem, 1.4rem + 3vw, 2.7rem); }
   section#contact > div { grid-template-columns: 1fr; gap: var(--sp-l); }
 }
@@ -486,8 +454,3 @@ main > footer > p { margin-block-start: var(--sp-l); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition-duration: 0.001ms !important; }
 }
-
-/* Work is entered by customer need; the underlying demonstrations remain inspectable. */
-#proof > nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin: 1.5rem var(--edge); }
-#proof > nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--gold-light); }
-#proof [data-mcp-offer] summary { min-height: 44px; padding-block: .65rem; color: var(--gold-light); }

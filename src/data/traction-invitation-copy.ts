@@ -3,6 +3,8 @@
  * Traction's own French: no tu or vous, no order to the reader. Its terms follow Traction's sign-up ("premier avis",
  * "clé d’accès", "tableau"), so the page and the board it opens read as one.
  */
+import { de } from '@/lib/french';
+
 export type InvitationLanguage = 'en' | 'fr';
 
 const en = {
@@ -45,21 +47,21 @@ const fr: typeof en = {
   title: (firstName, product, audience) => audience
     ? `${firstName}, et si ${product} touchait ${audience}\u00a0?`
     : `${firstName}, et si ${product} trouvait ses prochains utilisateurs\u00a0?`,
-  leadLive: (product) => `Le premier avis lit le site de ${product} comme un nouveau client le découvre\u00a0: ce qui fonctionne, ce qui peut faire hésiter et la première piste à essayer.`,
-  leadRead: (product, on) => `Nous avons lu le site de ${product} le ${on}. Voici ce qui fonctionne, ce qui peut freiner un client et la piste à essayer ensuite.`,
-  leadNone: (product) => `Traction lit le site de ${product}, puis peut chercher des clients potentiels et préparer un premier e-mail à relire.`,
-  open: (product) => `Ouvrir le tableau de ${product} →`,
-  doorWithApp: (product) => `Le tableau de ${product} s’ouvre avec une clé d’accès. Essai de sept jours, sans paiement.`,
+  leadLive: (product) => `Le premier avis lit le site ${de(product)} comme un nouveau client le découvre\u00a0: ce qui fonctionne, ce qui peut faire hésiter et la première piste à essayer.`,
+  leadRead: (product, on) => `Nous avons lu le site ${de(product)} le ${on}. Voici ce qui fonctionne, ce qui peut freiner un client et la piste à essayer ensuite.`,
+  leadNone: (product) => `Traction lit le site ${de(product)}, puis peut chercher des clients potentiels et préparer un premier e-mail à relire.`,
+  open: (product) => `Ouvrir le tableau ${de(product)} →`,
+  doorWithApp: (product) => `Le tableau ${de(product)} s’ouvre avec une clé d’accès. Essai de sept jours, sans paiement.`,
   doorWithoutApp: 'Le tableau s’ouvre en version d’essai. Nom, site et e-mail, puis une clé d’accès. Essai de sept jours, sans paiement.',
   doorReady: 'Le tableau s’ouvre avec ce premier avis. Essai de sept jours, sans paiement.',
   readLabel: (product) => `Premier avis sur ${product}`,
   readOn: 'Lu sur',
   findingLabel: { 'Strength': 'Point fort', 'In the way': 'Frein', 'Next customer move': 'Prochaine action commerciale' },
   nextTitle: 'La suite',
-  nextBoardWithApp: (product) => `Le tableau de ${product} s’ouvre sur ce premier avis. Une clé d’accès suffit.`,
-  nextBoardWithoutApp: (product) => `Le tableau commence par un premier avis sur le site de ${product}, établi à l’ouverture.`,
+  nextBoardWithApp: (product) => `Le tableau ${de(product)} s’ouvre sur ce premier avis. Une clé d’accès suffit.`,
+  nextBoardWithoutApp: (product) => `Le tableau commence par un premier avis sur le site ${de(product)}, établi à l’ouverture.`,
   nextSearch: 'Ensuite, une recherche de clients\u00a0: Traction propose des prospects, chacun avec la raison de le contacter et un brouillon d’e-mail. Chaque prise de contact se décide à la main.',
-  signed: (product) => `Cette invitation a été préparée dans Traction, comme le tableau préparera celles de ${product}.`,
+  signed: (product) => `Cette invitation a été préparée dans Traction, comme le tableau préparera celles ${de(product)}.`,
   reply: 'Pour en parler directement, il suffit de répondre à l’e-mail de Yann.',
   continueLink: 'Traction après l’essai →',
   failedTitle: (host) => `Le premier avis sur ${host} n’a pas pu aboutir.`,

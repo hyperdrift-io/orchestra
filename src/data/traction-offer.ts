@@ -40,17 +40,6 @@ export const waysOn: WayOn[] = [
   { slug: 'partnership', name: 'Work with us', text: 'We can do the customer research and outreach with you. We’ll start with the people you want to reach and agree who does what.', link: { href: partnershipHref, label: 'Explore the partnership →' } },
 ];
 
-/** The board film: the product doing the work, on Traction's own launch records. */
-export const boardFilm = {
-  src: '/recordings/traction-board.mp4',
-  poster: '/recordings/traction-board-poster.jpg',
-  captions: '/recordings/traction-board.vtt',
-  label: 'Traction’s board, 47 seconds, narrated, captions on screen: evidence, the next move, a kept promise, the count',
-  caption: 'The board at work · 47 s · Traction’s own launch board, real records. Voice and score made with ElevenLabs.',
-  text: 'Your app is live. Your customers are real. Here’s how it grows from here. One board holds your evidence, names the one thing in the way, and proposes your next customer move. You decide. It becomes a promise, with an owner and a time. Kept promises carry their result. A missed promise stays in view until it’s recovered. Nothing waits on memory. Gates open on evidence. Never on a date. That’s what moves the count: one kept move at a time. An AI operator prepares every move. You sign it. We run our own launch on this board. From zero. In public. Yours starts with a first read. Ask for one.',
-};
-
-
 /** What Orchestra offers, Traction first. One list for the home. */
 /** A link with `introduce` opens the shared enquiry dialog as the Traction door, asking for the app. */
 export interface Service { slug: string; eyebrow: string; name: string; text: string; links: { href: string; label: string; primary?: boolean; situation?: string; introduce?: boolean }[] }

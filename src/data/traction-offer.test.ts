@@ -22,7 +22,7 @@ describe('how Traction continues', () => {
   });
 
   it('never says free: the trial implies it (founder, 11 November 2026)', async () => {
-    const pages = ['./traction-features.ts', './traction-offer.ts', './situations.ts', '../components/Traction.tsx', '../components/TractionPartnership.tsx', '../components/TractionInvitation.tsx', './traction-invitation-copy.ts', '../components/TractionDoor.tsx', '../components/Proof.tsx', '../app/(site)/traction/page.tsx', '../app/llms.txt/route.ts'];
+    const pages = ['./traction-features.ts', './traction-offer.ts', './situations.ts', '../components/Traction.tsx', '../components/TractionPartnership.tsx', '../components/TractionInvitation.tsx', './traction-invitation-copy.ts', '../components/TractionDoor.tsx', '../app/(site)/traction/page.tsx', '../app/llms.txt/route.ts'];
     for (const path of pages) {
       const strings = [...(await source(path)).matchAll(/'([^'\n]*)'|>([^<{}\n]+)</g)].map((match) => match[1] ?? match[2] ?? '').join('\n');
       expect(strings, path).not.toMatch(/\bfree\b/i);

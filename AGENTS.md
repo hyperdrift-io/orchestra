@@ -26,7 +26,7 @@ Controls that sit together read as one: a field and its button share height and 
 
 - NextRole is owned-product proof with fictional-data live checks, not a client success or proven adoption. Client engagements are Everything and VodafoneThree (through Tecknuovo).
 - Together and Revela are partner ventures, not client endorsements.
-- Contest entries are participation, never a commission, endorsement or award. Each contest case fills `challenge` in `src/data/case-studies.ts` (organiser, exact event, official URL, evidenced stage) from the HD workspace's `.growth/contests/ledger.jsonl` and the event page. A private repository is never a public demo.
+- Contest entries are participation, never a commission, endorsement or award. A contest case names the organiser, the exact event, its official URL and the evidenced stage, from the HD workspace's `.growth/contests/ledger.jsonl` and the event page. A private repository is never a public demo.
 - Illustrations, including the graph's growth iterations and the `/os` scenes, aren't forecasts or client results. Label invented examples.
 - No prices or terms on any page.
 
