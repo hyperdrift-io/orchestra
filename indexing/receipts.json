@@ -336,11 +336,11 @@
       "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
       "slug": "pinecone-weaviate-chroma-agent-retrieval",
       "content_sha256": "c2511d26220573013f0b8615326711123f8712c33425f4989e524ff009c4aa04",
-      "template_sha256": "59efdacd2574bf1aaa7d63b5197d81b5b98bb90726f7aee18b33f536964a0a2f",
-      "manifest_sha256": "5568aacfe80e14fe02a1dc4238e9f91e36ee0158aefb1374bb5d0576affe7b86",
+      "template_sha256": "a09b5315344f3e4fa9840f4d5b6feeb1ddf04773b0242fa36805a798a3d4a895",
+      "manifest_sha256": "4bb0d37ad03e3500c670b0febd1803b57a81626de2b28becd554465d66bf9e09",
       "case_sha256": "fb7d5c768d215eff782f17d02431b32f65e4de61df981b41d6565397af540f70",
-      "source_revision": "b7a14c9aef4d9b1ac9433089acf94674c0b77790",
-      "checked_at": "2026-12-17T05:47:41.990582+00:00",
+      "source_revision": "a3e144a5cb20ad47f625fc6ff6aa117843a2bdef",
+      "checked_at": "2026-12-17T08:21:09+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -463,6 +463,14 @@
         "released_at": "2026-12-17T06:00:54Z",
         "checked_at": "2026-12-17T06:14:32.424335+00:00",
         "report_sha256": "ee3ab55467aa11122fb90b578ef7d2fd263646035e0d10e7fc7768272c5ec477"
+      },
+      "template_review": {
+        "previous_receipt_sha256": "ed5f548a03464ca600454d8d332db4ca7099e4feec59ff8dad9f9aa03dc84bd6",
+        "previous_source_revision": "b7a14c9aef4d9b1ac9433089acf94674c0b77790",
+        "previous_manifest_sha256": "5568aacfe80e14fe02a1dc4238e9f91e36ee0158aefb1374bb5d0576affe7b86",
+        "previous_template_sha256": "59efdacd2574bf1aaa7d63b5197d81b5b98bb90726f7aee18b33f536964a0a2f",
+        "evidence": "indexing/maintenance/release-main-20261217/render-amendment-a3e144a.json",
+        "scope": "The founder article's first-read ending changes only shared template files for this article: its source, render, links, meta, structured data and share-image bytes equal live, the reviewed and released render. Review 8a8b4f71 covers the unchanged article."
       }
     }
   ]

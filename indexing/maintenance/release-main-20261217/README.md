@@ -94,6 +94,14 @@ This is readiness for the exact candidate. It grants no release, and says nothin
 
 **For the writer.** `updatedAt` says 16 December, but the article's text last changed on 17 December (`e6c1ec0`, `b7a14c9`). The next revision should date itself from its own change.
 
+## Baseline amendment for the founder article's first read
+
+Two commits on main reopened every article: `60ca474` edited a comment in `src/data/site-door.ts`, and `a3e144a` ends "Give motivated founders a fair chance" on the first read. The template moves from `59efdacd` to `a09b5315` through five shared files: the article page, `articles.css`, `ArticleFirstRead.tsx`, `site-door.ts` and `article-catalogue.ts`.
+
+**Render against live** ([evidence](render-amendment-a3e144a.json)). A loopback production build of `a3e144a` was read beside live `orchestra-8e49aa6cd9d1-20261217T0552` for all 21 dated articles. Beyond the fingerprint surface, the comparison covered every meta tag, every link on the page, hreflang and the whole visible text. Twenty articles render exactly as live, with source equal to `8e49aa6` and the same share-image bytes. The founder article differs only in its ending: "See your app as a new customer does", the line under it and the address field, which submits to `traction.hyperdrift.io/start`, replace "Discuss your app", its line, the `#enquire` link and the enquiry dialog. Its body, H1, title, meta, structured data, canonical, other links and share image match live.
+
+**Amendment.** Yann approved that ending on 17 December after Sally's preview in the real page. The lead ruled the same day that it takes the baseline amendment on that approval, as the series hub did, without a paid review. Two maintenance entries record this: `release-main-20261217-first-read-template` covers the 19 baseline articles and the vector article's receipt, which is rebound to the new template under `template_review` as in `traction-semver-20261216`. `release-main-20261217-founder-first-read` covers the founder article's new catalogue entry. The baseline moves from `6d2cb27f…` to `69d6be5f4b57c28029ee2b16f1ce9ac8440640ab9bb6dd3032e5f0377be846ef`. With that constant, the validator's SHA-256 becomes `e55a2cb10c905465495bc34995965db2d9c12af7e749e93511fafed9c27d9d4a`, which infra must pin before activation. Until both move, the gate refuses the build on the baseline digest alone.
+
 ## For the engine owner
 
 Two things from the `hd-indexer` workflow, `.archon/workflows/hd-indexer.yaml`. The workflow itself hasn't changed.
