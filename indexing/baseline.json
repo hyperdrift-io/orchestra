@@ -136,7 +136,7 @@
     {
       "url": "https://hyperdrift.io/articles/is-ui-holding-us-back",
       "content_sha256": "62f74985bb80909aa492b80d4e15c7352c4659efbfa5b3afc91047267bccdd1f",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
       "observed_at": "2026-12-03T00:26:42.297591+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -159,7 +159,7 @@
     {
       "url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish",
       "content_sha256": "141b52755003789a3ae6b91930cdfa222612de29c1841135ab089c6903d1ee62",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
       "observed_at": "2026-12-03T00:26:42.826566+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -184,7 +184,7 @@
     {
       "url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page",
       "content_sha256": "5c7ab3a5238987d8602bd8481adb1cb6e620826c0c5393ba44c76947a10a18b6",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
       "observed_at": "2026-12-03T00:26:43.419356+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -207,7 +207,7 @@
     {
       "url": "https://hyperdrift.io/articles/hands-free-app-control",
       "content_sha256": "08f95a9b0f10b9986d05e5b396c782239ae1df110e5ede7e08366db69971ec7f",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
       "observed_at": "2026-12-03T00:26:44.230356+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -230,7 +230,7 @@
     {
       "url": "https://hyperdrift.io/articles/voice-through-mcp",
       "content_sha256": "a063525a3c6c01f298e80cb9af8bb86b68b793bc0e20cb1755a21fdad94e95db",
-      "template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
       "observed_at": "2026-12-03T00:26:44.784635+00:00",
       "source_revision": "e4b264b25137c2758184ce8dc2fd2ec31e8350a1",
       "evidence": "Already serving from verified installed release orchestra-e4b264b25137-20261203T0001: HTTP 200, canonical URL matches. Article metadata, body and local asset fingerprint unchanged. Shared template fingerprint includes only the recorded guard instrumentation. Evidence: https://github.com/hyperdrift-io/hyperdrift/blob/main/docs/fleet/evidence/indexing-2026-12-03/README.md; retained live report SHA-256 70ae6fd95030264d8b74ad0767fbb4339fefd30cb4735fda6261dcc3e7c2e54e. Preservation only; full indexing review remains separate.",
@@ -1127,6 +1127,38 @@
       "retained_review_receipts": 0,
       "semantic_fingerprints_equal": true,
       "render_normalisations": []
+    },
+    {
+      "id": "release-main-20261217-series-hub",
+      "observed_at": "2026-12-17T03:21:51.484365+00:00",
+      "purpose": "Keep five unchanged public articles in the UI and accessibility series through the release of current main; their article text, headings, links, meta and share images match live, and only the breadcrumb gains the series hub.",
+      "authority": "Yann approved the accessibility hub on preview, 17 December 2026 (docs/RELEASES.md, release preview item 6: main f53411d, 6c2d369, 17752c1). The lead ruled the same day that these five take the baseline amendment and that their content findings are follow-up work on the live articles.",
+      "installed_source_revision": "22a05c2036f6f5687ac55afe153ee3948fec76ab",
+      "candidate_source_revision": "292f46fcc326010bfea3309026653103ff49007d",
+      "previous_baseline_sha256": "d8496fa509348451b332658049dca0bbd628a1ac56b4835d7777e3c7a5edecfb",
+      "previous_template_sha256": "0440b734dab4fc7835f0b5b57b1e04d6d6acb1540a50cc70ecc0cebe52de5a1e",
+      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+      "render_evidence": "indexing/maintenance/release-main-20261217/render-amendment.json",
+      "report": "indexing/maintenance/release-main-20261217/README.md",
+      "article_count": 5,
+      "retained_review_receipts": 0,
+      "semantic_fingerprints_equal": false,
+      "semantic_fingerprints_equal_after_normalisation": true,
+      "render_normalisations": [
+        {
+          "field": "JSON-LD BreadcrumbList (each of the five articles)",
+          "live": [
+            "Articles",
+            "<article>"
+          ],
+          "candidate": [
+            "Articles",
+            "The future of UI and accessibility (https://hyperdrift.io/articles/ui-accessibility)",
+            "<article>"
+          ],
+          "reason": "The candidate adds the approved series hub as the middle breadcrumb, so the article moves from position 2 to 3. It is the only difference in each article's semantic surface; article text, headings, title, canonical, language, links, images, meta and every other JSON-LD document are identical, and the share-image bytes match."
+        }
+      ]
     }
   ]
 }

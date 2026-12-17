@@ -1,0 +1,174 @@
+{
+  "live_release": "orchestra-22a05c2036f6-20261216T0112",
+  "live_base": "22a05c2036f6f5687ac55afe153ee3948fec76ab",
+  "candidate": "292f46fcc326010bfea3309026653103ff49007d",
+  "indexing_record_revision": "5f2a9c2aed34ec9244279db28f9ae64b73c79fc2",
+  "observed": "2026-12-17T03:21:51.484365+00:00",
+  "method": "Fresh loopback production build of 5f2a9c2 (next build, ARTICLE_PREVIEW=false; article and renderer source identical to 292f46f), served with next start on 127.0.0.1. Each article read live with growth.indexer fetch_public and on loopback with preview_fetcher, then every field of the public_fingerprint surface compared. Both fingerprints equal the 17 December render-preservation.json values, so live and the candidate render are unchanged since that comparison.",
+  "articles": [
+    {
+      "url": "https://hyperdrift.io/articles/hands-free-app-control",
+      "live_fingerprint": "290597195308488831a8c7da861f698fabce9b69d3fa69e8d831b31c6ce96604",
+      "candidate_fingerprint": "58dcd3dfbdedbff8987ba817743b38311971b8f39eb40ebc20c6e53b102cabc1",
+      "matches_17_december_comparison": true,
+      "article_text_equal": true,
+      "share_image_bytes_equal": true,
+      "changed_fields": {
+        "jsonld": [
+          "@@ -73,5 +73,11 @@",
+          "       \"@type\": \"ListItem\",",
+          "+      \"item\": \"https://hyperdrift.io/articles/ui-accessibility\",",
+          "+      \"name\": \"The future of UI and accessibility\",",
+          "+      \"position\": 2",
+          "+     },",
+          "+     {",
+          "+      \"@type\": \"ListItem\",",
+          "       \"item\": \"https://hyperdrift.io/articles/hands-free-app-control\",",
+          "       \"name\": \"A spoken promise is not a completed action\",",
+          "-      \"position\": 2",
+          "+      \"position\": 3",
+          "      }"
+        ]
+      },
+      "decision": "amended"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/is-ui-holding-us-back",
+      "live_fingerprint": "d9481723368faa61efd2dc3fd015dec33e64de09f668b11b577f853eaba56ec7",
+      "candidate_fingerprint": "692a6aaefc0ad285d229377b72a8e3c9a0c41e6c32c529734a88abb4c7ca3389",
+      "matches_17_december_comparison": true,
+      "article_text_equal": true,
+      "share_image_bytes_equal": true,
+      "changed_fields": {
+        "jsonld": [
+          "@@ -73,5 +73,11 @@",
+          "       \"@type\": \"ListItem\",",
+          "+      \"item\": \"https://hyperdrift.io/articles/ui-accessibility\",",
+          "+      \"name\": \"The future of UI and accessibility\",",
+          "+      \"position\": 2",
+          "+     },",
+          "+     {",
+          "+      \"@type\": \"ListItem\",",
+          "       \"item\": \"https://hyperdrift.io/articles/is-ui-holding-us-back\",",
+          "       \"name\": \"Is UI holding us back?\",",
+          "-      \"position\": 2",
+          "+      \"position\": 3",
+          "      }"
+        ]
+      },
+      "decision": "amended"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/voice-through-mcp",
+      "live_fingerprint": "29bdc782090cca4534740b02b913e07c90850e32b6e56aee0bea2465a6019d7e",
+      "candidate_fingerprint": "a8fdf7271c7a8686aecbc553ec48f798ecadeeb8be9eb3a148cfedfe6b22a818",
+      "matches_17_december_comparison": true,
+      "article_text_equal": true,
+      "share_image_bytes_equal": true,
+      "changed_fields": {
+        "jsonld": [
+          "@@ -73,5 +73,11 @@",
+          "       \"@type\": \"ListItem\",",
+          "+      \"item\": \"https://hyperdrift.io/articles/ui-accessibility\",",
+          "+      \"name\": \"The future of UI and accessibility\",",
+          "+      \"position\": 2",
+          "+     },",
+          "+     {",
+          "+      \"@type\": \"ListItem\",",
+          "       \"item\": \"https://hyperdrift.io/articles/voice-through-mcp\",",
+          "       \"name\": \"Say the job once. Keep control of the result.\",",
+          "-      \"position\": 2",
+          "+      \"position\": 3",
+          "      }"
+        ]
+      },
+      "decision": "amended"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page",
+      "live_fingerprint": "db597302d56c1ca2668e6556e0cd7b0d800c1a7d3e7cf72bcdaee444798ed80c",
+      "candidate_fingerprint": "982743763a79b43beba70808c953e426076ab305a40913022f4b392ea77f5104",
+      "matches_17_december_comparison": true,
+      "article_text_equal": true,
+      "share_image_bytes_equal": true,
+      "changed_fields": {
+        "jsonld": [
+          "@@ -73,5 +73,11 @@",
+          "       \"@type\": \"ListItem\",",
+          "+      \"item\": \"https://hyperdrift.io/articles/ui-accessibility\",",
+          "+      \"name\": \"The future of UI and accessibility\",",
+          "+      \"position\": 2",
+          "+     },",
+          "+     {",
+          "+      \"@type\": \"ListItem\",",
+          "       \"item\": \"https://hyperdrift.io/articles/webmcp-actions-on-the-page\",",
+          "       \"name\": \"Stop making agents hunt for buttons\",",
+          "-      \"position\": 2",
+          "+      \"position\": 3",
+          "      }"
+        ]
+      },
+      "decision": "amended"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish",
+      "live_fingerprint": "b272e85a407b17b871c59fe703d84628dee8ab187790d5b1f21e622d8b835828",
+      "candidate_fingerprint": "0eb4f8942d96f74b2b3f99d548aa6c802f0f1fe812c82736c30ad7dab30c2e22",
+      "matches_17_december_comparison": true,
+      "article_text_equal": true,
+      "share_image_bytes_equal": true,
+      "changed_fields": {
+        "jsonld": [
+          "@@ -73,5 +73,11 @@",
+          "       \"@type\": \"ListItem\",",
+          "+      \"item\": \"https://hyperdrift.io/articles/ui-accessibility\",",
+          "+      \"name\": \"The future of UI and accessibility\",",
+          "+      \"position\": 2",
+          "+     },",
+          "+     {",
+          "+      \"@type\": \"ListItem\",",
+          "       \"item\": \"https://hyperdrift.io/articles/web-accessibility-can-people-finish\",",
+          "       \"name\": \"Web accessibility: can people finish the job?\",",
+          "-      \"position\": 2",
+          "+      \"position\": 3",
+          "      }"
+        ]
+      },
+      "decision": "amended"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
+      "live_fingerprint": "6dcbe3acfb05304d378e004f4bdefee0b37e2118df02f715140d277d192a6a96",
+      "candidate_fingerprint": "e83c80701c6b46ac46810ea1011144ec7ec42a6bbaf3d508b6c831015e7c262e",
+      "matches_17_december_comparison": true,
+      "article_text_equal": true,
+      "share_image_bytes_equal": true,
+      "changed_fields": {
+        "article_links": [
+          "@@ -19,2 +19,3 @@",
+          "  \"/articles/opentelemetry-genai-conversation-id\",",
+          "+ \"https://github.com/open-telemetry/semantic-conventions-genai/releases/tag/v0.1.0\",",
+          "  \"#p-1t5iprd\","
+        ],
+        "meta": [
+          "@@ -1,5 +1,2 @@",
+          " {",
+          "- \"article:author\": [",
+          "-  \"Yann VR\"",
+          "- ],",
+          "  \"article:modified_time\": ["
+        ],
+        "jsonld": [
+          "@@ -40,4 +40,4 @@",
+          "     \"author\": {",
+          "-     \"@type\": \"Person\",",
+          "-     \"name\": \"Yann VR\",",
+          "+     \"@type\": \"Organization\",",
+          "+     \"name\": \"Hyperdrift\",",
+          "      \"url\": \"https://hyperdrift.io\""
+        ]
+      },
+      "decision": "not amended: a citation became a link, so it went to a full review"
+    }
+  ]
+}

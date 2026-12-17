@@ -2,26 +2,60 @@
 
 Live is `orchestra-22a05c2036f6-20261216T0112`, read from the host. The candidate is main `292f46f`. Fifty-eight shared rendering files changed, so every article's template fingerprint moved.
 
-[Render comparison](render-preservation.json): live against a loopback production build of the candidate (`next build`, no preview flag), using the unchanged `growth.indexer` fetch and `public_fingerprint`. Nine articles have unchanged source, identical semantic fingerprints and identical share-image bytes. The baseline keeps them; nothing else was grandfathered.
+[Render comparison](render-preservation.json): live against a loopback production build of the candidate (`next build`, no preview flag), using the unchanged `growth.indexer` fetch and `public_fingerprint`. Nine articles have unchanged source, identical semantic fingerprints and identical share-image bytes. The baseline keeps them.
 
 Twelve articles changed, in source or in render, and went to a full `hd growth indexing-review`:
 
 - Source changed: the vector database, DSPy, OpenTelemetry, app operations and security maintenance articles.
 - Render changed with the same text: the six UI and accessibility series articles gained the series hub as their middle breadcrumb, and the agent orchestration article, unsigned since 27 November, now names Hyperdrift rather than Yann VR as its structured author.
 
-One review is ready and recorded: `future-ui-keep-your-place` (Archon `cb9ac46e`). Eight came back blocked on findings that need the writer and Yann:
-
-| Article | Blocked checks | Archon run |
-|---|---|---|
-| app-operations-after-launch | sources | `5aba55c4` |
-| dspy-reasoning-continuity | sources | `d378f758` |
-| hands-free-app-control | semantic, sources | `eaa6410d` |
-| is-ui-holding-us-back | visual, sources | `d63d551b` |
-| opentelemetry-genai-conversation-id | semantic, sources, discovery | `157f1f35` |
-| voice-through-mcp | visual, sources, discovery | `307f737e` |
-| webmcp-actions-on-the-page | semantic, sources | `18ea1f5b` |
-| web-accessibility-can-people-finish | sources | `a5a4f5f1` |
-
-Three reviews couldn't finish: the vector database, agent orchestration and security maintenance articles each exceeded the workflow's cost cap, $1 on discovery and then $2 on sources. Their 14 and 16 December receipts no longer bound the candidate, and the vector receipt still cited Chroma's 22 December read cutoff, which the article now dates by month, so this commit removes both from `receipts.json`. Git history and the live release keep them.
-
 This preserves earlier publication. It establishes neither editorial quality nor indexing.
+
+## Where each changed article stands
+
+| Article | Status | Evidence |
+|---|---|---|
+| future-ui-keep-your-place | Ready | Archon `cb9ac46e`, in `receipts.json` |
+| hands-free-app-control | Baseline amended | Series hub only; open findings below |
+| is-ui-holding-us-back | Baseline amended | Series hub only; open findings below |
+| voice-through-mcp | Baseline amended | Series hub only; open findings below |
+| webmcp-actions-on-the-page | Baseline amended | Series hub only; open findings below |
+| web-accessibility-can-people-finish | Baseline amended | Series hub only; open findings below |
+| open-agent-orchestration-upstream | Blocked: semantic, sources | Archon `830d9386` |
+| pinecone-weaviate-chroma-agent-retrieval | Blocked: semantic, sources, discovery | Archon `b3d83e2a` |
+| production-led-security-maintenance | Blocked: sources | Archon `effb8811` |
+| app-operations-after-launch | With the writer | Archon `5aba55c4`; review again after Yann's wording review |
+| dspy-reasoning-continuity | With the writer | Archon `d378f758`; same |
+| opentelemetry-genai-conversation-id | With the writer | Archon `157f1f35`; same |
+
+## Baseline amendment for the series hub
+
+A fresh loopback production build of `5f2a9c2`, whose article and renderer source equal `292f46f`, was compared with live field by field ([render amendment](render-amendment.json)). Both fingerprints for every article equal the earlier comparison's. For the five series articles the only semantic difference is the JSON-LD breadcrumb: the hub, "The future of UI and accessibility", sits at position 2 and the article moves to 3. Article text, headings, links, meta, canonical and share-image bytes match live.
+
+Yann approved the hub on preview on 17 December (`docs/RELEASES.md`, release preview item 6). The lead ruled the same day that these five take the baseline amendment, following `french-traction-20261209`. Maintenance entry `release-main-20261217-series-hub` records the normalisation and the authority. Previous baseline SHA-256 `d8496fa509348451b332658049dca0bbd628a1ac56b4835d7777e3c7a5edecfb`; amended `9f3130841f2220f959b9a908d4587bbc01f1db5e133baad3f6fdd1a4d6a6a9cd`. The validator's trusted constant moves with it, so infra's pinned validator digest must change to `29176d6cbbaa76ed82e743a3a7c843dac6735314ffc8d2ebdbebcc448ebf7fd4` before activation.
+
+The agent orchestration article was not amended. The lead accepted its structured author moving to Hyperdrift, in line with its unsigned byline, and the matching removal of `article:author`. Its visible text matches live too, but one citation changed: "v0.1.0" now renders as a link with a source note, added in `356893e` beside the OpenTelemetry fixes. That is a change in the article's links, which the baseline precedent never grandfathers, so it went to a full review instead.
+
+## Open findings on the live series articles
+
+These come from the 17 December reviews of the same text that is already live. They're follow-up work for the writer and Yann, and block nothing in this release.
+
+- **hands-free-app-control** (`eaa6410d`): the SEO title says "what Traction and First Officer demonstrate", but the body says Traction's tools aren't in the runtime path. Pin the "answered twice" mechanism to code or attribute it to the implementation notes. Consider one line on confirming before an irreversible action, and WCAG 4.1.3 for spoken status.
+- **is-ui-holding-us-back** (`d63d551b`): the "Shared view" legend colour doesn't match the half-mint CHECK nodes. The NAUR sentence "change input without losing their work" isn't what User Need 5 or REQ 3 says. The Licklider "hours preparing, seconds to interpret" detail and the Bewley 1983 attribution need the exact passage. METR's 19% needs its February 2026 follow-up or should go.
+- **voice-through-mcp** (`307f737e`): the proof figure clips "for the team" off the right edge. The `/articles/tag/mcp` route isn't shown to link back and the tag is absent from the sitemap. The H1 doesn't name voice or MCP. Present "each server checks its own permission" as something the team builds, since MCP authorisation is optional, and name planted instructions in tracker content as the risk that keeping send closed mitigates.
+- **webmcp-actions-on-the-page** (`18ea1f5b`): the proof says the button and tool "change the same shortlist", whereas `suggest_item` proposes and the founder decides. The H1 omits WebMCP, and the project is "UK AI Radar", not "uk.gov Radar". Chrome's "When to use WebMCP" and evals guidance weren't read.
+- **web-accessibility-can-people-finish** (`a5a4f5f1`): "privacy" sits beside the NAUR citation, but NAUR raises privacy only for authentication. Kodandaram et al. (December 2026) could support "the opportunity is substantial", without turning its 52.5% into task completion. The share alt text has a doubled "job?.". The catalogue and body invitations differ in purpose; Yann to say whether that's intended.
+
+All five reviews also left one audit entry unresolved: a link rejected as unsafe or unresolved, not yet mapped to its passage.
+
+## Reruns over the cost cap
+
+The first three reviews stopped at the workflow's per-node caps, $1 for discovery and $2 for sources, set in `.archon/workflows/hd-indexer.yaml`. They were rerun from the same frozen cases in a disposable HD worktree at `621ae880` with discovery at $2 and sources at $4, so $6 per run. The default stayed unchanged and nothing in the engine changed. Reported Claude cost per run: agent orchestration $3.56, vector database $4.71, security maintenance $3.98. The Codex review step reports no cost.
+
+The run records show the sources step for the agent orchestration and security maintenance articles was served by `claude-haiku-5-5`, although the workflow requests Opus. Their source judgements carry that limit.
+
+- **open-agent-orchestration-upstream**: technical, visual and discovery pass. Semantic and sources block. "Parent–child span link" conflates a parent span with a Span Link at the point where the reader decides what counts as proof. "Narrowed to that one attribute" is stale since #764 added `gen_ai.agent.name` on 9 December, and the #518 status and "two merged, one open" are out of date. The title promises open formats for the workflow and run record, which the article shows only for telemetry. Cite `gen_ai.request.model` and `gen_ai.response.model` beside the Opus and Haiku story, and label the run figures as Hyperdrift's own record.
+- **pinecone-weaviate-chroma-agent-retrieval**: technical and visual pass. "An approximate index returns what exact search would" isn't supported: four stores agreeing isn't a comparison with exact search. Give the consequence of 317 of 365 chunks (nine unrecoverable snapshots label 12 of 41 answers). Pin the benchmark revision before calling it signed. The RRF k=60 origin is unverified, the default store and 1.6-second timing need a dated extract, and the databases tag isn't shown to link back or sit in the sitemap. Chroma's "is closing" goes stale after 22 December.
+- **production-led-security-maintenance**: technical, semantic, visual and discovery pass. Sources block on two claims. GitLab orders jobs by start time, not commit time, so "tells you which build is newer" is inaccurate. The daily dependency audit needs a dated, public-safe configuration excerpt, or the sentence narrows to what can be shown.
+
+None of the three is ready, so `receipts.json` is unchanged. The gate refuses these three and the writer's three; the other fifteen dated articles pass.
