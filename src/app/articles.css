@@ -525,6 +525,11 @@ form[aria-label='Contact us'] [role='alert'] { color: #ffb3a1; }
 #articles[data-series-hub] > section > h2 { font-size: clamp(2rem,4vw,3rem); margin: .5rem 0 1.5rem; }
 #articles[data-series-hub] > section > p { margin-block: 1rem; line-height: 1.7; }
 #articles[data-series-hub] > section#jobs > p:last-of-type { max-width: 62ch; }
+/* The UI series' Living reference: each route beside its responsibility, one column on a phone. */
+#articles[data-series-hub] dl > div { display: grid; grid-template-columns: 12rem 1fr; gap: 1rem; padding-block: 1.2rem; border-bottom: 1px solid var(--line-hair); }
+#articles[data-series-hub] dt { color: var(--gold-light); font-size: 1.1rem; }
+#articles[data-series-hub] dd { margin: 0; line-height: 1.65; }
+#articles[data-series-hub] section > a { display: inline-block; margin-top: 1.5rem; }
 
 /* The six jobs, each with its note; on a wide screen the recording follows the job being read (WorkedExample). */
 [data-worked-example] > ol { list-style: none; margin: 2rem 0 0; padding: 0; }
@@ -567,6 +572,7 @@ form[aria-label='Contact us'] [role='alert'] { color: #ffb3a1; }
 @media (prefers-reduced-motion: reduce) { [data-job-picture] > i { display: none; } }
 @media (max-width: 640px) {
   [data-interface-figure] > nav button { flex: 1 1 30%; font-size: .8rem; }
+  #articles[data-series-hub] dl > div { grid-template-columns: 1fr; gap: .4rem; }
 }
 
 #article-recording details dl > div { margin-block: 1.2rem; }
