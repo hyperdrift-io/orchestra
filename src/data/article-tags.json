@@ -46,5 +46,13 @@
   "streaming": {
     "label": "Streaming",
     "description": "Server-sent events and the contracts between the agent runtime, the application and the browser."
+  },
+  "web3": {
+    "label": "Web3",
+    "description": "Agents that research decentralised finance: protocol data, governance proposals and the checks that keep their facts current."
+  },
+  "blockchain": {
+    "label": "Blockchain",
+    "description": "On-chain and protocol data as agent knowledge: pool snapshots, documentation, governance and security incidents, retrieved by date."
   }
 }

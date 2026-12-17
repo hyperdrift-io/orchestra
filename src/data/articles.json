@@ -1491,7 +1491,9 @@
     "example": "Vector databases for agent retrieval",
     "tags": [
       "agents",
-      "databases"
+      "databases",
+      "web3",
+      "blockchain"
     ],
     "exampleStatus": "Our own benchmark and Hydra run",
     "ctaLabel": "Discuss your agent retrieval",
