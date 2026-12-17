@@ -24,7 +24,7 @@ The working answer keeps the speed of the hot fix and the record of the normal r
 
 **Refuse the regression.** Every candidate passes one gate before production: feature releases, maintenance repairs and rollbacks alike. The gate checks today's required fixes rather than commit dates. Version numbers can mislead too: [Red Hat backports security fixes](https://access.redhat.com/security/updates/backporting) without changing the upstream version.
 
-The third rule is the hinge. In the booking story, a feature build from the development branch finishes the day after the repair. Its commit is newer and its tests pass. It still carries the old parser. A gate that only checks which build is newer ships it, and production is exposed again without anyone touching the server. [GitLab's deployment safety controls](https://docs.gitlab.com/ci/environments/deployment_safety/) stop an older job overwriting a newer deployment. That tells you which build is newer, not whether it contains the fix.
+The third rule is the hinge. In the booking story, a feature build from the development branch finishes the day after the repair. Its commit is newer and its tests pass. It still carries the old parser. A gate that only checks which build is newer ships it, and production is exposed again without anyone touching the server. [GitLab's deployment safety controls](https://docs.gitlab.com/ci/environments/deployment_safety/) can stop an older deployment job overwriting a newer one. They judge age by when the job started, not by the commit, and say nothing about whether the build contains the fix.
 
 ## Daily is the floor, not the speed limit
 
@@ -50,7 +50,7 @@ What is usually missing is the agreement between them: who maintains the live se
 
 ## Where we stand
 
-We checked our platform against these rules. Its maintenance configuration includes a daily dependency audit. The outside monitor is scheduled every five minutes for enabled apps in the registry; the scheduler can delay a run. Applying a dependency patch remains an authorised decision. The complete repair, carry-back and regression-gate sequence above is a proposed operating model, part of our work on [running a live app with its founder](/articles/app-operations-after-launch).
+We checked our platform against these rules. Its maintenance configuration schedules a watchdog on the server every five minutes and a health check every day at 07:15 UTC. The health check audits each live Node app’s deployed lockfile with `npm audit --omit=dev`. An uptime check outside the server runs every five minutes from a workstation, so it pauses when that machine sleeps. Every release passes readiness checks before it counts as live. Applying a dependency patch remains an authorised decision. The complete repair, carry-back and regression-gate sequence above is a proposed operating model, part of our work on [running a live app with its founder](/articles/app-operations-after-launch).
 
 ## Start with one service
 

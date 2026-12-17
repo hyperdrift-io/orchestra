@@ -18,7 +18,7 @@ We compared two ways of saving the same exchange. The ordinary path kept the vis
 
 Seven offline checks passed on 30 October against [the DSPy version we tested](https://github.com/stanfordnlp/dspy/tree/25162c4fc05c2d2d019b0ffb5b6b2a9f315ec007). We used simulated responses, so this proves that the information survived the journey. It does not show that a live model gave a better answer or saved money.
 
-The code and test instructions are in [our Hyperdrift reference PR](https://github.com/hyperdrift-io/orchestra/pull/5). On 16 December the [DSPy continuity issue](https://github.com/stanfordnlp/dspy/issues/10675) was still open, with two pull requests from other contributors: [#10916](https://github.com/stanfordnlp/dspy/pull/10916) and the draft [#11020](https://github.com/stanfordnlp/dspy/pull/11020), which keeps the model’s complete original message and moves it into History explicitly. Our example tests the same save and reload from outside DSPy and proposes no change to it. Those pull requests are where the fix will be decided.
+The code and test instructions are in [our Hyperdrift reference PR](https://github.com/hyperdrift-io/orchestra/pull/5). On 17 December the [DSPy continuity issue](https://github.com/stanfordnlp/dspy/issues/10675) was still open, with two pull requests from other contributors that no maintainer had reviewed: [#10916](https://github.com/stanfordnlp/dspy/pull/10916) and the draft [#11020](https://github.com/stanfordnlp/dspy/pull/11020), which keeps the model’s complete original message and moves it into History explicitly. Our example tests the same save and reload from outside DSPy and proposes no change to it.
 
 ## What does this mean for people using agents?
 
