@@ -46,6 +46,8 @@ export interface ArticleSummary {
   /** Further visuals, placed in the body where `{{visual:<kind>}}` stands on its own line. */
   figures?: ArticleVisual[];
   series?: ArticleSeriesId;
+  /** The article's end: Traction's first read of the reader's app. Growth-series parts always end on it. */
+  door?: 'first-read';
   seriesOrder?: number;
   /** The OSS flag: an upstream open-source contribution the article reports, with its verified upstream status. */
   oss?: { project: string; status: string };

@@ -187,6 +187,8 @@ nav[aria-label="Topics"] a[aria-current="true"] { background: var(--gold); borde
 [data-first-read] .app-read-result li span { font: .7rem var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
 [data-first-read] .app-read-result li strong { color: var(--cream); font-weight: 500; line-height: 1.4; }
 [data-first-read] .app-read-result .btn { justify-self: start; }
+/* Once the result offers its door, that door is the one filled button: the field's button steps back to ghost. */
+[data-first-read]:has(.app-read-result:not([hidden]) a) .app-read .btn.primary:not(:hover) { background: transparent; border-color: var(--line-soft); color: var(--cream-2); }
 [data-first-read] .app-read-result .small { color: var(--cream-2); font-size: .85rem; }
 
 /* The enquiry opens over the article; closing it returns the reader to the same paragraph. */

@@ -1273,9 +1273,10 @@
       "operations"
     ],
     "exampleStatus": "Founder perspective",
-    "ctaLabel": "Discuss your app",
+    "ctaLabel": "See your app as a new customer does",
     "situation": "traction",
-    "invite": "Tell us about your app, the people it could help and what is getting in the way. We’ll explore where Traction could help.",
+    "invite": "Enter the address of your app, or of one you help. Traction reads its public pages now and tells you what works, what’s in the way and the move to make first.",
+    "door": "first-read",
     "readNext": "agent-driven-ui-intelligence-and-action",
     "steps": [],
     "proof": {

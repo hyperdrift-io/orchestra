@@ -46,8 +46,8 @@ export default async function ArticlePage({ params }: Props) {
   const headerImage = article.headerImage ?? article.image;
   const sections = articleSections(article);
   const series = article.series && articleSeries[article.series];
-  // The growth series ends on Traction's first read of the reader's own app; other articles keep the enquiry.
-  const firstRead = article.series === 'grow-your-app';
+  // Growth-series parts and articles with the first-read door end on Traction's read of the reader's own app; others keep the enquiry.
+  const firstRead = article.series === 'grow-your-app' || article.door === 'first-read';
   const next = (article.readNext && visibleArticles().find((entry) => entry.slug === article.readNext)) || visibleArticles().find((entry) => entry.order === article.order + 1);
   return <article id="article">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: articleJsonLd(article) }} />

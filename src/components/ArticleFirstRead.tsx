@@ -4,7 +4,7 @@ import { startHref } from '@/data/traction-offer';
 type Props = { id: string; title: string; invite?: string };
 
 /**
- * The door at the end of a growth-series page: the reader's own app, read by Traction while they look, then the board
+ * The door at the end of a growth-series part or an article with `door: 'first-read'`: the reader's own app, read by Traction while they look, then the board
  * that opens on that read. Same form contract and script as the Traction tab; `article_door` keeps its clicks apart.
  */
 export function ArticleFirstRead({ id, title, invite }: Props) {
