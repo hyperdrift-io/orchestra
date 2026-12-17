@@ -30,7 +30,7 @@ const flows: readonly Flow[] = [
       { kind: 'hands', title: 'Review the pull request', detail: 'A second pair of eyes on one line' },
       { kind: 'auto', title: 'CI rebuilds and rescans', detail: 'Alerts repeat until each is redeployed' },
       { kind: 'hands', title: 'Staging sign-off', detail: 'A person checks the release candidate' },
-      { kind: 'gate', title: 'Approval, then the release window', detail: 'DORA: slower, no fewer failed changes' },
+      { kind: 'gate', title: 'Approval, then the release window', detail: 'DORA: slower, no evidence of fewer failed changes' },
       { kind: 'hands', title: 'Deploy to production, watched', detail: 'Someone watches the rollout', protects: true },
     ],
   },
@@ -105,7 +105,7 @@ const story = [
   { title: 'Step 4. Production-led: protected.', text: 'The repair is verified on the live booking path. On the dev loop, the fix is in pull request review.' },
   { title: 'Step 5. The fix goes home; CI rescans everything.', text: 'Production-led carries the fix back to development as an owned obligation. CI rebuilds and rescans every environment, and the alerts repeat until each one is redeployed.' },
   { title: 'Step 6. Staging sign-off.', text: `The release candidate is checked in staging. Production-led has nothing left to do: production has been protected since step ${say[end.led.guard]}.` },
-  { title: 'Step 7. Approved, then the release window.', text: 'The gate is built for feature releases, and the fix waits its turn. DORA found heavyweight approval slows delivery without lowering failed changes.' },
+  { title: 'Step 7. Approved, then the release window.', text: 'The gate is built for feature releases, and the fix waits its turn. DORA found heavyweight approval slows delivery, with no evidence that it lowers failed changes.' },
   { title: 'Still waiting for the release window.', text: `Production is still exposed on the dev loop. On the production-led side it has been protected for ${say[7 - end.led.guard]} steps.` },
   { title: 'Still waiting.', text: 'Nothing is wrong with the fix. The road it is on was built for features, and features wait for the window.' },
 ];
