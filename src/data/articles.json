@@ -1108,7 +1108,7 @@
   },
   {
     "slug": "opentelemetry-genai-conversation-id",
-    "title": "Our first OpenTelemetry PR lets nested spans carry the conversation ID",
+    "title": "We got our first PR merged into OpenTelemetry",
     "seoTitle": "OpenTelemetry GenAI conversation ID: passing it to nested spans",
     "excerpt": "OpenTelemetry's GenAI conventions now say how an agent framework can share its conversation ID with the model and tool calls nested inside it. Review narrowed the rule to that one ID; agent naming continues in a separate draft.",
     "shareLine": "OpenTelemetry's GenAI conventions now let model and tool calls inside an agent record its conversation ID.",
@@ -1132,7 +1132,7 @@
     ],
     "proof": {
       "heading": "Follow one conversation",
-      "description": "Pull request #556 to OpenTelemetry's GenAI semantic conventions, merged 30 October 2026 after two approvals from reviewers at different companies.",
+      "description": "Pull request #556 to OpenTelemetry's GenAI semantic conventions, merged 30 October 2026 after two approvals from reviewers at different companies. Merged on main; no tagged release yet.",
       "url": "https://github.com/open-telemetry/semantic-conventions-genai/pull/556",
       "label": "Read the merged pull request"
     },
@@ -1250,7 +1250,7 @@
       "width": 1200,
       "height": 160
     },
-    "updatedAt": "2026-12-16T13:03:06Z",
+    "updatedAt": "2026-11-15T16:51:00Z",
     "heroImage": {
       "src": "/articles/orchestra/otel-conversation-path-v1.jpg",
       "alt": "One mint conversation signal runs through a processor and tool inside an opened computing machine.",
