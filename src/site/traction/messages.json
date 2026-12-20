@@ -83,8 +83,8 @@
     "en": "Read my app →",
     "fr": "Obtenir un premier avis →"
   },
-  "freeForSevenDaysNoPaymentDetailsNo": {
-    "en": "Free for seven days. No payment details, no commitment.",
+  "trialTerms": {
+    "en": "[[trialTerms]]",
     "fr": "Essai de sept jours, sans carte bancaire ni engagement."
   },
   "whatYouGetInTheTrial": {
