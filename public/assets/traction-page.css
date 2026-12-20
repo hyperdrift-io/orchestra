@@ -12,6 +12,7 @@
 #traction .read-cue, #traction .traction-read .small, #traction .trial-details > summary { text-align: center; }
 #traction .trial-details { margin-top: .7rem; padding: 0; border: 0; }
 .traction-example { display: grid; grid-template-columns: 1fr 1.15fr; gap: 36px; align-items: center; border-top: 1px solid var(--line); }
+.traction-example h2 span { display: block; }
 .traction-example figure + .traction-more { margin-top: .8rem; }
 .traction-panel h1 { text-wrap: balance; }
 .traction-panel h2 { max-width: 29ch; text-wrap: balance; }

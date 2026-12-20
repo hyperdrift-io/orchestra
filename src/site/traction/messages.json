@@ -27,21 +27,13 @@
     "en": "Start with a first impression of your website.",
     "fr": "Pour commencer, obtenez un premier avis sur votre site."
   },
-  "bookingExample": {
-    "en": "Example · A booking app",
-    "fr": "Exemple · Une application de prise de rendez-vous"
+  "growthPromise": {
+    "en": "Traction drives your growth.",
+    "fr": "Traction pilote votre croissance."
   },
-  "clinicQuestion": {
-    "en": "What would you ask a clinic before rewriting your homepage?",
-    "fr": "Avant de refaire le site, quelle question poser à un cabinet médical ?"
-  },
-  "clinicContact": {
-    "en": "Traction spots a clinic that still takes bookings by phone. You decide whether to send the draft. The clinic and your draft stay together on your board, ready for follow-up.",
-    "fr": "Traction repère un cabinet qui prend encore les rendez-vous par téléphone. Vous décidez si vous envoyez le message. La fiche du cabinet et le brouillon restent ensemble sur votre tableau pour faciliter la relance."
-  },
-  "clinicLearning": {
-    "en": "Ask what takes up most of the receptionist’s time. If it’s rescheduling appointments, you know what to show first on your new site.",
-    "fr": "Qu’est-ce qui prend le plus de temps au secrétariat ? Si c’est le report des rendez-vous, voilà ce que la nouvelle page d’accueil pourrait montrer en premier."
+  "founderFocus": {
+    "en": "You focus on the business.",
+    "fr": "Vous vous concentrez sur votre métier."
   },
   "howToGetStartedWithTraction": {
     "en": "How to get started with Traction",
@@ -140,12 +132,12 @@
     "fr": "Comment les agents de Traction travaillent pour votre croissance."
   },
   "teamExampleLabel": {
-    "en": "Example · Should we contact more clinics?",
-    "fr": "Exemple · Faut-il contacter davantage de cabinets médicaux ?"
+    "en": "Example · Should we expand the campaign?",
+    "fr": "Exemple · Faut-il élargir la campagne ?"
   },
   "teamExample": {
-    "en": "Your Growth Manager suggests expanding the campaign. The strategist asks, “Did any of the clinics we contacted ask for a demo?” Your Growth Manager checks the replies you’ve shared before recommending whether to reach more clinics or change the message. You decide.",
-    "fr": "Votre Growth Manager propose d’élargir la campagne. Le stratège pose une question. « Parmi les cabinets déjà contactés, lesquels ont demandé une démonstration ? » Votre Growth Manager examine les réponses que vous avez partagées avant de vous conseiller d’élargir la campagne ou de revoir le message. À vous de décider."
+    "en": "Your Growth Manager suggests reaching more people. The strategist asks how many replies turned into conversations. Your Growth Manager checks the results you’ve shared and recommends whether to expand the campaign or rethink the approach. You decide.",
+    "fr": "Votre Growth Manager propose de contacter davantage de prospects. Le stratège demande combien de réponses ont débouché sur une discussion. Votre Growth Manager examine les résultats que vous avez partagés et vous conseille d’élargir la campagne ou de revoir l’approche. À vous de décider."
   },
   "tractionAiWorkflows": {
     "en": "Traction AI workflows",
