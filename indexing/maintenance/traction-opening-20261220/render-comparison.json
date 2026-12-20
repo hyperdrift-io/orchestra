@@ -1,0 +1,188 @@
+{
+  "candidate": "b9c5910f82788080a87493de250e8f96ce908f65",
+  "observed": "2026-12-20T04:31:03.639650+00:00",
+  "template_after": "d80542b31e0993c1c614570502eb813b25ded1d073050c8bca03917401bfc045",
+  "articles": [
+    {
+      "url": "https://hyperdrift.io/articles/delegation-with-boundaries",
+      "differences": [],
+      "content_sha256": "fff7060ae4c5c25a78e66a4a85c3a626560c421d35adae04dbca206a88e87ad4",
+      "public_fingerprint": "76da0c4f4f24696686ec33e46303c6a00507647f723b1603c7badca5becfac57",
+      "image_sha256": "d1f5d63f2ceac60fee60bdf9f24be2a305ecae962db8ef0225a374a087b24949"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/evidence-that-starts-work",
+      "differences": [],
+      "content_sha256": "c1706f0d42527e43d571732dd3030208b3a54ffb81614c4346cbc793880b517d",
+      "public_fingerprint": "621fef65d46ccdeea59d51cec0d319a4ac2af8c595fb4de77d3be31b137d20de",
+      "image_sha256": "2129d61117fc4752b60a388e7807d5f5e82b917350c7039c7f3c3669ad60870b"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/lakebase-vs-document-databases",
+      "differences": [],
+      "content_sha256": "57ee561c378eea9afb2b507cbccaaa6b7bfc479716188e6d2d05167e0a4187f5",
+      "public_fingerprint": "bbe5c2f6a3751d16b07303ebb8bf3c9378e9d0d4e8f353074c315a59abec9f1d",
+      "image_sha256": "ed14bf0a7fe9a5356ef93f4fdabe3090875d8dcf8db641d0856b9fd8ae956505"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse",
+      "differences": [],
+      "content_sha256": "e346585b04d4395c9f5935641cbd008d8bb78c6afbcc3ca49f082414bd7d000d",
+      "public_fingerprint": "1907d947c83525e404df8df2212a783679b349b2ca6174566bc18d1115bd6360",
+      "image_sha256": "efd9ceb04888ac6535bfa2565968e447e89748879e137519ef22c9e02826324c"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/the-first-officer",
+      "differences": [],
+      "content_sha256": "f25906bfe7082ad8e923752e6d03b811a4d8181bcf36b3d447d659c481e2b57f",
+      "public_fingerprint": "6caae78e410d89d9c1f573e34e3c2ce23cab9137a8155d042122d8a59c118082",
+      "image_sha256": "71848463a9d459e170033bcb32a35cbfbb1d9f742aa10af645668d6742564482"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/is-ui-holding-us-back",
+      "differences": [],
+      "content_sha256": "62f74985bb80909aa492b80d4e15c7352c4659efbfa5b3afc91047267bccdd1f",
+      "public_fingerprint": "692a6aaefc0ad285d229377b72a8e3c9a0c41e6c32c529734a88abb4c7ca3389",
+      "image_sha256": "fea219acbc49190b068985af6a596919a651e3f299e200d925829a15df5cfe92"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish",
+      "differences": [],
+      "content_sha256": "141b52755003789a3ae6b91930cdfa222612de29c1841135ab089c6903d1ee62",
+      "public_fingerprint": "0eb4f8942d96f74b2b3f99d548aa6c802f0f1fe812c82736c30ad7dab30c2e22",
+      "image_sha256": "c6d2d45fbdd54de3f79025991fa02b1b1a17dd59cc28540008198039c1155d04"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page",
+      "differences": [],
+      "content_sha256": "5c7ab3a5238987d8602bd8481adb1cb6e620826c0c5393ba44c76947a10a18b6",
+      "public_fingerprint": "982743763a79b43beba70808c953e426076ab305a40913022f4b392ea77f5104",
+      "image_sha256": "9b320f2ba152f11620857094b54174e69df7ce2cf8cb008c52b9587069112141"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/hands-free-app-control",
+      "differences": [],
+      "content_sha256": "08f95a9b0f10b9986d05e5b396c782239ae1df110e5ede7e08366db69971ec7f",
+      "public_fingerprint": "58dcd3dfbdedbff8987ba817743b38311971b8f39eb40ebc20c6e53b102cabc1",
+      "image_sha256": "a4c609890d75a5bb37046b577aee8cf749429989ca018e7f05186f3777d153ce"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/voice-through-mcp",
+      "differences": [],
+      "content_sha256": "a063525a3c6c01f298e80cb9af8bb86b68b793bc0e20cb1755a21fdad94e95db",
+      "public_fingerprint": "a8fdf7271c7a8686aecbc553ec48f798ecadeeb8be9eb3a148cfedfe6b22a818",
+      "image_sha256": "c8ecf555f805d890c2cb406d141f711fcdb853e806796fca0619b93d589f5974"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/future-ui-keep-your-place",
+      "differences": [],
+      "content_sha256": "a326aafc02d493d3f40928a65d63d706f1e369d0848b76c1653f8639b251dfdc",
+      "public_fingerprint": "f26d8dc485b5769df71bcc32b18c100aa711f7ef9e65e2394f8c1369300aee04",
+      "image_sha256": "0d63a4f06076209f682ee72d2fd58bb03c98b8efdc15fe0c77c5b2e8d3a29fce"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/production-led-security-maintenance",
+      "differences": [],
+      "content_sha256": "26066604c114c3727dee8ddfeb4485eb20843f9f2c8e02fb459c97d32a1a4aa1",
+      "public_fingerprint": "4b5b83436610c4ae710f566b8361938807e68e6c03a06a89dd1eecdca20fcdd0",
+      "image_sha256": "bb96a5733530711576981b211a587aa5ff5d4063ede078fc88045a49bd633cb5"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/app-operations-after-launch",
+      "differences": [],
+      "content_sha256": "6179bf7b22457a9347c30b638a1177ebb425aec80594af5756c09ba70e781b72",
+      "public_fingerprint": "3bf4cfe515bebd56207d7f262786f8cf6d34eced0962a6265c7ec25f5a0a344d",
+      "image_sha256": "465b32e2071d96251933fff5524bda84d18340002be0dd15fc38210be9b622b2"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action",
+      "differences": [],
+      "content_sha256": "0e2102721be442e3190a0584e5920662f301749bd3be30c11b728281a98913e4",
+      "public_fingerprint": "a8b66b5e9d8193e5d6ac6f4087de1582d770bd6fa49b8c756474fba524978e9d",
+      "image_sha256": "ddcee8eaef80be7be33ec236299d6807311d5f93ee0d6eb005ed720ccf325251"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/dspy-reasoning-continuity",
+      "differences": [],
+      "content_sha256": "18fe4d1703895362cb265ebc8dbbaba87d0c3c7cd53f9f75402609752c897071",
+      "public_fingerprint": "6d99c3237eef8909e7b26e34234887f462bbb93d9250570ce657c134ade1675f",
+      "image_sha256": "0ea2f0399d030411e8bfc44aa89faab4a58824961503956797f9984df83fa806"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id",
+      "differences": [],
+      "content_sha256": "6b433a40e0900a4264dbda6283fac9962a205979b2370e5830443415234f2bc5",
+      "public_fingerprint": "53b966a57c290a3dc075813451b1b5343ef13331f2ab5fd79f4319773741d6ac",
+      "image_sha256": "ec55952cf0a0550dab28c0506eb7cbf0ff7a00648d42da1fb0bf9a2e13dbfaef"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance",
+      "differences": [],
+      "content_sha256": "dd0c9a28a09e7e45a475fd1307c6c456274913932548770dcd08196fdf1e1eed",
+      "public_fingerprint": "1f4746e7687d3f2d4089289dee726fea143ba099630c55fc11e174a66bf33e2e",
+      "image_sha256": "e273395a05b9d5d84cdb1735feb8dcbffe99b9ca3093913f021b524b597c95fe"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/alignment-before-rules",
+      "differences": [],
+      "content_sha256": "d385916e1360b21b340787479c12e81bf2341624d696f90e5000a3d0c3bb0faa",
+      "public_fingerprint": "224bf92b64568fc195a20def894250d4a926f3909b1b812144e54b2a811c1eff",
+      "image_sha256": "b4e6cf20a35903e9f9ae9cbdfbf8d6632824d100fc2815749430f94476466808"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
+      "differences": [],
+      "content_sha256": "42f5b92b895a49623ddc757e10b01e508d117a93b8b3c97c90d5142b5041fcd7",
+      "public_fingerprint": "e83c80701c6b46ac46810ea1011144ec7ec42a6bbaf3d508b6c831015e7c262e",
+      "image_sha256": "bd1a378fddfc580c522a2f8ad9e0ccaef35bbe0f23fa8ff2b01ebff184232b13"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/too-much-eval-is-evil",
+      "differences": [],
+      "content_sha256": "1e0b579ba521f22cf1d34dd5925a85e75c455fb3d583c9071daa6dd984a0e079",
+      "public_fingerprint": "78352d38119d3cd1a6a3b01004fabd678d91245e8d217fc014a7ec183ba0e3cf",
+      "image_sha256": "d81770dcdf277d57f1fe7ce49eafc17ad6f743f5cce268b268c6f30801736035"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
+      "differences": [],
+      "content_sha256": "c2511d26220573013f0b8615326711123f8712c33425f4989e524ff009c4aa04",
+      "public_fingerprint": "4bbc9946b205ec0a83e34a7cf5732cfb23f10fe861da2206ddb322338cd479fd",
+      "image_sha256": "dfe662a5aed9c93580ffca5a978c54e6cf5d1f9a36d4c6fb9796d620af104a9c"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/nvidia-blender-windows-vs-linux",
+      "differences": [],
+      "content_sha256": "e9f0c678ffa66438af8c14839927b15a767483b0820b97ebe961e95dae84979a",
+      "public_fingerprint": "ac6da1ace1eee96a0ac139b7641715257eb2e77b4ec649a34574b8b8166c4bd0",
+      "image_sha256": "8cbfd64ce48d94247284635d5793ec81f3154c4f66e585e920be8f87df01d3e3"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/nvidia-vram-test",
+      "differences": [],
+      "content_sha256": "b7f4adb2cdab924c1ee883837f4792bbb241f35601317fe8a824499581caf015",
+      "public_fingerprint": "ba3b7d54f6397f165259636306efe3a08d3a62b8b212ca0e1b868433eeb98c0b",
+      "image_sha256": "9130d5c79fa081ad61ed521ded646b806d833019713aaa7ffbe54f4b13e8330a"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/nvidia-local-ai-windows-vs-linux",
+      "differences": [],
+      "content_sha256": "75e4f53b920679fc1fcfcb7c80afc7539551cb678b8e436670435cb3341b1067",
+      "public_fingerprint": "ac064ac36ab4ac8cefe84cc31fc5c750338fe2da230237c6f24f8c62f8cb4cc0",
+      "image_sha256": "e658456f2f49f5df49422c748869c509c48c2e23382a267ffccba95ff85770b3"
+    },
+    {
+      "url": "https://hyperdrift.io/articles/nvidia-rtx-3090-benchmarks",
+      "differences": [],
+      "content_sha256": "1190cac57240c56595acd9a8c8bbe4f9fbdd07212121cea0fcea1865d302c3d0",
+      "public_fingerprint": "e01323dbfe43e789a2f5a4e6f29c8d68f9ef0a8396d052660e57cbf733db0e65",
+      "image_sha256": "4387f58e403a7a8c60eb41597c2bca8048d3800b707b24ead9e3172f106a37c2"
+    }
+  ],
+  "method": "Compared a local Next build of the candidate with ARTICLE_PREVIEW=false on loopback against https://hyperdrift.io. Used growth.indexer at HD 2cb36645 with fetch_public, preview_fetcher and public_fingerprint. All article and og:image responses returned 200. Compared meta tags, anchors, links, hreflang, visible text, JSON-LD and sharing image bytes separately. Checked each content_sha256 against the existing baseline or receipt. The comparison grants no release approval.",
+  "changed_template_files": [
+    "src/site/traction/TractionPage.tsx",
+    "src/site/traction/landing.test.ts",
+    "src/site/traction/messages.json"
+  ]
+}
