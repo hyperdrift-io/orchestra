@@ -15,17 +15,17 @@
     "en": "HD OS",
     "fr": "HD OS"
   },
-  "defaultEyebrow": {
-    "en": "Traction · A growth team for your app",
-    "fr": "Traction · Une équipe commerciale pour votre application"
-  },
   "defaultTitle": {
-    "en": "Who could use your app today?",
-    "fr": "À qui votre application serait-elle utile dès aujourd’hui ?"
+    "en": "A growth team for your app",
+    "fr": "Une équipe pour développer la clientèle de votre application"
   },
   "defaultLead": {
-    "en": "Start with a first impression of your website. During the trial, Traction finds potential customers, explains why they’re worth approaching and drafts an email for each one.",
-    "fr": "Traction donne un premier avis sur votre site. Pendant l’essai, l’équipe repère des clients potentiels, explique pourquoi les contacter et prépare un e-mail pour chacun."
+    "en": "Your AI Growth Manager brings together the specialists you need to find customers, reach them and learn what works.",
+    "fr": "Votre Growth Manager IA réunit les spécialistes qui vous aident à trouver des clients, à les contacter et à comprendre ce qui fonctionne."
+  },
+  "firstImpressionCue": {
+    "en": "Start with a first impression of your website.",
+    "fr": "Pour commencer, obtenez un premier avis sur votre site."
   },
   "bookingExample": {
     "en": "Example · A booking app",
@@ -139,9 +139,13 @@
     "en": "AI workflows for the work of growing.",
     "fr": "Comment les agents de Traction travaillent pour votre croissance."
   },
-  "chooseWhatSInTheWaySeeHow": {
-    "en": "Choose what’s in the way. See how your Growth Manager connects the work, what comes back and where you decide.",
-    "fr": "Choisissez la difficulté que vous rencontrez. Vous verrez comment votre Growth Manager s’y prend, ce qu’il vous remet et à quel moment vous intervenez."
+  "teamExampleLabel": {
+    "en": "Example · Should we contact more clinics?",
+    "fr": "Exemple · Faut-il contacter davantage de cabinets médicaux ?"
+  },
+  "teamExample": {
+    "en": "Your Growth Manager suggests expanding the campaign. The strategist asks, “Did any of the clinics we contacted ask for a demo?” Your Growth Manager checks the replies you’ve shared before recommending whether to reach more clinics or change the message. You decide.",
+    "fr": "Votre Growth Manager propose d’élargir la campagne. Le stratège pose une question. « Parmi les cabinets déjà contactés, lesquels ont demandé une démonstration ? » Votre Growth Manager examine les réponses que vous avez partagées avant de vous conseiller d’élargir la campagne ou de revoir le message. À vous de décider."
   },
   "tractionAiWorkflows": {
     "en": "Traction AI workflows",

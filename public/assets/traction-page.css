@@ -8,7 +8,8 @@
 #traction .hero .lead { max-width: 64ch; margin: 1.1rem auto 0; text-wrap: pretty; }
 #traction .traction-read { display: block; padding-block: 0 2rem; }
 #traction .traction-read > div { max-width: 38rem; margin-inline: auto; }
-#traction .traction-read .small, #traction .trial-details > summary { text-align: center; }
+#traction .read-cue { margin: 0; color: var(--cream); text-wrap: balance; }
+#traction .read-cue, #traction .traction-read .small, #traction .trial-details > summary { text-align: center; }
 #traction .trial-details { margin-top: .7rem; padding: 0; border: 0; }
 .traction-example { display: grid; grid-template-columns: 1fr 1.15fr; gap: 36px; align-items: center; border-top: 1px solid var(--line); }
 .traction-example figure + .traction-more { margin-top: .8rem; }
@@ -80,9 +81,9 @@
 }
 
 .growth-workflow-stage { padding-block: 1.5rem 2rem; }
-#how-it-works > .panel-intro { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem 3.5rem; align-items: end; }
-#how-it-works > .panel-intro .eyebrow { grid-column: 1 / -1; margin: 0; }
-#how-it-works > .panel-intro .lead { margin: 0 0 .25rem; }
+#how-it-works > .panel-intro { display: grid; grid-template-columns: 1fr 1.2fr; gap: 3.5rem; align-items: start; }
+.team-example p { margin: 0; }
+.team-example .eyebrow { margin-bottom: .5rem; }
 .growth-workflow-tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2rem; }
 .growth-workflow-tabs[hidden], .growth-workflow[hidden] { display: none; }
 .growth-workflow-tabs button { border: 1px solid var(--line); background: transparent; padding: .7rem .9rem; color: var(--muted); font-size: .85rem; border-radius: 3px; }
