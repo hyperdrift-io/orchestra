@@ -336,11 +336,11 @@
       "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
       "slug": "pinecone-weaviate-chroma-agent-retrieval",
       "content_sha256": "c2511d26220573013f0b8615326711123f8712c33425f4989e524ff009c4aa04",
-      "template_sha256": "d80542b31e0993c1c614570502eb813b25ded1d073050c8bca03917401bfc045",
-      "manifest_sha256": "6cf8ced9507d228fc380aa6b3c6aa506d9c19f52d2e10188b638509fcd929ac6",
+      "template_sha256": "cf072764ac007d334ca00452b67f6d3799c657bcf407ec794d05dd7092315747",
+      "manifest_sha256": "88e2489805634b85287ddfc945fe50377b6aa3ca340659614ab5363548a60513",
       "case_sha256": "fb7d5c768d215eff782f17d02431b32f65e4de61df981b41d6565397af540f70",
-      "source_revision": "ff1ef11c9213cc825df18f3741c50eda64277951",
-      "checked_at": "2026-12-20T04:31:03.639650+00:00",
+      "source_revision": "442c4cc3390343ee1c5d7320f40a4c6556a67d12",
+      "checked_at": "2026-12-20T08:13:32.613715+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -465,12 +465,12 @@
         "report_sha256": "ee3ab55467aa11122fb90b578ef7d2fd263646035e0d10e7fc7768272c5ec477"
       },
       "template_review": {
-        "previous_receipt_sha256": "d7f0f5f716105c5a97913a18a78b78447b1a0ba1046fc5b863c2d08e92d3250e",
-        "previous_source_revision": "48970b850b85deab30fd0236aac6492f681d97f2",
-        "previous_manifest_sha256": "71e5dcf5050f4c4f9486882f68361df4919067a3bacf5ad104931d38b752ff51",
-        "previous_template_sha256": "c71e023e09056a03fd63c797008be7afd991179578dfd7971bde6c95af14f6ca",
+        "previous_receipt_sha256": "b1b0a727b74a1818cd179a901e7e25b624ecc7f852d904733e0fdf63e6c38562",
+        "previous_source_revision": "ff1ef11c9213cc825df18f3741c50eda64277951",
+        "previous_manifest_sha256": "6cf8ced9507d228fc380aa6b3c6aa506d9c19f52d2e10188b638509fcd929ac6",
+        "previous_template_sha256": "d80542b31e0993c1c614570502eb813b25ded1d073050c8bca03917401bfc045",
         "evidence": "indexing/maintenance/traction-opening-20261220/render-comparison.json",
-        "scope": "The Traction opening changed the shared fingerprint. The article source matches the reviewed version. Its rendered text, metadata, links, structured data and sharing image match live."
+        "scope": "The Traction copy revision changed the shared fingerprint. The article source, public fingerprint and sharing image match the linked comparison. The new render also matches live. See traction-team-20261220-template in the baseline."
       }
     },
     {
@@ -478,10 +478,10 @@
       "url": "https://hyperdrift.io/articles/nvidia-rtx-3090-benchmarks",
       "slug": "nvidia-rtx-3090-benchmarks",
       "content_sha256": "1190cac57240c56595acd9a8c8bbe4f9fbdd07212121cea0fcea1865d302c3d0",
-      "template_sha256": "d80542b31e0993c1c614570502eb813b25ded1d073050c8bca03917401bfc045",
-      "manifest_sha256": "6cf8ced9507d228fc380aa6b3c6aa506d9c19f52d2e10188b638509fcd929ac6",
-      "source_revision": "ff1ef11c9213cc825df18f3741c50eda64277951",
-      "checked_at": "2026-12-20T04:31:03.639650+00:00",
+      "template_sha256": "cf072764ac007d334ca00452b67f6d3799c657bcf407ec794d05dd7092315747",
+      "manifest_sha256": "88e2489805634b85287ddfc945fe50377b6aa3ca340659614ab5363548a60513",
+      "source_revision": "442c4cc3390343ee1c5d7320f40a4c6556a67d12",
+      "checked_at": "2026-12-20T08:13:32.613715+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -546,12 +546,12 @@
       },
       "release": "not_authorised_by_review",
       "template_review": {
-        "previous_receipt_sha256": "57bcf87a69df90c9878c057c6e63aca1f2e421a198ee67250635f548c55b6392",
-        "previous_source_revision": "48970b850b85deab30fd0236aac6492f681d97f2",
-        "previous_manifest_sha256": "f2281f380c784f2f26b042c7d48203d05ff5e0ee2fc583bbb51327f74d2485cd",
-        "previous_template_sha256": "c71e023e09056a03fd63c797008be7afd991179578dfd7971bde6c95af14f6ca",
+        "previous_receipt_sha256": "5e8db05f3df00df76e1d51481ce870485e51a051dbadef9d61459d3df92b61c0",
+        "previous_source_revision": "ff1ef11c9213cc825df18f3741c50eda64277951",
+        "previous_manifest_sha256": "6cf8ced9507d228fc380aa6b3c6aa506d9c19f52d2e10188b638509fcd929ac6",
+        "previous_template_sha256": "d80542b31e0993c1c614570502eb813b25ded1d073050c8bca03917401bfc045",
         "evidence": "indexing/maintenance/traction-opening-20261220/render-comparison.json",
-        "scope": "The Traction opening changed the shared fingerprint. The article source matches the reviewed version. Its rendered text, metadata, links, structured data and sharing image match live."
+        "scope": "The Traction copy revision changed the shared fingerprint. The article source, public fingerprint and sharing image match the linked comparison. The new render also matches live. See traction-team-20261220-template in the baseline."
       }
     },
     {
@@ -559,10 +559,10 @@
       "url": "https://hyperdrift.io/articles/nvidia-blender-windows-vs-linux",
       "slug": "nvidia-blender-windows-vs-linux",
       "content_sha256": "e9f0c678ffa66438af8c14839927b15a767483b0820b97ebe961e95dae84979a",
-      "template_sha256": "d80542b31e0993c1c614570502eb813b25ded1d073050c8bca03917401bfc045",
-      "manifest_sha256": "6cf8ced9507d228fc380aa6b3c6aa506d9c19f52d2e10188b638509fcd929ac6",
-      "source_revision": "ff1ef11c9213cc825df18f3741c50eda64277951",
-      "checked_at": "2026-12-20T04:31:03.639650+00:00",
+      "template_sha256": "cf072764ac007d334ca00452b67f6d3799c657bcf407ec794d05dd7092315747",
+      "manifest_sha256": "88e2489805634b85287ddfc945fe50377b6aa3ca340659614ab5363548a60513",
+      "source_revision": "442c4cc3390343ee1c5d7320f40a4c6556a67d12",
+      "checked_at": "2026-12-20T08:13:32.613715+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -632,12 +632,12 @@
       },
       "release": "not_authorised_by_review",
       "template_review": {
-        "previous_receipt_sha256": "ee46071f61e21f1f4b6be1551c77fdbe0fb11bad7704573dde70e6133cc99a31",
-        "previous_source_revision": "48970b850b85deab30fd0236aac6492f681d97f2",
-        "previous_manifest_sha256": "f2281f380c784f2f26b042c7d48203d05ff5e0ee2fc583bbb51327f74d2485cd",
-        "previous_template_sha256": "c71e023e09056a03fd63c797008be7afd991179578dfd7971bde6c95af14f6ca",
+        "previous_receipt_sha256": "5dc723f4667cef4d4328510e895351d8c400d6f5c8efd90f1879e677fe1acff2",
+        "previous_source_revision": "ff1ef11c9213cc825df18f3741c50eda64277951",
+        "previous_manifest_sha256": "6cf8ced9507d228fc380aa6b3c6aa506d9c19f52d2e10188b638509fcd929ac6",
+        "previous_template_sha256": "d80542b31e0993c1c614570502eb813b25ded1d073050c8bca03917401bfc045",
         "evidence": "indexing/maintenance/traction-opening-20261220/render-comparison.json",
-        "scope": "The Traction opening changed the shared fingerprint. The article source matches the reviewed version. Its rendered text, metadata, links, structured data and sharing image match live."
+        "scope": "The Traction copy revision changed the shared fingerprint. The article source, public fingerprint and sharing image match the linked comparison. The new render also matches live. See traction-team-20261220-template in the baseline."
       }
     },
     {
@@ -645,10 +645,10 @@
       "url": "https://hyperdrift.io/articles/nvidia-vram-test",
       "slug": "nvidia-vram-test",
       "content_sha256": "b7f4adb2cdab924c1ee883837f4792bbb241f35601317fe8a824499581caf015",
-      "template_sha256": "d80542b31e0993c1c614570502eb813b25ded1d073050c8bca03917401bfc045",
-      "manifest_sha256": "6cf8ced9507d228fc380aa6b3c6aa506d9c19f52d2e10188b638509fcd929ac6",
-      "source_revision": "ff1ef11c9213cc825df18f3741c50eda64277951",
-      "checked_at": "2026-12-20T04:31:03.639650+00:00",
+      "template_sha256": "cf072764ac007d334ca00452b67f6d3799c657bcf407ec794d05dd7092315747",
+      "manifest_sha256": "88e2489805634b85287ddfc945fe50377b6aa3ca340659614ab5363548a60513",
+      "source_revision": "442c4cc3390343ee1c5d7320f40a4c6556a67d12",
+      "checked_at": "2026-12-20T08:13:32.613715+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -708,12 +708,12 @@
       },
       "release": "not_authorised_by_review",
       "template_review": {
-        "previous_receipt_sha256": "faaf5b4e073006e4372dde199ccbfe8a6ac1d6330bcdeb6b7a5e236e6b4faf0d",
-        "previous_source_revision": "48970b850b85deab30fd0236aac6492f681d97f2",
-        "previous_manifest_sha256": "f2281f380c784f2f26b042c7d48203d05ff5e0ee2fc583bbb51327f74d2485cd",
-        "previous_template_sha256": "c71e023e09056a03fd63c797008be7afd991179578dfd7971bde6c95af14f6ca",
+        "previous_receipt_sha256": "033f4e1aa0f2f0bccd361f2e203552d2c7d140071b69dd3ae1fab49866c1f718",
+        "previous_source_revision": "ff1ef11c9213cc825df18f3741c50eda64277951",
+        "previous_manifest_sha256": "6cf8ced9507d228fc380aa6b3c6aa506d9c19f52d2e10188b638509fcd929ac6",
+        "previous_template_sha256": "d80542b31e0993c1c614570502eb813b25ded1d073050c8bca03917401bfc045",
         "evidence": "indexing/maintenance/traction-opening-20261220/render-comparison.json",
-        "scope": "The Traction opening changed the shared fingerprint. The article source matches the reviewed version. Its rendered text, metadata, links, structured data and sharing image match live."
+        "scope": "The Traction copy revision changed the shared fingerprint. The article source, public fingerprint and sharing image match the linked comparison. The new render also matches live. See traction-team-20261220-template in the baseline."
       }
     },
     {
@@ -721,10 +721,10 @@
       "url": "https://hyperdrift.io/articles/nvidia-local-ai-windows-vs-linux",
       "slug": "nvidia-local-ai-windows-vs-linux",
       "content_sha256": "75e4f53b920679fc1fcfcb7c80afc7539551cb678b8e436670435cb3341b1067",
-      "template_sha256": "d80542b31e0993c1c614570502eb813b25ded1d073050c8bca03917401bfc045",
-      "manifest_sha256": "6cf8ced9507d228fc380aa6b3c6aa506d9c19f52d2e10188b638509fcd929ac6",
-      "source_revision": "ff1ef11c9213cc825df18f3741c50eda64277951",
-      "checked_at": "2026-12-20T04:31:03.639650+00:00",
+      "template_sha256": "cf072764ac007d334ca00452b67f6d3799c657bcf407ec794d05dd7092315747",
+      "manifest_sha256": "88e2489805634b85287ddfc945fe50377b6aa3ca340659614ab5363548a60513",
+      "source_revision": "442c4cc3390343ee1c5d7320f40a4c6556a67d12",
+      "checked_at": "2026-12-20T08:13:32.613715+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -784,12 +784,12 @@
       },
       "release": "not_authorised_by_review",
       "template_review": {
-        "previous_receipt_sha256": "c2dc52568f0cf2956484348bb3f7883fc75827f93f9196f8b7a537fe561be1c9",
-        "previous_source_revision": "48970b850b85deab30fd0236aac6492f681d97f2",
-        "previous_manifest_sha256": "f2281f380c784f2f26b042c7d48203d05ff5e0ee2fc583bbb51327f74d2485cd",
-        "previous_template_sha256": "c71e023e09056a03fd63c797008be7afd991179578dfd7971bde6c95af14f6ca",
+        "previous_receipt_sha256": "2fd386ec92419b8c21a0d1dd0ca5aaa4718d356e281915ae453d9f35b4f1bad1",
+        "previous_source_revision": "ff1ef11c9213cc825df18f3741c50eda64277951",
+        "previous_manifest_sha256": "6cf8ced9507d228fc380aa6b3c6aa506d9c19f52d2e10188b638509fcd929ac6",
+        "previous_template_sha256": "d80542b31e0993c1c614570502eb813b25ded1d073050c8bca03917401bfc045",
         "evidence": "indexing/maintenance/traction-opening-20261220/render-comparison.json",
-        "scope": "The Traction opening changed the shared fingerprint. The article source matches the reviewed version. Its rendered text, metadata, links, structured data and sharing image match live."
+        "scope": "The Traction copy revision changed the shared fingerprint. The article source, public fingerprint and sharing image match the linked comparison. The new render also matches live. See traction-team-20261220-template in the baseline."
       }
     }
   ]
