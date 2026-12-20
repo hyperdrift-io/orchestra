@@ -22,15 +22,27 @@ function fixture(t) {
   write('indexing/baseline.json', { schema_version: 1, entries: [] });
   write('.next/required-server-files.json', { config: { env: { ARTICLE_PREVIEW: 'false' } } });
   write('package.json', { scripts: { build: 'next build' } }); write('.next/BUILD_ID', 'test-build'); write('.next/server/page.js', 'compiled page');
+  const page = ({ text = 'Useful answer for founders', author = 'Yann VR', robots = 'index, follow' } = {}) => write('.next/server/app/articles/example.html',
+    `<!DOCTYPE html><html lang="en"><head><title>Useful answer — Hyperdrift</title><link rel="canonical" href="https://hyperdrift.io/articles/example"/>
+<meta name="robots" content="${robots}"/><meta property="og:image" content="https://hyperdrift.io/articles/example/opengraph-image?v=abc"/>
+<script type="application/ld+json">{"@type":"Article","author":{"name":"${author}"}}</script><script src="/_next/static/chunks/${Math.random()}.js"></script></head>
+<body><nav>Site navigation</nav><article id="article"><h1>Useful answer</h1><p>${text}</p><img src="/evidence.png" alt="Evidence" width="10" height="10"/><a href="/articles">All</a></article></body></html>`);
+  page();
+  write('.next/server/app/articles/example.meta', { headers: { 'x-nextjs-prerender': '1' } });
+  write('.next/server/app/articles/example/opengraph-image.body', 'card');
+  write('.next/server/app/robots.txt.body', 'User-Agent: *\nAllow: /\nDisallow: /api\n');
+  write('.next/server/app/sitemap.xml.body', '<urlset><url><loc>https://hyperdrift.io/articles/example</loc></url></urlset>');
+  write('.next/routes-manifest.json', { headers: [] });
   const receipt = () => {
-    const article = inventory(root).articles[0];
-    return { schema_version: 1, url: article.url, content_sha256: article.content_sha256, template_sha256: article.template_sha256, checked_at: '2026-12-03T11:00:00Z', verdict: 'ready',
+    const article = inventory(root, { render: true }).articles[0];
+    return { schema_version: 1, url: article.url, content_sha256: article.content_sha256, render_sha256: article.render_sha256, checked_at: '2026-12-03T11:00:00Z', verdict: 'ready',
       checks: Object.fromEntries(['technical', 'semantic', 'visual', 'sources', 'discovery'].map(key => [key, { status: 'pass', evidence: `Observed ${key}` }])),
       brief: Object.fromEntries(['reader_question', 'contribution', 'discovery_routes', 'growth_contribution', 'next_step', 'owner', 'follow_up'].map(key => [key, `Specific ${key}`])) };
   };
   const approve = () => write('indexing/receipts.json', { schema_version: 1, receipts: [receipt()] });
-  return { root, write, row, receipt, approve };
+  return { root, write, row, page, receipt, approve };
 }
+const rendered = (root, value) => check(root, { now, render: true, ...value });
 test('all dated articles need review, including future schedules; null drafts do not', t => {
   const f = fixture(t);
   assert.equal(check(f.root, { now }).findings.length, 1);
@@ -39,29 +51,77 @@ test('all dated articles need review, including future schedules; null drafts do
   f.approve(); assert.deepEqual(check(f.root, { now }).findings, []);
   f.write('src/data/articles.json', [{ ...f.row, publishedAt: null }]);
   assert.deepEqual(check(f.root, { now }).findings, []);
+  assert.equal(inventory(f.root, { render: true }).articles[0].render_sha256, null);
 });
-test('a current receipt covers exact body, metadata, asset bytes and shared rendering inputs', t => {
+test('before the build a receipt binds the exact body, metadata and asset bytes, not shared source', t => {
   const f = fixture(t);
   const mutations = [
     () => f.write('content/articles/example.md', 'changed body\n![Evidence](/evidence.png)'),
     () => f.write('src/data/articles.json', [{ ...f.row, title: 'Changed metadata' }]),
     () => f.write('public/art.jpg', 'changed hero'),
     () => f.write('public/evidence.png', 'changed proof'),
-    () => f.write('src/lib/template.ts', 'changed renderer'),
-    () => f.write('public/fonts/face.woff2', 'changed font'),
   ];
-  for (const mutate of mutations) { f.approve(); assert.deepEqual(check(f.root, { now }).findings, []); mutate(); assert.equal(check(f.root, { now }).findings.length, 1); }
+  for (const mutate of mutations) { f.approve(); assert.deepEqual(check(f.root, { now }).findings, []); mutate(); assert.match(check(f.root, { now }).findings[0], /missing or stale/); }
+  f.approve();
+  for (const shared of [() => f.write('src/lib/template.ts', '// a comment\nexport const canonical = "https://hyperdrift.io";'), () => f.write('public/fonts/face.woff2', 'changed font'), () => f.write('package.json', { scripts: { build: 'next build' }, dependencies: { next: '15.5.29' } })]) {
+    shared(); assert.deepEqual(check(f.root, { now }).findings, []); assert.deepEqual(rendered(f.root).findings, []);
+  }
+});
+test('after the build a receipt binds the rendered page, share image and discovery facts', t => {
+  const f = fixture(t);
+  const mutations = [
+    () => f.page({ text: 'Useful answer for every founder' }),
+    () => f.page({ author: 'Hyperdrift' }),
+    () => f.page({ robots: 'noindex, follow' }),
+    () => f.write('.next/server/app/robots.txt.body', 'User-Agent: *\nAllow: /\nDisallow: /articles/\n'),
+    () => f.write('.next/server/app/robots.txt.body', 'User-Agent: *\nAllow: /\n\nUser-Agent: Googlebot\nDisallow: /articles/example$\n'),
+    () => f.write('.next/server/app/sitemap.xml.body', '<urlset></urlset>'),
+    () => f.write('.next/server/app/articles/example.meta', { headers: { 'x-robots-tag': 'noindex' } }),
+    () => f.write('.next/routes-manifest.json', { headers: [{ source: '/articles/:slug', regex: '^/articles(?:/([^/]+?))(?:/)?$', headers: [{ key: 'X-Robots-Tag', value: 'noindex' }] }] }),
+    () => f.write('.next/server/app/articles/example/opengraph-image.body', 'swapped card'),
+  ];
+  for (const mutate of mutations) {
+    f.page(); f.write('.next/server/app/robots.txt.body', 'User-Agent: *\nAllow: /\nDisallow: /api\n');
+    f.write('.next/server/app/sitemap.xml.body', '<urlset><url><loc>https://hyperdrift.io/articles/example</loc></url></urlset>');
+    f.write('.next/server/app/articles/example.meta', { headers: {} }); f.write('.next/routes-manifest.json', { headers: [] });
+    f.write('.next/server/app/articles/example/opengraph-image.body', 'card');
+    f.approve(); assert.deepEqual(rendered(f.root).findings, []);
+    mutate();
+    assert.deepEqual(check(f.root, { now }).findings, []);
+    assert.match(rendered(f.root).findings[0], /differ from the reviewed render/);
+    assert.throws(() => seal(f.root, { now }), /differ from the reviewed render/);
+  }
+});
+test('a fresh build with new chunk names but the same render keeps its receipt', t => {
+  const f = fixture(t); f.approve();
+  const first = inventory(f.root, { render: true }).articles[0].render_sha256;
+  f.page(); f.write('.next/BUILD_ID', 'another-build');
+  assert.equal(inventory(f.root, { render: true }).articles[0].render_sha256, first);
+  assert.deepEqual(rendered(f.root).findings, []);
+});
+test('a dated article without its prerendered page or share image stops the seal', t => {
+  const f = fixture(t); f.approve();
+  rmSync(join(f.root, '.next/server/app/articles/example/opengraph-image.body'));
+  assert.throws(() => seal(f.root, { now }), /share image \/articles\/example\/opengraph-image is not prerendered/);
+  assert.throws(() => inventory(f.root, { render: true }), /not prerendered/);
+  f.write('.next/server/app/articles/example/opengraph-image.body', 'card');
+  rmSync(join(f.root, '.next/server/app/articles/example.html'));
+  assert.throws(() => seal(f.root, { now }), /example: rendered page .* is not prerendered/);
 });
 test('only verified exact existing public fingerprints are grandfathered', t => {
-  const f = fixture(t), article = inventory(f.root).articles[0];
-  f.write('indexing/baseline.json', { schema_version: 1, entries: [{ url: article.url, content_sha256: article.content_sha256, template_sha256: article.template_sha256, observed_at: '2026-12-02T09:00:00Z', evidence: 'Live canonical returned 200; source revision verified', source_revision: 'abc123' }] });
+  const f = fixture(t), article = inventory(f.root, { render: true }).articles[0];
+  f.write('indexing/baseline.json', { schema_version: 1, entries: [{ url: article.url, content_sha256: article.content_sha256, render_sha256: article.render_sha256, observed_at: '2026-12-02T09:00:00Z', evidence: 'Live canonical returned 200; source revision verified', source_revision: 'abc123' }] });
   assert.equal(check(f.root, { now }).coverage[0].status, 'existing_public');
+  assert.equal(rendered(f.root).coverage[0].status, 'existing_public');
+  f.page({ text: 'A render the baseline never saw' });
+  assert.match(rendered(f.root).findings[0], /differ from the reviewed render/);
+  f.page();
   f.write('src/data/articles.json', []);
   assert.match(check(f.root, { now }).findings[0], /previously public article absent/);
   f.write('src/data/articles.json', [{ ...f.row, publishedAt: null }]);
   assert.match(check(f.root, { now }).findings[0], /no longer public/);
   f.write('src/data/articles.json', [{ ...f.row, publishedAt: '2027-01-01T09:00:00Z' }]);
-  const future = inventory(f.root).articles[0];
+  const future = { ...inventory(f.root).articles[0], render_sha256: article.render_sha256 };
   f.write('indexing/baseline.json', { schema_version: 1, entries: [{ ...future, observed_at: '2026-12-02T09:00:00Z', evidence: 'Date alone is insufficient', source_revision: 'abc123' }] });
   assert.match(check(f.root, { now }).findings[0], /no longer public/);
 });
@@ -116,25 +176,25 @@ test('the CLI refuses review builds on the release builder and preview artifacts
 
 test('a release cannot add its own grandfathered article to the trusted baseline', t => {
   const f = fixture(t), trustedBaselineSha256 = sha256(readFileSync(join(f.root, 'indexing/baseline.json')));
-  const article = inventory(f.root).articles[0];
+  const article = inventory(f.root, { render: true }).articles[0];
   f.write('indexing/baseline.json', { schema_version: 1, entries: [{ ...article, observed_at: '2026-12-02T09:00:00Z', evidence: 'Self-declared observation', source_revision: 'abc123' }] });
   assert.match(runCheck(f.root, { now, trustedBaselineSha256 }).findings[0], /differs from the trusted release policy/);
   assert.throws(() => runSeal(f.root, { now, trustedBaselineSha256 }), /trusted release policy/);
 });
-test('a dependency maintenance amendment requires a new external pin and preserves existing-public status', t => {
-  const f = fixture(t), article = inventory(f.root).articles[0];
-  const entry = { url: article.url, content_sha256: article.content_sha256, template_sha256: article.template_sha256,
+test('a render amendment requires a new external pin and preserves existing-public status', t => {
+  const f = fixture(t), article = inventory(f.root, { render: true }).articles[0];
+  const entry = { url: article.url, content_sha256: article.content_sha256, render_sha256: article.render_sha256,
     observed_at: '2026-12-02T09:00:00Z', source_revision: 'installed', evidence: 'Verified existing public page' };
   f.write('indexing/baseline.json', { schema_version: 1, entries: [entry] });
   const originalPin = sha256(readFileSync(join(f.root, 'indexing/baseline.json')));
   seal(f.root, { now });
-  f.write('package.json', { scripts: { build: 'next build' }, dependencies: { next: '15.5.29' } });
-  assert.match(runCheck(f.root, { now, trustedBaselineSha256: originalPin }).findings[0], /review missing or stale/);
-  const changed = inventory(f.root).articles[0];
-  f.write('indexing/baseline.json', { schema_version: 1, entries: [{ ...entry, template_sha256: changed.template_sha256 }],
-    maintenance: [{ previous_template_sha256: entry.template_sha256, evidence: 'Exact source and rendered preservation checked' }] });
+  f.page({ text: 'An approved ending under the field' });
+  assert.match(runCheck(f.root, { now, render: true, trustedBaselineSha256: originalPin }).findings[0], /differ from the reviewed render/);
+  const changed = inventory(f.root, { render: true }).articles[0];
+  f.write('indexing/baseline.json', { schema_version: 1, entries: [{ ...entry, render_sha256: changed.render_sha256 }],
+    maintenance: [{ previous_render_sha256: entry.render_sha256, evidence: 'Exact source and rendered comparison with live checked' }] });
   assert.match(runCheck(f.root, { now, trustedBaselineSha256: originalPin }).findings[0], /trusted release policy/);
-  const result = check(f.root, { now });
+  const result = rendered(f.root);
   assert.deepEqual(result.findings, []);
   assert.deepEqual(result.coverage, [{ url: article.url, status: 'existing_public' }]);
   assert.deepEqual(result.receipts.receipts, []);
