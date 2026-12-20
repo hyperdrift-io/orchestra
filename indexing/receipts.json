@@ -329,7 +329,13 @@
         ]
       },
       "release": "not_authorised_by_review",
-      "archon_run": "cb9ac46e-cf70-4a57-96fa-a278fc2fcec3"
+      "archon_run": "cb9ac46e-cf70-4a57-96fa-a278fc2fcec3",
+      "render_sha256": "d8a75faba5d3f906919ca692fa14e93febceef45b861ff9641dabe9b9774ff31",
+      "render_review": {
+        "previous_receipt_sha256": "2e1abfaebf4c9acea59605931bc2dbffa4e379cff82cc1314a7e572960ded968",
+        "evidence": "indexing/maintenance/render-binding-20261220/render-comparison.json",
+        "scope": "The validator now binds reviews to the render instead of the shared template fingerprint. This article's source, rendered page, share image and discovery facts match live and the reviewed release. See render-binding-20261220 in the baseline."
+      }
     },
     {
       "schema_version": 1,
@@ -471,6 +477,12 @@
         "previous_template_sha256": "cf072764ac007d334ca00452b67f6d3799c657bcf407ec794d05dd7092315747",
         "evidence": "indexing/maintenance/traction-opening-20261220/render-comparison.json",
         "scope": "The Traction example revision changed the shared fingerprint. The article source, public fingerprint and sharing image match the linked comparison. The new render also matches live. See traction-growth-20261220-template in the baseline."
+      },
+      "render_sha256": "a6b60e54fc6fc1a71ab65ee4f286669f144991fb583a54a4f2b0a54fb3701cf0",
+      "render_review": {
+        "previous_receipt_sha256": "5beb5dcb163de380b4a2f6ca5e9e71c1bc95477096bda5e71dad6ce30b5ce6b5",
+        "evidence": "indexing/maintenance/render-binding-20261220/render-comparison.json",
+        "scope": "The validator now binds reviews to the render instead of the shared template fingerprint. This article's source, rendered page, share image and discovery facts match live and the reviewed release. See render-binding-20261220 in the baseline."
       }
     },
     {
@@ -552,6 +564,12 @@
         "previous_template_sha256": "cf072764ac007d334ca00452b67f6d3799c657bcf407ec794d05dd7092315747",
         "evidence": "indexing/maintenance/traction-opening-20261220/render-comparison.json",
         "scope": "The Traction example revision changed the shared fingerprint. The article source, public fingerprint and sharing image match the linked comparison. The new render also matches live. See traction-growth-20261220-template in the baseline."
+      },
+      "render_sha256": "40a2bdc697c52d593b7061669ffa1b693822443a3b5ec51ee6240c550792242e",
+      "render_review": {
+        "previous_receipt_sha256": "afa05a70f905be5841c0609e5f2b530ccbeb87c8230000391c8b9d7ec2af7087",
+        "evidence": "indexing/maintenance/render-binding-20261220/render-comparison.json",
+        "scope": "The validator now binds reviews to the render instead of the shared template fingerprint. This article's source, rendered page, share image and discovery facts match live and the reviewed release. See render-binding-20261220 in the baseline."
       }
     },
     {
@@ -638,6 +656,12 @@
         "previous_template_sha256": "cf072764ac007d334ca00452b67f6d3799c657bcf407ec794d05dd7092315747",
         "evidence": "indexing/maintenance/traction-opening-20261220/render-comparison.json",
         "scope": "The Traction example revision changed the shared fingerprint. The article source, public fingerprint and sharing image match the linked comparison. The new render also matches live. See traction-growth-20261220-template in the baseline."
+      },
+      "render_sha256": "991e93f2fa1a67c699811a08a21e3ae0723e9538d6a3a599cbc48b72960d38ec",
+      "render_review": {
+        "previous_receipt_sha256": "48e86ebdf982ffd35264c2dec3e3d1e8c2f492050cd4be06b3e3c3d1975565a1",
+        "evidence": "indexing/maintenance/render-binding-20261220/render-comparison.json",
+        "scope": "The validator now binds reviews to the render instead of the shared template fingerprint. This article's source, rendered page, share image and discovery facts match live and the reviewed release. See render-binding-20261220 in the baseline."
       }
     },
     {
@@ -714,6 +738,12 @@
         "previous_template_sha256": "cf072764ac007d334ca00452b67f6d3799c657bcf407ec794d05dd7092315747",
         "evidence": "indexing/maintenance/traction-opening-20261220/render-comparison.json",
         "scope": "The Traction example revision changed the shared fingerprint. The article source, public fingerprint and sharing image match the linked comparison. The new render also matches live. See traction-growth-20261220-template in the baseline."
+      },
+      "render_sha256": "0628354e032696db738c69b219f77881668993167c0869afd0f75d195c3c4a67",
+      "render_review": {
+        "previous_receipt_sha256": "574848a34fe2ff70cd8c0b102ecdccaa80d8e9885811d42a0fa934d1e9208d28",
+        "evidence": "indexing/maintenance/render-binding-20261220/render-comparison.json",
+        "scope": "The validator now binds reviews to the render instead of the shared template fingerprint. This article's source, rendered page, share image and discovery facts match live and the reviewed release. See render-binding-20261220 in the baseline."
       }
     },
     {
@@ -790,6 +820,12 @@
         "previous_template_sha256": "cf072764ac007d334ca00452b67f6d3799c657bcf407ec794d05dd7092315747",
         "evidence": "indexing/maintenance/traction-opening-20261220/render-comparison.json",
         "scope": "The Traction example revision changed the shared fingerprint. The article source, public fingerprint and sharing image match the linked comparison. The new render also matches live. See traction-growth-20261220-template in the baseline."
+      },
+      "render_sha256": "b8db5d4cef84e2a372dab85c244a7e99b7d7948adb356ed075fe88449df6cd34",
+      "render_review": {
+        "previous_receipt_sha256": "8c5642ebe7e928c98f29887b1003044ca607e99c70996fbdbcebacb7ade52f8b",
+        "evidence": "indexing/maintenance/render-binding-20261220/render-comparison.json",
+        "scope": "The validator now binds reviews to the render instead of the shared template fingerprint. This article's source, rendered page, share image and discovery facts match live and the reviewed release. See render-binding-20261220 in the baseline."
       }
     }
   ]

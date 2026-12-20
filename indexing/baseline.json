@@ -39,7 +39,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "6f336aa3ff0b796d1c65276a6c31a92f72793bdb1dabac7fffe86b8e281af732"
     },
     {
       "url": "https://hyperdrift.io/articles/evidence-that-starts-work",
@@ -62,7 +63,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "54f7223cc9fa99ba03fc2164203e84834e15d726c10c34cf30efea4175f92e01"
     },
     {
       "url": "https://hyperdrift.io/articles/lakebase-vs-document-databases",
@@ -85,7 +87,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "cef58dcf307a2621bdde63486eba94a59cb10e55619bb236fd613466a1162e42"
     },
     {
       "url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse",
@@ -108,7 +111,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "0d3d6eb8a254bb2f8db6a9900bac81a321780902f48e33c39cf414bc863a4755"
     },
     {
       "url": "https://hyperdrift.io/articles/the-first-officer",
@@ -131,7 +135,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "e4700359c7688512fd33e70b5be6f36e4903facc7515acaab85ca62a9a854d84"
     },
     {
       "url": "https://hyperdrift.io/articles/is-ui-holding-us-back",
@@ -154,7 +159,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "de21169c815592b91134d71e862a725c32f7e9cfd9e4518caec7bf1e4c173dc9"
     },
     {
       "url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish",
@@ -179,7 +185,8 @@
           ]
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "1cd54fcf54094c6aff68f099c8267a23aec4c0793df5de9606697ebadf10545b"
     },
     {
       "url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page",
@@ -202,7 +209,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "3344c0c345afe719bf993942a9494fa07401d9ef6805c6be1360094e0a19b319"
     },
     {
       "url": "https://hyperdrift.io/articles/hands-free-app-control",
@@ -225,7 +233,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "2ea4e166119076f998a706885ca77a164033930e1a71a2353e9b11ff62a0a347"
     },
     {
       "url": "https://hyperdrift.io/articles/voice-through-mcp",
@@ -248,7 +257,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "202bb90dc610391c172be7509c4dcd83d2b3813921974dddf7ad785abe8fa241"
     },
     {
       "url": "https://hyperdrift.io/articles/future-ui-keep-your-place",
@@ -271,7 +281,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "d8a75faba5d3f906919ca692fa14e93febceef45b861ff9641dabe9b9774ff31"
     },
     {
       "url": "https://hyperdrift.io/articles/production-led-security-maintenance",
@@ -294,7 +305,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "761642082a6a62cdf151e70bc82853f89265d3471b414b4e0911002bd1b4d6bf"
     },
     {
       "url": "https://hyperdrift.io/articles/app-operations-after-launch",
@@ -317,7 +329,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "20d85b2289fe34d1002dc3e015c61b4584a22fd593ebe6bdee65d59ba93a581d"
     },
     {
       "url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action",
@@ -340,7 +353,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "335ddf4d5d1bfcc4b1dbf7bd6da0422dd3470ac8ee53a778d036bb2f42e7d335"
     },
     {
       "url": "https://hyperdrift.io/articles/dspy-reasoning-continuity",
@@ -363,7 +377,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "6a7bf24fe100b7a5943005fe6ac3c8850c96b8c7e9c30c514b81fcc685dabeed"
     },
     {
       "url": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id",
@@ -386,7 +401,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "26983c12e4d19f403085c8073ba0d21ee8257818f8ca9ad39df4697a2bcc5ffe"
     },
     {
       "url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance",
@@ -409,7 +425,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "release-main-20261217-founder-first-read"
+      "maintenance_id": "release-main-20261217-founder-first-read",
+      "render_sha256": "be2f611dca99d40fb44d1e4634076fc14bec15ae3c0e8ce02fef5c487aa23fcd"
     },
     {
       "url": "https://hyperdrift.io/articles/alignment-before-rules",
@@ -432,7 +449,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "5bf29966e81e11feb5210c786d427a4f1a42497f91131e5904139098169d5708"
     },
     {
       "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
@@ -455,7 +473,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "release-main-20261217-reverted"
+      "maintenance_id": "release-main-20261217-reverted",
+      "render_sha256": "2d50e57915e015762e7b82bd424956e493bacf4bb0ad33fc92bc278a0f892af7"
     },
     {
       "url": "https://hyperdrift.io/articles/too-much-eval-is-evil",
@@ -478,7 +497,8 @@
           "unmatched_examples": []
         }
       },
-      "maintenance_id": "fr-indexing-20261210"
+      "maintenance_id": "fr-indexing-20261210",
+      "render_sha256": "0340b082a26582b79643f67df650fce24f44a3b0fac3a7c53e0daf50dbd70912"
     }
   ],
   "maintenance": [
@@ -1581,6 +1601,46 @@
       "retained_review_receipts": 5,
       "semantic_fingerprints_equal": true,
       "render_normalisations": []
+    },
+    {
+      "id": "render-binding-20261220",
+      "observed_at": "2026-12-20T08:44:09.339527+00:00",
+      "purpose": "Bind the 20 baseline articles to their rendered page, share image and discovery facts (render_sha256) when the validator stops matching the shared template fingerprint.",
+      "authority": "hd-architect decided the render binding. For the 19 unchanged articles, the candidate render matches live in every compared field. For give-motivated-founders-a-fair-chance, the HD lead ruled on 20 December 2026, as on 17 December and without a paid indexing review, that the trial line under the field takes the amendment: Yann picked line A on 20 December, and he approved the first-read ending on 17 December. An independent review is required before infra pins the validator. Release requires separate approval.",
+      "candidate_source_revision": "3753ec55f08847b6ee96d093fc84722eb84b84c7",
+      "live_release": "orchestra-3a23a12eee42-20261220T0825",
+      "previous_baseline_sha256": "c66bb7b0ddd890444b3482f76a4024683d5ec41783eebeae90ad4fdc88d3e0c6",
+      "render_evidence": "indexing/maintenance/render-binding-20261220/render-comparison.json",
+      "articles": [
+        "agent-driven-ui-intelligence-and-action",
+        "alignment-before-rules",
+        "app-operations-after-launch",
+        "delegation-with-boundaries",
+        "dspy-reasoning-continuity",
+        "evidence-that-starts-work",
+        "future-ui-keep-your-place",
+        "give-motivated-founders-a-fair-chance",
+        "hands-free-app-control",
+        "is-ui-holding-us-back",
+        "lakebase-vs-document-databases",
+        "langchain-databricks-appkit-sse",
+        "open-agent-orchestration-upstream",
+        "opentelemetry-genai-conversation-id",
+        "production-led-security-maintenance",
+        "the-first-officer",
+        "too-much-eval-is-evil",
+        "voice-through-mcp",
+        "web-accessibility-can-people-finish",
+        "webmcp-actions-on-the-page"
+      ],
+      "article_count": 20,
+      "render_changes": [
+        {
+          "article": "give-motivated-founders-a-fair-chance",
+          "change": "Adds \"Seven-day trial. No payment details, no commitment.\" under the first-read field. The rest of the visible text, every link, anchor, meta tag, JSON-LD block, canonical, share image and discovery fact match live."
+        }
+      ],
+      "unchanged_render_comparison": "Visible text, links, anchors, alternates, all meta, public fingerprint, share-image bytes, robots access, sitemap presence and X-Robots-Tag match live; render_sha256 equals the live-source build."
     }
   ]
 }
