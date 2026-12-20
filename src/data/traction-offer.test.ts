@@ -72,14 +72,14 @@ describe('how Traction continues', () => {
     expect(await source('../app/llms.txt/route.ts')).not.toMatch(/sample first read/i);
   });
 
-  it('starts a direct visitor from their own app’s address and says the trial is free', async () => {
+  it('starts a direct visitor from their own app’s address and states the trial terms', async () => {
     for (const path of ['traction', 'how-it-works', 'partnership', 'hd-os-example'] as const) {
       const html = tractionHtml(path,'en','https://traction.hyperdrift.io/start');
       // The read is offered twice, each after the content that earns it: under the Traction tab's proposition and at the
       // end of How it works. Without the page's script the field still carries the address to the sign-up.
       expect(html.match(/<form class="app-read" data-app-read action="https:\/\/traction\.hyperdrift\.io\/start" method="get">/g)).toHaveLength(2);
       expect(html.match(/<input id="app-read-address" name="app" aria-label="Your app’s address" /g)).toHaveLength(1);
-      expect(html.match(/Free for seven days\. No payment details, no commitment\./g)).toHaveLength(2);
+      expect(html.match(/Seven-day trial\. No payment details, no commitment\./g)).toHaveLength(2);
       expect(html).not.toMatch(/<label for="app-read-address">/);
       expect(html).not.toMatch(/Trial Traction →/);
       const tab = html.slice(html.indexOf('id="traction"'), html.indexOf('id="how-it-works"'));

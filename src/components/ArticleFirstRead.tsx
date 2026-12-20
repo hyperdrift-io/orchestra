@@ -1,5 +1,6 @@
 import Script from 'next/script';
 import { startHref } from '@/data/traction-offer';
+import messages from '@/site/traction/messages.json';
 
 type Props = { id: string; title: string; invite?: string };
 
@@ -17,6 +18,7 @@ export function ArticleFirstRead({ id, title, invite }: Props) {
         <button className="btn primary" type="submit">Read my app →</button>
       </div>
     </form>
+    <p className="small" data-trial-line="">{messages.trialTerms.en}</p>
     <div className="app-read-result" data-app-read-result="" data-placement="article_door" role="status" aria-live="polite" hidden />
     <Script src="/assets/traction-site-read.js?v=3" strategy="afterInteractive" />
   </div>;
