@@ -43,6 +43,10 @@
     "en": "Ask what takes up most of the receptionist’s time. If it’s rescheduling appointments, you know what to show first on your new site.",
     "fr": "Qu’est-ce qui prend le plus de temps au secrétariat ? Si c’est le report des rendez-vous, voilà ce que la nouvelle page d’accueil pourrait montrer en premier."
   },
+  "howToGetStartedWithTraction": {
+    "en": "How to get started with Traction",
+    "fr": "Comment démarrer avec Traction"
+  },
   "exploreTractionSAiWorkflows": {
     "en": "Explore Traction’s AI workflows",
     "fr": "Découvrir comment les agents de Traction travaillent"
