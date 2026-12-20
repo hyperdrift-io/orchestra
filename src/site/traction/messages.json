@@ -16,20 +16,32 @@
     "fr": "HD OS"
   },
   "defaultEyebrow": {
-    "en": "Traction · A growth team for early-stage companies",
-    "fr": "Traction · Une équipe commerciale pour les jeunes entreprises"
+    "en": "Traction · A growth team for your app",
+    "fr": "Traction · Une équipe commerciale pour votre application"
   },
   "defaultTitle": {
-    "en": "Find the next customer for a promising product.",
-    "fr": "Trouver le prochain client d’un produit prometteur."
+    "en": "Who could use your app today?",
+    "fr": "À qui votre application serait-elle utile dès aujourd’hui ?"
   },
   "defaultLead": {
-    "en": "Traction’s AI Growth Manager helps small teams find potential customers, see why each might need their product and decide how to approach them.",
-    "fr": "Le Growth Manager IA de Traction aide les petites équipes à repérer des clients potentiels, à comprendre ce qui pourrait les intéresser et à choisir comment les aborder."
+    "en": "Start with a first impression of your website. During the trial, Traction finds potential customers, explains why they’re worth approaching and drafts an email for each one.",
+    "fr": "Traction donne un premier avis sur votre site. Pendant l’essai, l’équipe repère des clients potentiels, explique pourquoi les contacter et prépare un e-mail pour chacun."
   },
-  "howToGetStartedWithTraction": {
-    "en": "How to get started with Traction",
-    "fr": "Comment démarrer avec Traction"
+  "bookingExample": {
+    "en": "Example · A booking app",
+    "fr": "Exemple · Une application de prise de rendez-vous"
+  },
+  "clinicQuestion": {
+    "en": "What would you ask a clinic before rewriting your homepage?",
+    "fr": "Avant de refaire le site, quelle question poser à un cabinet médical ?"
+  },
+  "clinicContact": {
+    "en": "Traction spots a clinic that still takes bookings by phone. You choose whether to write and send the email yourself. The clinic and your draft stay together on your board, ready for follow-up.",
+    "fr": "Traction repère un cabinet qui prend encore les rendez-vous par téléphone. À vous de décider si vous souhaitez lui écrire et d’envoyer le message. La fiche du cabinet et le brouillon restent ensemble sur votre tableau pour faciliter la relance."
+  },
+  "clinicLearning": {
+    "en": "Ask what takes up most of the receptionist’s time. If it’s rescheduling appointments, you know what to show first on your new site.",
+    "fr": "Qu’est-ce qui prend le plus de temps au secrétariat ? Si c’est le report des rendez-vous, voilà ce que la nouvelle page d’accueil pourrait montrer en premier."
   },
   "exploreTractionSAiWorkflows": {
     "en": "Explore Traction’s AI workflows",
@@ -58,10 +70,6 @@
   "heroFilmCaption": {
     "en": "76 seconds. Recorded in Traction, on one of our apps renamed Yourapp. Analytics shows example data. The film refers to HD OS as Orchestra OS.",
     "fr": ""
-  },
-  "startWithYourApp": {
-    "en": "Start with your app",
-    "fr": "Tout commence par votre application"
   },
   "yourGrowthManagerReadsYourWebsiteAndSays": {
     "en": "Your Growth Manager reads your website and says what works, what’s in the way and the move to make first.",

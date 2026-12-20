@@ -3,7 +3,15 @@
 .traction-tabs a[aria-selected="true"] { color: var(--gold); border-bottom-color: var(--gold); }
 .traction-panel { min-width: 0; }
 .traction-panel[hidden] { display: none; }
-.traction-panel .hero { grid-template-columns: 1fr 1.15fr; }
+#traction .hero { display: block; padding-block: clamp(1.75rem, 4vw, 3.5rem) 1.4rem; border: 0; text-align: center; }
+#traction .hero h1 { max-width: 30ch; margin-inline: auto; font-size: clamp(2rem, 4vw, 3.5rem); }
+#traction .hero .lead { max-width: 64ch; margin: 1.1rem auto 0; text-wrap: pretty; }
+#traction .traction-read { display: block; padding-block: 0 2rem; }
+#traction .traction-read > div { max-width: 38rem; margin-inline: auto; }
+#traction .traction-read .small, #traction .trial-details > summary { text-align: center; }
+#traction .trial-details { margin-top: .7rem; padding: 0; border: 0; }
+.traction-example { display: grid; grid-template-columns: 1fr 1.15fr; gap: 36px; align-items: center; border-top: 1px solid var(--line); }
+.traction-tour-link { display: inline-block; margin-top: .8rem; }
 .traction-panel h1 { text-wrap: balance; }
 .traction-panel h2 { max-width: 29ch; text-wrap: balance; }
 .traction-panel h3 { line-height: 1.2; }
@@ -63,7 +71,7 @@
 #hd-os-example .os-exploration { margin-inline: auto; }
 @media (max-width: 800px) {
  .traction-tabs { gap: 1.25rem; flex-direction: row; flex-wrap: wrap; font-size: .85rem; }
- .traction-panel .hero, .partnership-ask, .partnership-why, .os-offer { grid-template-columns: 1fr; gap: 1.5rem; }
+ .traction-example, .partnership-ask, .partnership-why, .os-offer { grid-template-columns: 1fr; gap: 1.5rem; }
  .capabilities, .feature-grid { grid-template-columns: 1fr; gap: 1.5rem; }
  .traction-read { grid-template-columns: 1fr; gap: 1.25rem; }
  .film-chapters { flex-direction: row; font-size: .8rem; }

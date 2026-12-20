@@ -11,34 +11,9 @@
 <p class="eyebrow">{{copy:defaultEyebrow}}</p>
 <h1>{{copy:defaultTitle}}</h1>
 <p class="lead">{{copy:defaultLead}}</p>
-<p class="traction-more">
-<a href="{{link:/traction/how-it-works#outreach}}">{{copy:howToGetStartedWithTraction}} <span aria-hidden="true">→</span></a>
-<a href="{{link:/traction/how-it-works}}">{{copy:exploreTractionSAiWorkflows}} <span aria-hidden="true">→</span></a>
-</p>
 </div>
-<figure class="traction-film">
-<div class="film-player">
-<video controls playsinline preload="none" width="1920" height="1080" tabindex="0" poster="{{heroPoster}}" aria-label="{{copy:theTractionFilm}}">
-<source src="{{heroFilm}}" type="video/mp4">
-<track kind="captions" src="{{heroTrack}}" srclang="{{lang}}" label="{{copy:english}}">
-<a href="{{heroFilm}}">{{copy:openTheFilm}}</a>
-</video>
-<button class="film-play" type="button" hidden aria-label="{{copy:playTheTractionFilm}}">
-<img src="{{heroPoster}}" alt="" width="1920" height="1080">
-<span aria-hidden="true">
-</span>
-</button>
-</div>
-<p class="film-fallback" hidden>
-<a href="{{heroFilm}}">{{copy:openTheFilmDirectly}}</a>
-</p>{{heroCaption}}
-</figure>
 </section>
 <section class="traction-read" id="your-app">
-<div>
-<h2>{{copy:startWithYourApp}}</h2>
-<p>{{copy:yourGrowthManagerReadsYourWebsiteAndSays}}</p>
-</div>
 <div>
 <form class="app-read" data-app-read action="{{start}}" method="get">{{languageInput}}
 <div>
@@ -70,6 +45,37 @@
 </div>
 </div>
 </details>
+</section>
+<section class="traction-example">
+<div>
+<p class="eyebrow">{{copy:bookingExample}}</p>
+<h2>{{copy:clinicQuestion}}</h2>
+<p>{{copy:clinicContact}}</p>
+<p>{{copy:clinicLearning}}</p>
+<p class="traction-more">
+<a href="{{link:/traction/how-it-works}}">{{copy:exploreTractionSAiWorkflows}} <span aria-hidden="true">→</span></a>
+</p>
+</div>
+<div>
+<figure class="traction-film">
+<div class="film-player">
+<video controls playsinline preload="none" width="1920" height="1080" tabindex="0" poster="{{heroPoster}}" aria-label="{{copy:theTractionFilm}}">
+<source src="{{heroFilm}}" type="video/mp4">
+<track kind="captions" src="{{heroTrack}}" srclang="{{lang}}" label="{{copy:english}}">
+<a href="{{heroFilm}}">{{copy:openTheFilm}}</a>
+</video>
+<button class="film-play" type="button" hidden aria-label="{{copy:playTheTractionFilm}}">
+<img src="{{heroPoster}}" alt="" width="1920" height="1080">
+<span aria-hidden="true">
+</span>
+</button>
+</div>
+<p class="film-fallback" hidden>
+<a href="{{heroFilm}}">{{copy:openTheFilmDirectly}}</a>
+</p>{{heroCaption}}
+</figure>
+<a class="traction-tour-link" href="{{link:/traction/how-it-works#outreach}}">{{copy:watchTheOutreachWalkthrough}} <span aria-hidden="true">→</span></a>
+</div>
 </section>
 </article>
 <article class="traction-panel" id="how-it-works"{{visibility:how-it-works}}>
