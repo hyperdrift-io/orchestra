@@ -12,6 +12,7 @@ describe('Traction landing page',()=>{
         expect(index,step).toBeGreaterThan(previous);
         previous=index;
       }
+      expect(landing).toContain(lang==='fr'?'données d’exemple':'example data');
       expect(landing.indexOf('<a ')).toBeGreaterThan(landing.indexOf('id="trial"'));
     });
   }

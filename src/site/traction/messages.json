@@ -36,8 +36,8 @@
     "fr": "Avant de refaire le site, quelle question poser à un cabinet médical ?"
   },
   "clinicContact": {
-    "en": "Traction spots a clinic that still takes bookings by phone. You choose whether to write and send the email yourself. The clinic and your draft stay together on your board, ready for follow-up.",
-    "fr": "Traction repère un cabinet qui prend encore les rendez-vous par téléphone. À vous de décider si vous souhaitez lui écrire et d’envoyer le message. La fiche du cabinet et le brouillon restent ensemble sur votre tableau pour faciliter la relance."
+    "en": "Traction spots a clinic that still takes bookings by phone. You decide whether to send the draft. The clinic and your draft stay together on your board, ready for follow-up.",
+    "fr": "Traction repère un cabinet qui prend encore les rendez-vous par téléphone. Vous décidez si vous envoyez le message. La fiche du cabinet et le brouillon restent ensemble sur votre tableau pour faciliter la relance."
   },
   "clinicLearning": {
     "en": "Ask what takes up most of the receptionist’s time. If it’s rescheduling appointments, you know what to show first on your new site.",
@@ -73,7 +73,7 @@
   },
   "heroFilmCaption": {
     "en": "76 seconds. Recorded in Traction, on one of our apps renamed Yourapp. Analytics shows example data. The film refers to HD OS as Orchestra OS.",
-    "fr": ""
+    "fr": "Les données présentées dans cette vidéo sont des données d’exemple."
   },
   "yourGrowthManagerReadsYourWebsiteAndSays": {
     "en": "Your Growth Manager reads your website and says what works, what’s in the way and the move to make first.",
