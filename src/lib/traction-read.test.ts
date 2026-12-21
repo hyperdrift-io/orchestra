@@ -44,3 +44,24 @@ describe('a visitor’s own read', () => {
     expect(await visitorRead('https://example.com')).toEqual({ state: 'refused', reason: 'unavailable' });
   });
 });
+
+describe('explicit first read', () => {
+  it('only starts work on request and keeps the invitation scope and language when polling', async () => {
+    const { liveRead } = await import('./traction-read');
+    const url = 'https://example.fr/app';
+    answer({ state: 'running', scope: 'invitation', url });
+    await liveRead(url, true, 'fr');
+    await liveRead(url, true, 'fr', true);
+    await liveRead(url, true, 'fr');
+    expect(vi.mocked(fetch).mock.calls.map(([, init]) => init?.method)).toEqual(['GET', 'POST', 'GET']);
+    const expected = { url, scope: 'invitation', language: 'fr' };
+    expect(Object.fromEntries(new URL(String(vi.mocked(fetch).mock.calls[0][0])).searchParams)).toEqual(expected);
+    expect(JSON.parse(String(vi.mocked(fetch).mock.calls[1][1]?.body))).toEqual(expected);
+  });
+  it('keeps a public status poll read-only even on a cache miss', async () => {
+    answer({ ok: false }, 404);
+    await visitorRead('https://example.com', undefined, false);
+    expect(fetch).toHaveBeenCalledTimes(1);
+    expect(fetch).toHaveBeenCalledWith(expect.stringContaining('/api/read?url='), expect.objectContaining({ method: 'GET' }));
+  });
+});

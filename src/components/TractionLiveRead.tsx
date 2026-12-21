@@ -18,11 +18,24 @@ const Check = () => <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden=
 export function TractionLiveRead({ token, product, host, initial, door, reviewedHref, language }: { token: string; product: string; host: string; initial?: LiveRead; door: ReactNode; reviewedHref?: string | undefined; language?: InvitationLanguage | undefined }) {
   const t = invitationWords(language);
   const [live, setLive] = useState<LiveRead | undefined>(initial);
-  const [attempt, setAttempt] = useState(0);
-  const done = live?.state === 'ready' || live?.state === 'failed';
+  const [starting, setStarting] = useState(false);
+  async function start() {
+    setStarting(true);
+    try {
+      const response = await fetch('/api/traction/read', {
+        method: 'POST', body: token, headers: { 'x-read-intent': 'start' }, cache: 'no-store',
+      });
+      if (!response.ok) throw new Error('Read unavailable');
+      setLive(await response.json() as LiveRead);
+    } catch {
+      setLive({ state: 'failed', reading: [] });
+    } finally { setStarting(false); }
+  }
+  const active = live?.state === 'queued' || live?.state === 'running';
+
 
   useEffect(() => {
-    if (done) return;
+    if (!active) return;
     let stopped = false;
     let tries = 0;
     let timer: ReturnType<typeof setTimeout>;
@@ -41,19 +54,19 @@ export function TractionLiveRead({ token, product, host, initial, door, reviewed
       if (tries < GIVE_UP_AFTER) timer = setTimeout(ask, EVERY_MS);
       else setLive({ state: 'failed', reading: [] });
     };
-    timer = setTimeout(ask, initial ? EVERY_MS : 0);
+    timer = setTimeout(ask, EVERY_MS);
     return () => { stopped = true; clearTimeout(timer); };
-  }, [done, initial, token, attempt]);
+  }, [active, token]);
 
-  const read = live?.read;
+  if (!live || (reviewedHref && live.state === 'failed')) return <section id="read" data-start="" data-live={live ? 'failed' : 'idle'}>
+    {live && <p role="status">{t.failedTitle(host)}</p>}
+    <button type="button" data-primary="" onClick={start} disabled={starting}>{starting ? t.reading : live ? t.checkAgain : t.requestRead}</button>
+  </section>;
+  const read = live.read;
   const readyDoor = reviewedHref ? live?.digest && <div id="your-board" data-start="" data-placement="invitation_door" data-journey="contact">
     <TractionStartLink href={reviewedHref} invite={token} readDigest={live.digest}>{t.open(product)}</TractionStartLink>
     <p>{t.doorReady}</p>
   </div> : door;
-  if (reviewedHref && live?.state === 'failed') return <section id="read" data-live="failed">
-    <p role="status">{t.failedTitle(host)}</p>
-    <button onClick={() => { setLive(undefined); setAttempt(n => n + 1); }}>{t.checkAgain}</button>
-  </section>;
   if (live?.state === 'failed') {
     return <>{door}<section id="read" data-journey="read" data-live="failed" aria-label={t.readLabel(product)}>
       <p data-read-note="">{live.blocked ? t.blocked(host) : t.unfinished}</p>

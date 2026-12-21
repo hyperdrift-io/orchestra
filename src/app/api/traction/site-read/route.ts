@@ -19,6 +19,6 @@ export async function POST(request: Request) {
   const url = visitorAddress(input && typeof input === 'object' ? (input as { url?: unknown }).url : undefined);
   if (!url) return Response.json({ state: 'refused', reason: 'address' }, { status: 400, headers });
   const language = input && typeof input === 'object' && 'language' in input && input.language === 'fr' ? 'fr' : undefined;
-  const read = await visitorRead(url,language);
+  const read = await visitorRead(url, language, request.headers.get('x-read-intent') === 'start');
   return Response.json(read, { status: read.state === 'refused' ? (read.reason === 'paused' ? 429 : read.reason === 'address' ? 400 : 503) : 200, headers });
 }

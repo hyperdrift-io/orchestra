@@ -34,11 +34,14 @@ export type LiveRead = {
 type Asked = { refused: 'paused' | 'address' | 'unavailable' } | { read: LiveRead };
 
 /** One request to Traction's read, with why it was refused when it was: a paused day, an address that is not a site. */
-async function ask(url: string, language?: 'fr', invitation = false): Promise<Asked> {
+async function ask(url: string, language?: 'fr', invitation = false, start = false): Promise<Asked> {
   if (process.env.MIGRATION_PREVIEW === 'true') return { refused: 'unavailable' };
   try {
-    const response = await fetch(`${tractionOrigin()}/api/read`, {
-      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url, ...(invitation && {scope: 'invitation'}), ...(language ? {language} : {}) }),
+    const fields = { url, ...(invitation ? { scope: 'invitation' } : {}), ...(language ? { language } : {}) };
+    // A page render or status poll can only observe an existing read.
+    const endpoint = `${tractionOrigin()}/api/read`;
+    const response = await fetch(start ? endpoint : `${endpoint}?${new URLSearchParams(fields)}`, {
+      ...(start ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(fields) } : { method: 'GET' }),
       cache: 'no-store', signal: AbortSignal.timeout(8000),
     });
     const body: unknown = await response.json();
@@ -65,8 +68,8 @@ async function ask(url: string, language?: 'fr', invitation = false): Promise<As
   }
 }
 
-export async function liveRead(url: string, invitation = false, language?: 'en' | 'fr'): Promise<LiveRead | undefined> {
-  const asked = await ask(url, language === 'fr' ? 'fr' : undefined, invitation);
+export async function liveRead(url: string, invitation = false, language?: 'en' | 'fr', start = false): Promise<LiveRead | undefined> {
+  const asked = await ask(url, language === 'fr' ? 'fr' : undefined, invitation, start);
   return 'read' in asked ? asked.read : undefined;
 }
 
@@ -90,8 +93,8 @@ export function visitorAddress(raw: unknown): string | undefined {
   } catch { return; }
 }
 
-export async function visitorRead(url: string, language?: 'fr'): Promise<VisitorRead> {
-  const asked = await ask(url, language);
+export async function visitorRead(url: string, language?: 'fr', start = true): Promise<VisitorRead> {
+  const asked = await ask(url, language, false, start);
   if ('refused' in asked) return { state: 'refused', reason: asked.refused };
   const { state, site, reading, read, blocked } = asked.read;
   if (state === 'ready' && read) return { state, ...(site ? { site } : {}), lines: read.findings.map(({ label, headline }) => ({ label, headline })) };

@@ -9,7 +9,7 @@ import type { LiveRead } from '@/lib/traction-read';
 /**
  * The page a personal invitation lands on, in the order a founder decides: their own product first, as three lines
  * of the read, then one door, their own board. The findings in full follow, then what we would do together and the
- * same door again. With the app's address, the read is made as they land and the board opens on it; an older entry
+ * same door again. With the app's address, the read starts on request and the board opens on it; an older entry
  * shows the read prepared for it, or offers one by reply. The page, its read and the door speak the entry's language.
  */
 export function TractionInvitation({ invitation, token, live }: { invitation: Invitation; token: string; live?: LiveRead }) {

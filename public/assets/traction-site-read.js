@@ -30,7 +30,7 @@ document.querySelectorAll('[data-app-read]').forEach(readForm => {
   const ask = async (address, mine, tries = 0) => {
     let answer;
     try {
-      const response = await fetch('/api/traction/site-read', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url: address, ...(french ? {language:'fr'} : {}) }), cache: 'no-store' });
+      const response = await fetch('/api/traction/site-read', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-read-intent': tries ? 'status' : 'start' }, body: JSON.stringify({ url: address, ...(french ? {language:'fr'} : {}) }), cache: 'no-store' });
       answer = await response.json();
     } catch { answer = { state: 'refused', reason: 'unavailable' }; }
     if (mine !== run) return;
@@ -40,7 +40,7 @@ document.querySelectorAll('[data-app-read]').forEach(readForm => {
       const list = el('ol');
       for (const line of answer.lines) { const item = el('li'); item.append(el('span', french ? (labels[line.label] || line.label) : line.label), el('strong', line.headline)); list.append(item); }
       show(el('p', french ? `Premier avis sur ${host}` : `First read of ${host}`, { class: 'app-read-title' }), list, door(address, french ? 'Retrouver cet avis dans mon tableau →' : 'Open my board on this read →'),
-        el('p', french ? 'L’avis complet et ses sources figurent dans votre tableau.' : 'Your board holds the read in full, with its sources.', { class: 'small' }));
+        el('p', french ? 'Votre adresse e-mail vous donne accès au tableau et aux sources. Vous pouvez y préciser votre clientèle. Confirmez votre adresse pour lancer la recherche incluse dans l’essai.' : 'Enter your email to open your board and see the sources. You can correct who you want to reach. Confirm your email to start your trial search.', { class: 'small' }));
       return rest();
     }
     if ((answer.state === 'queued' || answer.state === 'running') && tries < 180) {
@@ -57,9 +57,9 @@ document.querySelectorAll('[data-app-read]').forEach(readForm => {
     }
     const paused = answer.state === 'refused' && answer.reason === 'paused';
     tell(paused ? 'paused' : 'failed');
-    show(el('p', paused ? (french ? 'Tous les avis disponibles pour aujourd’hui ont été demandés. Votre tableau préparera le vôtre à son ouverture.' : 'We’ve made all of today’s reads from this page. Your board makes yours when it opens.')
-      : answer.blocked ? (french ? `${host} n’a pas autorisé la lecture de ses pages. Votre tableau relancera l’avis à son ouverture.` : `${host} didn’t let us read it just now. Your board reads it again when it opens.`)
-        : (french ? 'Le premier avis n’a pas abouti. Votre tableau le relancera à son ouverture.' : 'We couldn’t finish the read just now. Your board makes it again when it opens.')),
+    show(el('p', paused ? (french ? 'Tous les avis disponibles pour aujourd’hui ont été demandés. Votre tableau reste accessible.' : 'We’ve made all of today’s reads from this page. You can still open your board.')
+      : answer.blocked ? (french ? `${host} n’a pas autorisé la lecture de ses pages. Vous pourrez réessayer depuis votre tableau.` : `${host} didn’t let us read it just now. You can try again from your board.`)
+        : (french ? 'Le premier avis n’a pas abouti. Vous pourrez réessayer depuis votre tableau.' : 'We couldn’t finish the read just now. You can try again from your board.')),
       door(address, french ? 'Commencer mon essai →' : 'Start my trial →'));
     rest();
   };

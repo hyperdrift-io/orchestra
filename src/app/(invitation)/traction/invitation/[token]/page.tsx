@@ -1,7 +1,7 @@
 import type { Metadata } from 'next/types';
 import { notFound } from 'next/navigation';
 import { TractionInvitation } from '@/components/TractionInvitation';
-import { tractionInvitation } from '@/lib/traction-invitations';
+import { reviewedDigest, tractionInvitation } from '@/lib/traction-invitations';
 import { liveRead } from '@/lib/traction-read';
 import { websiteOpenGraph } from '@/lib/share-metadata';
 import { invitationWords } from '@/data/traction-invitation-copy';
@@ -30,7 +30,10 @@ export default async function InvitationPage({ params }: { params: Promise<{ tok
   const { token } = await params;
   const invitation = await tractionInvitation(token);
   if (!invitation) notFound();
-  // The read starts as the founder lands; the page then follows it.
-  const live = invitation.url && !invitation.readDigest ? await liveRead(invitation.url, false, invitation.language) : undefined;
+  const personal = invitation.variant === 'first_read_on_open_v1';
+  const live = invitation.url && (!invitation.readDigest || personal)
+    ? await liveRead(invitation.url, personal, invitation.language) : undefined;
+  if (personal && invitation.url && live?.read)
+    live.digest = reviewedDigest(invitation.product, invitation.url, live.read);
   return <><TractionInvitation invitation={invitation} token={token} live={live} /></>;
 }

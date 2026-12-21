@@ -18,6 +18,6 @@ export function ArticleFirstRead({ id, title, invite }: Props) {
       </div>
     </form>
     <div className="app-read-result" data-app-read-result="" data-placement="article_door" role="status" aria-live="polite" hidden />
-    <Script src="/assets/traction-site-read.js?v=3" strategy="afterInteractive" />
+    <Script src="/assets/traction-site-read.js?v=5" strategy="afterInteractive" />
   </div>;
 }

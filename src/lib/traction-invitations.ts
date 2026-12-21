@@ -34,7 +34,7 @@ export type TractionInvitation = {
   audience?: string;
   read?: FirstRead;
   readDigest?: string;
-  /** The app's own address, https only. With it, the page reads the app when the founder lands (Traction's site read). */
+  /** The app's own address, https only. With it, the founder can request a first read (Traction's site read). */
   url?: string;
   /** Opaque per-person analytics reference (`c-` and eight hex digits); never a name. */
   ref?: string;
