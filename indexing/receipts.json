@@ -6,11 +6,11 @@
       "url": "https://hyperdrift.io/articles/future-ui-keep-your-place",
       "slug": "future-ui-keep-your-place",
       "content_sha256": "a326aafc02d493d3f40928a65d63d706f1e369d0848b76c1653f8639b251dfdc",
-      "template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
-      "manifest_sha256": "98b73ea854fd453aa38db1b6ac415dceaee67b4a4ff25a3f0b923fcd06925451",
+      "template_sha256": "2eb432eb4d447ec96930939c76275117dc8523e9e8fa34f972264c747676673e",
+      "manifest_sha256": "150b9ce76786d75c0ffc7addee562e065832ef56b33d0e1b09981affc1482f5d",
       "case_sha256": "da0cf3fee8deccae62952b6c1e83b1a80933d96b9d15b0fd6fedb63e22f63d8b",
-      "source_revision": "292f46fcc326010bfea3309026653103ff49007d",
-      "checked_at": "2026-12-17T03:14:07.129197+00:00",
+      "source_revision": "98282fb2d7dad0a61eef715eff2958f1991023ea",
+      "checked_at": "2026-12-21T20:30:17.739631+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -329,18 +329,26 @@
         ]
       },
       "release": "not_authorised_by_review",
-      "archon_run": "cb9ac46e-cf70-4a57-96fa-a278fc2fcec3"
+      "archon_run": "cb9ac46e-cf70-4a57-96fa-a278fc2fcec3",
+      "template_review": {
+        "previous_receipt_sha256": "2e1abfaebf4c9acea59605931bc2dbffa4e379cff82cc1314a7e572960ded968",
+        "previous_source_revision": "292f46fcc326010bfea3309026653103ff49007d",
+        "previous_manifest_sha256": "98b73ea854fd453aa38db1b6ac415dceaee67b4a4ff25a3f0b923fcd06925451",
+        "previous_template_sha256": "e221a5c65a50878f6929fd10314ad7f5edfb4c974701d995ad8568a0ace875e3",
+        "evidence": "indexing/maintenance/traction-onboarding-20261221/render-comparison.json",
+        "scope": "The customer requested first impression now starts on submission. All 25 public article fingerprints and sharing images match the live pages. The form uses the revised script."
+      }
     },
     {
       "schema_version": 1,
       "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
       "slug": "pinecone-weaviate-chroma-agent-retrieval",
       "content_sha256": "c2511d26220573013f0b8615326711123f8712c33425f4989e524ff009c4aa04",
-      "template_sha256": "5f44e7e3422475bb3931212abfc78efe42ded6a81cbf5dcc16a0a4d20363d795",
-      "manifest_sha256": "30fa00314e61785d893492302c2e3a0a753e5aed914f6e182589e98754d0f61b",
+      "template_sha256": "2eb432eb4d447ec96930939c76275117dc8523e9e8fa34f972264c747676673e",
+      "manifest_sha256": "150b9ce76786d75c0ffc7addee562e065832ef56b33d0e1b09981affc1482f5d",
       "case_sha256": "fb7d5c768d215eff782f17d02431b32f65e4de61df981b41d6565397af540f70",
-      "source_revision": "c0e84de0cc0f86466b71de52256a69b4c8256993",
-      "checked_at": "2026-12-20T08:19:16.854887+00:00",
+      "source_revision": "98282fb2d7dad0a61eef715eff2958f1991023ea",
+      "checked_at": "2026-12-21T20:30:17.739631+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -465,12 +473,12 @@
         "report_sha256": "ee3ab55467aa11122fb90b578ef7d2fd263646035e0d10e7fc7768272c5ec477"
       },
       "template_review": {
-        "previous_receipt_sha256": "9dbfddb256484a245295b4b971a4d6be9db09f3f2e80f6e3d47a42db08d0ca7e",
-        "previous_source_revision": "442c4cc3390343ee1c5d7320f40a4c6556a67d12",
-        "previous_manifest_sha256": "88e2489805634b85287ddfc945fe50377b6aa3ca340659614ab5363548a60513",
-        "previous_template_sha256": "cf072764ac007d334ca00452b67f6d3799c657bcf407ec794d05dd7092315747",
-        "evidence": "indexing/maintenance/traction-opening-20261220/render-comparison.json",
-        "scope": "The Traction example revision changed the shared fingerprint. The article source, public fingerprint and sharing image match the linked comparison. The new render also matches live. See traction-growth-20261220-template in the baseline."
+        "previous_receipt_sha256": "5beb5dcb163de380b4a2f6ca5e9e71c1bc95477096bda5e71dad6ce30b5ce6b5",
+        "previous_source_revision": "c0e84de0cc0f86466b71de52256a69b4c8256993",
+        "previous_manifest_sha256": "30fa00314e61785d893492302c2e3a0a753e5aed914f6e182589e98754d0f61b",
+        "previous_template_sha256": "5f44e7e3422475bb3931212abfc78efe42ded6a81cbf5dcc16a0a4d20363d795",
+        "evidence": "indexing/maintenance/traction-onboarding-20261221/render-comparison.json",
+        "scope": "The customer requested first impression now starts on submission. All 25 public article fingerprints and sharing images match the live pages. The form uses the revised script."
       }
     },
     {
@@ -478,10 +486,10 @@
       "url": "https://hyperdrift.io/articles/nvidia-rtx-3090-benchmarks",
       "slug": "nvidia-rtx-3090-benchmarks",
       "content_sha256": "1190cac57240c56595acd9a8c8bbe4f9fbdd07212121cea0fcea1865d302c3d0",
-      "template_sha256": "5f44e7e3422475bb3931212abfc78efe42ded6a81cbf5dcc16a0a4d20363d795",
-      "manifest_sha256": "30fa00314e61785d893492302c2e3a0a753e5aed914f6e182589e98754d0f61b",
-      "source_revision": "c0e84de0cc0f86466b71de52256a69b4c8256993",
-      "checked_at": "2026-12-20T08:19:16.854887+00:00",
+      "template_sha256": "2eb432eb4d447ec96930939c76275117dc8523e9e8fa34f972264c747676673e",
+      "manifest_sha256": "150b9ce76786d75c0ffc7addee562e065832ef56b33d0e1b09981affc1482f5d",
+      "source_revision": "98282fb2d7dad0a61eef715eff2958f1991023ea",
+      "checked_at": "2026-12-21T20:30:17.739631+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -546,12 +554,12 @@
       },
       "release": "not_authorised_by_review",
       "template_review": {
-        "previous_receipt_sha256": "0481f797e3b9855ecbc191f52df1307eb014104e5aa8f566fec1316ccf6de3cf",
-        "previous_source_revision": "442c4cc3390343ee1c5d7320f40a4c6556a67d12",
-        "previous_manifest_sha256": "88e2489805634b85287ddfc945fe50377b6aa3ca340659614ab5363548a60513",
-        "previous_template_sha256": "cf072764ac007d334ca00452b67f6d3799c657bcf407ec794d05dd7092315747",
-        "evidence": "indexing/maintenance/traction-opening-20261220/render-comparison.json",
-        "scope": "The Traction example revision changed the shared fingerprint. The article source, public fingerprint and sharing image match the linked comparison. The new render also matches live. See traction-growth-20261220-template in the baseline."
+        "previous_receipt_sha256": "afa05a70f905be5841c0609e5f2b530ccbeb87c8230000391c8b9d7ec2af7087",
+        "previous_source_revision": "c0e84de0cc0f86466b71de52256a69b4c8256993",
+        "previous_manifest_sha256": "30fa00314e61785d893492302c2e3a0a753e5aed914f6e182589e98754d0f61b",
+        "previous_template_sha256": "5f44e7e3422475bb3931212abfc78efe42ded6a81cbf5dcc16a0a4d20363d795",
+        "evidence": "indexing/maintenance/traction-onboarding-20261221/render-comparison.json",
+        "scope": "The customer requested first impression now starts on submission. All 25 public article fingerprints and sharing images match the live pages. The form uses the revised script."
       }
     },
     {
@@ -559,10 +567,10 @@
       "url": "https://hyperdrift.io/articles/nvidia-blender-windows-vs-linux",
       "slug": "nvidia-blender-windows-vs-linux",
       "content_sha256": "e9f0c678ffa66438af8c14839927b15a767483b0820b97ebe961e95dae84979a",
-      "template_sha256": "5f44e7e3422475bb3931212abfc78efe42ded6a81cbf5dcc16a0a4d20363d795",
-      "manifest_sha256": "30fa00314e61785d893492302c2e3a0a753e5aed914f6e182589e98754d0f61b",
-      "source_revision": "c0e84de0cc0f86466b71de52256a69b4c8256993",
-      "checked_at": "2026-12-20T08:19:16.854887+00:00",
+      "template_sha256": "2eb432eb4d447ec96930939c76275117dc8523e9e8fa34f972264c747676673e",
+      "manifest_sha256": "150b9ce76786d75c0ffc7addee562e065832ef56b33d0e1b09981affc1482f5d",
+      "source_revision": "98282fb2d7dad0a61eef715eff2958f1991023ea",
+      "checked_at": "2026-12-21T20:30:17.739631+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -632,12 +640,12 @@
       },
       "release": "not_authorised_by_review",
       "template_review": {
-        "previous_receipt_sha256": "950bab50788a47fd339069fda3e17c39d26b39f66aa3d98d9e6a09fcd80decd4",
-        "previous_source_revision": "442c4cc3390343ee1c5d7320f40a4c6556a67d12",
-        "previous_manifest_sha256": "88e2489805634b85287ddfc945fe50377b6aa3ca340659614ab5363548a60513",
-        "previous_template_sha256": "cf072764ac007d334ca00452b67f6d3799c657bcf407ec794d05dd7092315747",
-        "evidence": "indexing/maintenance/traction-opening-20261220/render-comparison.json",
-        "scope": "The Traction example revision changed the shared fingerprint. The article source, public fingerprint and sharing image match the linked comparison. The new render also matches live. See traction-growth-20261220-template in the baseline."
+        "previous_receipt_sha256": "48e86ebdf982ffd35264c2dec3e3d1e8c2f492050cd4be06b3e3c3d1975565a1",
+        "previous_source_revision": "c0e84de0cc0f86466b71de52256a69b4c8256993",
+        "previous_manifest_sha256": "30fa00314e61785d893492302c2e3a0a753e5aed914f6e182589e98754d0f61b",
+        "previous_template_sha256": "5f44e7e3422475bb3931212abfc78efe42ded6a81cbf5dcc16a0a4d20363d795",
+        "evidence": "indexing/maintenance/traction-onboarding-20261221/render-comparison.json",
+        "scope": "The customer requested first impression now starts on submission. All 25 public article fingerprints and sharing images match the live pages. The form uses the revised script."
       }
     },
     {
@@ -645,10 +653,10 @@
       "url": "https://hyperdrift.io/articles/nvidia-vram-test",
       "slug": "nvidia-vram-test",
       "content_sha256": "b7f4adb2cdab924c1ee883837f4792bbb241f35601317fe8a824499581caf015",
-      "template_sha256": "5f44e7e3422475bb3931212abfc78efe42ded6a81cbf5dcc16a0a4d20363d795",
-      "manifest_sha256": "30fa00314e61785d893492302c2e3a0a753e5aed914f6e182589e98754d0f61b",
-      "source_revision": "c0e84de0cc0f86466b71de52256a69b4c8256993",
-      "checked_at": "2026-12-20T08:19:16.854887+00:00",
+      "template_sha256": "2eb432eb4d447ec96930939c76275117dc8523e9e8fa34f972264c747676673e",
+      "manifest_sha256": "150b9ce76786d75c0ffc7addee562e065832ef56b33d0e1b09981affc1482f5d",
+      "source_revision": "98282fb2d7dad0a61eef715eff2958f1991023ea",
+      "checked_at": "2026-12-21T20:30:17.739631+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -708,12 +716,12 @@
       },
       "release": "not_authorised_by_review",
       "template_review": {
-        "previous_receipt_sha256": "6963153a498f739c8b6121757789874c31a9ca8138fe1c5e151cb95c685958b9",
-        "previous_source_revision": "442c4cc3390343ee1c5d7320f40a4c6556a67d12",
-        "previous_manifest_sha256": "88e2489805634b85287ddfc945fe50377b6aa3ca340659614ab5363548a60513",
-        "previous_template_sha256": "cf072764ac007d334ca00452b67f6d3799c657bcf407ec794d05dd7092315747",
-        "evidence": "indexing/maintenance/traction-opening-20261220/render-comparison.json",
-        "scope": "The Traction example revision changed the shared fingerprint. The article source, public fingerprint and sharing image match the linked comparison. The new render also matches live. See traction-growth-20261220-template in the baseline."
+        "previous_receipt_sha256": "574848a34fe2ff70cd8c0b102ecdccaa80d8e9885811d42a0fa934d1e9208d28",
+        "previous_source_revision": "c0e84de0cc0f86466b71de52256a69b4c8256993",
+        "previous_manifest_sha256": "30fa00314e61785d893492302c2e3a0a753e5aed914f6e182589e98754d0f61b",
+        "previous_template_sha256": "5f44e7e3422475bb3931212abfc78efe42ded6a81cbf5dcc16a0a4d20363d795",
+        "evidence": "indexing/maintenance/traction-onboarding-20261221/render-comparison.json",
+        "scope": "The customer requested first impression now starts on submission. All 25 public article fingerprints and sharing images match the live pages. The form uses the revised script."
       }
     },
     {
@@ -721,10 +729,10 @@
       "url": "https://hyperdrift.io/articles/nvidia-local-ai-windows-vs-linux",
       "slug": "nvidia-local-ai-windows-vs-linux",
       "content_sha256": "75e4f53b920679fc1fcfcb7c80afc7539551cb678b8e436670435cb3341b1067",
-      "template_sha256": "5f44e7e3422475bb3931212abfc78efe42ded6a81cbf5dcc16a0a4d20363d795",
-      "manifest_sha256": "30fa00314e61785d893492302c2e3a0a753e5aed914f6e182589e98754d0f61b",
-      "source_revision": "c0e84de0cc0f86466b71de52256a69b4c8256993",
-      "checked_at": "2026-12-20T08:19:16.854887+00:00",
+      "template_sha256": "2eb432eb4d447ec96930939c76275117dc8523e9e8fa34f972264c747676673e",
+      "manifest_sha256": "150b9ce76786d75c0ffc7addee562e065832ef56b33d0e1b09981affc1482f5d",
+      "source_revision": "98282fb2d7dad0a61eef715eff2958f1991023ea",
+      "checked_at": "2026-12-21T20:30:17.739631+00:00",
       "verdict": "ready",
       "checks": {
         "technical": {
@@ -784,12 +792,12 @@
       },
       "release": "not_authorised_by_review",
       "template_review": {
-        "previous_receipt_sha256": "f35278a3efce5c825d0bf57073005b172d07bbc0ef8f01c815d5e8318f407518",
-        "previous_source_revision": "442c4cc3390343ee1c5d7320f40a4c6556a67d12",
-        "previous_manifest_sha256": "88e2489805634b85287ddfc945fe50377b6aa3ca340659614ab5363548a60513",
-        "previous_template_sha256": "cf072764ac007d334ca00452b67f6d3799c657bcf407ec794d05dd7092315747",
-        "evidence": "indexing/maintenance/traction-opening-20261220/render-comparison.json",
-        "scope": "The Traction example revision changed the shared fingerprint. The article source, public fingerprint and sharing image match the linked comparison. The new render also matches live. See traction-growth-20261220-template in the baseline."
+        "previous_receipt_sha256": "8c5642ebe7e928c98f29887b1003044ca607e99c70996fbdbcebacb7ade52f8b",
+        "previous_source_revision": "c0e84de0cc0f86466b71de52256a69b4c8256993",
+        "previous_manifest_sha256": "30fa00314e61785d893492302c2e3a0a753e5aed914f6e182589e98754d0f61b",
+        "previous_template_sha256": "5f44e7e3422475bb3931212abfc78efe42ded6a81cbf5dcc16a0a4d20363d795",
+        "evidence": "indexing/maintenance/traction-onboarding-20261221/render-comparison.json",
+        "scope": "The customer requested first impression now starts on submission. All 25 public article fingerprints and sharing images match the live pages. The form uses the revised script."
       }
     }
   ]

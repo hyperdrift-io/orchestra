@@ -1,0 +1,259 @@
+{
+  "observed": "2026-12-21T20:30:17.739631+00:00",
+  "base": "9317591",
+  "template_after": "2eb432eb4d447ec96930939c76275117dc8523e9e8fa34f972264c747676673e",
+  "script_sha256": "46e19ef22f2a9978b01880aab8c721b880456bb2d55d996c7cd953c89eb2d89f",
+  "method": "Compared live with the preview build using growth.indexer.public_fingerprint and compared the live and local Open Graph image bytes. The first impression form now loads v5 and sends explicit intent on submission.",
+  "articles": [
+    {
+      "url": "https://hyperdrift.io/articles/delegation-with-boundaries",
+      "content_sha256": "fff7060ae4c5c25a78e66a4a85c3a626560c421d35adae04dbca206a88e87ad4",
+      "live": "1dcba3422d2d32ae403f7881dfd38e7664fb8d688bae744bef9f049ad32f038e",
+      "preview": "1dcba3422d2d32ae403f7881dfd38e7664fb8d688bae744bef9f049ad32f038e",
+      "image": "https://hyperdrift.io/articles/delegation-with-boundaries/opengraph-image?v=44cdd6384479",
+      "image_sha256": "d1f5d63f2ceac60fee60bdf9f24be2a305ecae962db8ef0225a374a087b24949",
+      "preview_image_sha256": "d1f5d63f2ceac60fee60bdf9f24be2a305ecae962db8ef0225a374a087b24949",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/evidence-that-starts-work",
+      "content_sha256": "c1706f0d42527e43d571732dd3030208b3a54ffb81614c4346cbc793880b517d",
+      "live": "536971275faff4c42cad3892d06a37f8ed976d2048a5ef9f37c148353472bd02",
+      "preview": "536971275faff4c42cad3892d06a37f8ed976d2048a5ef9f37c148353472bd02",
+      "image": "https://hyperdrift.io/articles/evidence-that-starts-work/opengraph-image?v=2fa7c5088250",
+      "image_sha256": "2129d61117fc4752b60a388e7807d5f5e82b917350c7039c7f3c3669ad60870b",
+      "preview_image_sha256": "2129d61117fc4752b60a388e7807d5f5e82b917350c7039c7f3c3669ad60870b",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/lakebase-vs-document-databases",
+      "content_sha256": "57ee561c378eea9afb2b507cbccaaa6b7bfc479716188e6d2d05167e0a4187f5",
+      "live": "bd7c76c870d59f9766f26142eae33a0fc6177a8cecf9d268f88804879d3096c4",
+      "preview": "bd7c76c870d59f9766f26142eae33a0fc6177a8cecf9d268f88804879d3096c4",
+      "image": "https://hyperdrift.io/articles/lakebase-vs-document-databases/opengraph-image?v=6b9684ef7acb",
+      "image_sha256": "ed14bf0a7fe9a5356ef93f4fdabe3090875d8dcf8db641d0856b9fd8ae956505",
+      "preview_image_sha256": "ed14bf0a7fe9a5356ef93f4fdabe3090875d8dcf8db641d0856b9fd8ae956505",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse",
+      "content_sha256": "e346585b04d4395c9f5935641cbd008d8bb78c6afbcc3ca49f082414bd7d000d",
+      "live": "35ba4783f36d231d78cb78cfd87f145a27430ce563fb61f03fb914ddba459e05",
+      "preview": "35ba4783f36d231d78cb78cfd87f145a27430ce563fb61f03fb914ddba459e05",
+      "image": "https://hyperdrift.io/articles/langchain-databricks-appkit-sse/opengraph-image?v=bdc75d4ee210",
+      "image_sha256": "efd9ceb04888ac6535bfa2565968e447e89748879e137519ef22c9e02826324c",
+      "preview_image_sha256": "efd9ceb04888ac6535bfa2565968e447e89748879e137519ef22c9e02826324c",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/the-first-officer",
+      "content_sha256": "f25906bfe7082ad8e923752e6d03b811a4d8181bcf36b3d447d659c481e2b57f",
+      "live": "deef45c11ca4b9e0d3fd3d9012ef6dd0b11c8d057c1f75161d5c8588d0ebdfd8",
+      "preview": "deef45c11ca4b9e0d3fd3d9012ef6dd0b11c8d057c1f75161d5c8588d0ebdfd8",
+      "image": "https://hyperdrift.io/articles/the-first-officer/opengraph-image?v=a901cad70f17",
+      "image_sha256": "71848463a9d459e170033bcb32a35cbfbb1d9f742aa10af645668d6742564482",
+      "preview_image_sha256": "71848463a9d459e170033bcb32a35cbfbb1d9f742aa10af645668d6742564482",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/is-ui-holding-us-back",
+      "content_sha256": "62f74985bb80909aa492b80d4e15c7352c4659efbfa5b3afc91047267bccdd1f",
+      "live": "a82f86c4be6b369bd78faf413145292c87566907f1dbdfa238161eaa22ee7db2",
+      "preview": "a82f86c4be6b369bd78faf413145292c87566907f1dbdfa238161eaa22ee7db2",
+      "image": "https://hyperdrift.io/articles/is-ui-holding-us-back/opengraph-image?v=4809e762b5a1",
+      "image_sha256": "fea219acbc49190b068985af6a596919a651e3f299e200d925829a15df5cfe92",
+      "preview_image_sha256": "fea219acbc49190b068985af6a596919a651e3f299e200d925829a15df5cfe92",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/web-accessibility-can-people-finish",
+      "content_sha256": "141b52755003789a3ae6b91930cdfa222612de29c1841135ab089c6903d1ee62",
+      "live": "32f8d2268aa7b98895a8f9d45861ef599aa22eb1af5082958e77639aff52b624",
+      "preview": "32f8d2268aa7b98895a8f9d45861ef599aa22eb1af5082958e77639aff52b624",
+      "image": "https://hyperdrift.io/articles/web-accessibility-can-people-finish/opengraph-image?v=52aec8a77aff",
+      "image_sha256": "c6d2d45fbdd54de3f79025991fa02b1b1a17dd59cc28540008198039c1155d04",
+      "preview_image_sha256": "c6d2d45fbdd54de3f79025991fa02b1b1a17dd59cc28540008198039c1155d04",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/webmcp-actions-on-the-page",
+      "content_sha256": "5c7ab3a5238987d8602bd8481adb1cb6e620826c0c5393ba44c76947a10a18b6",
+      "live": "2f6af0844c4d8495e12f604969874204ef38a8625e57a755ca6d25f84a2faa4b",
+      "preview": "2f6af0844c4d8495e12f604969874204ef38a8625e57a755ca6d25f84a2faa4b",
+      "image": "https://hyperdrift.io/articles/webmcp-actions-on-the-page/opengraph-image?v=a35d88a4ed8d",
+      "image_sha256": "9b320f2ba152f11620857094b54174e69df7ce2cf8cb008c52b9587069112141",
+      "preview_image_sha256": "9b320f2ba152f11620857094b54174e69df7ce2cf8cb008c52b9587069112141",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/hands-free-app-control",
+      "content_sha256": "08f95a9b0f10b9986d05e5b396c782239ae1df110e5ede7e08366db69971ec7f",
+      "live": "894314673b3a5fccfe1be437cd3bc2365311d5cfd0f083152fc40e4f05d18fc5",
+      "preview": "894314673b3a5fccfe1be437cd3bc2365311d5cfd0f083152fc40e4f05d18fc5",
+      "image": "https://hyperdrift.io/articles/hands-free-app-control/opengraph-image?v=ee37b8ed0f1c",
+      "image_sha256": "a4c609890d75a5bb37046b577aee8cf749429989ca018e7f05186f3777d153ce",
+      "preview_image_sha256": "a4c609890d75a5bb37046b577aee8cf749429989ca018e7f05186f3777d153ce",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/voice-through-mcp",
+      "content_sha256": "a063525a3c6c01f298e80cb9af8bb86b68b793bc0e20cb1755a21fdad94e95db",
+      "live": "a28cdad06086174c874fd3f78edf73579fb9d4a65e5c17539eef6127d2d42b4d",
+      "preview": "a28cdad06086174c874fd3f78edf73579fb9d4a65e5c17539eef6127d2d42b4d",
+      "image": "https://hyperdrift.io/articles/voice-through-mcp/opengraph-image?v=15d31a3c4606",
+      "image_sha256": "c8ecf555f805d890c2cb406d141f711fcdb853e806796fca0619b93d589f5974",
+      "preview_image_sha256": "c8ecf555f805d890c2cb406d141f711fcdb853e806796fca0619b93d589f5974",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/future-ui-keep-your-place",
+      "content_sha256": "a326aafc02d493d3f40928a65d63d706f1e369d0848b76c1653f8639b251dfdc",
+      "live": "c7ba756f8b77b96c3eab22644b8a97c6b89f10bec84ed464649a2090b2dcb502",
+      "preview": "c7ba756f8b77b96c3eab22644b8a97c6b89f10bec84ed464649a2090b2dcb502",
+      "image": "https://hyperdrift.io/articles/future-ui-keep-your-place/opengraph-image?v=6791b4da05a4",
+      "image_sha256": "0d63a4f06076209f682ee72d2fd58bb03c98b8efdc15fe0c77c5b2e8d3a29fce",
+      "preview_image_sha256": "0d63a4f06076209f682ee72d2fd58bb03c98b8efdc15fe0c77c5b2e8d3a29fce",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/production-led-security-maintenance",
+      "content_sha256": "26066604c114c3727dee8ddfeb4485eb20843f9f2c8e02fb459c97d32a1a4aa1",
+      "live": "04323248f5395c40cbe1141e7db8121f2357322fdd5b7c1ecfbc8a7218d06198",
+      "preview": "04323248f5395c40cbe1141e7db8121f2357322fdd5b7c1ecfbc8a7218d06198",
+      "image": "https://hyperdrift.io/articles/production-led-security-maintenance/opengraph-image?v=3919eaf25718",
+      "image_sha256": "bb96a5733530711576981b211a587aa5ff5d4063ede078fc88045a49bd633cb5",
+      "preview_image_sha256": "bb96a5733530711576981b211a587aa5ff5d4063ede078fc88045a49bd633cb5",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/app-operations-after-launch",
+      "content_sha256": "6179bf7b22457a9347c30b638a1177ebb425aec80594af5756c09ba70e781b72",
+      "live": "ef7e4ebec8b851c58b3b8a63de70a66eb2038fd72ae51a0952bedc36738b43c8",
+      "preview": "ef7e4ebec8b851c58b3b8a63de70a66eb2038fd72ae51a0952bedc36738b43c8",
+      "image": "https://hyperdrift.io/articles/app-operations-after-launch/opengraph-image?v=eb1dbe535fec",
+      "image_sha256": "465b32e2071d96251933fff5524bda84d18340002be0dd15fc38210be9b622b2",
+      "preview_image_sha256": "465b32e2071d96251933fff5524bda84d18340002be0dd15fc38210be9b622b2",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action",
+      "content_sha256": "0e2102721be442e3190a0584e5920662f301749bd3be30c11b728281a98913e4",
+      "live": "e185766230f9e79a88ce672875c1b72092fcc17da2ab331942ba54d0fcc1ab0d",
+      "preview": "e185766230f9e79a88ce672875c1b72092fcc17da2ab331942ba54d0fcc1ab0d",
+      "image": "https://hyperdrift.io/articles/agent-driven-ui-intelligence-and-action/opengraph-image?v=952bf8a1e9be",
+      "image_sha256": "ddcee8eaef80be7be33ec236299d6807311d5f93ee0d6eb005ed720ccf325251",
+      "preview_image_sha256": "ddcee8eaef80be7be33ec236299d6807311d5f93ee0d6eb005ed720ccf325251",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/dspy-reasoning-continuity",
+      "content_sha256": "18fe4d1703895362cb265ebc8dbbaba87d0c3c7cd53f9f75402609752c897071",
+      "live": "88e586a29d5fc33e44bb6b4b5045cfe505abe488fecae23fd9bf3e692a508f94",
+      "preview": "88e586a29d5fc33e44bb6b4b5045cfe505abe488fecae23fd9bf3e692a508f94",
+      "image": "https://hyperdrift.io/articles/dspy-reasoning-continuity/opengraph-image?v=78e49b02a6b9",
+      "image_sha256": "0ea2f0399d030411e8bfc44aa89faab4a58824961503956797f9984df83fa806",
+      "preview_image_sha256": "0ea2f0399d030411e8bfc44aa89faab4a58824961503956797f9984df83fa806",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id",
+      "content_sha256": "6b433a40e0900a4264dbda6283fac9962a205979b2370e5830443415234f2bc5",
+      "live": "bbb18cf9d035f4a08ad9734ae196bc41b2db47dde15b97d5a674e0a243c97bee",
+      "preview": "bbb18cf9d035f4a08ad9734ae196bc41b2db47dde15b97d5a674e0a243c97bee",
+      "image": "https://hyperdrift.io/articles/opentelemetry-genai-conversation-id/opengraph-image?v=c4f43920862a",
+      "image_sha256": "ec55952cf0a0550dab28c0506eb7cbf0ff7a00648d42da1fb0bf9a2e13dbfaef",
+      "preview_image_sha256": "ec55952cf0a0550dab28c0506eb7cbf0ff7a00648d42da1fb0bf9a2e13dbfaef",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance",
+      "content_sha256": "dd0c9a28a09e7e45a475fd1307c6c456274913932548770dcd08196fdf1e1eed",
+      "live": "5bca37c21924a0ac8de4147fb8d1c44f8931238cbe212cb2d0adf2fbfd5cecd1",
+      "preview": "5bca37c21924a0ac8de4147fb8d1c44f8931238cbe212cb2d0adf2fbfd5cecd1",
+      "image": "https://hyperdrift.io/articles/give-motivated-founders-a-fair-chance/opengraph-image?v=e21f9a5e5ffa",
+      "image_sha256": "e273395a05b9d5d84cdb1735feb8dcbffe99b9ca3093913f021b524b597c95fe",
+      "preview_image_sha256": "e273395a05b9d5d84cdb1735feb8dcbffe99b9ca3093913f021b524b597c95fe",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/alignment-before-rules",
+      "content_sha256": "d385916e1360b21b340787479c12e81bf2341624d696f90e5000a3d0c3bb0faa",
+      "live": "26567ee6438379551f6c98774d76480790a9569b5fed00688735b28b083a4987",
+      "preview": "26567ee6438379551f6c98774d76480790a9569b5fed00688735b28b083a4987",
+      "image": "https://hyperdrift.io/articles/alignment-before-rules/opengraph-image?v=f99957582978",
+      "image_sha256": "b4e6cf20a35903e9f9ae9cbdfbf8d6632824d100fc2815749430f94476466808",
+      "preview_image_sha256": "b4e6cf20a35903e9f9ae9cbdfbf8d6632824d100fc2815749430f94476466808",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/open-agent-orchestration-upstream",
+      "content_sha256": "42f5b92b895a49623ddc757e10b01e508d117a93b8b3c97c90d5142b5041fcd7",
+      "live": "87523f7a14cedb44333ff1444bad1e46b0db879cb01057eed5870280b9c46505",
+      "preview": "87523f7a14cedb44333ff1444bad1e46b0db879cb01057eed5870280b9c46505",
+      "image": "https://hyperdrift.io/articles/open-agent-orchestration-upstream/opengraph-image?v=bd86b517d9c3",
+      "image_sha256": "bd1a378fddfc580c522a2f8ad9e0ccaef35bbe0f23fa8ff2b01ebff184232b13",
+      "preview_image_sha256": "bd1a378fddfc580c522a2f8ad9e0ccaef35bbe0f23fa8ff2b01ebff184232b13",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/too-much-eval-is-evil",
+      "content_sha256": "1e0b579ba521f22cf1d34dd5925a85e75c455fb3d583c9071daa6dd984a0e079",
+      "live": "3523d29765520e5970093339d2b0647fac4c3b66de03640e2c6b98ffe84966df",
+      "preview": "3523d29765520e5970093339d2b0647fac4c3b66de03640e2c6b98ffe84966df",
+      "image": "https://hyperdrift.io/articles/too-much-eval-is-evil/opengraph-image?v=d88d97ad1a7b",
+      "image_sha256": "d81770dcdf277d57f1fe7ce49eafc17ad6f743f5cce268b268c6f30801736035",
+      "preview_image_sha256": "d81770dcdf277d57f1fe7ce49eafc17ad6f743f5cce268b268c6f30801736035",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval",
+      "content_sha256": "c2511d26220573013f0b8615326711123f8712c33425f4989e524ff009c4aa04",
+      "live": "d27e2a29310bbdbbf7adbc108b1bcd5e67bff78924f26e0fbeaf14730e3924af",
+      "preview": "d27e2a29310bbdbbf7adbc108b1bcd5e67bff78924f26e0fbeaf14730e3924af",
+      "image": "https://hyperdrift.io/articles/pinecone-weaviate-chroma-agent-retrieval/opengraph-image?v=64dadd927975",
+      "image_sha256": "dfe662a5aed9c93580ffca5a978c54e6cf5d1f9a36d4c6fb9796d620af104a9c",
+      "preview_image_sha256": "dfe662a5aed9c93580ffca5a978c54e6cf5d1f9a36d4c6fb9796d620af104a9c",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/nvidia-blender-windows-vs-linux",
+      "content_sha256": "e9f0c678ffa66438af8c14839927b15a767483b0820b97ebe961e95dae84979a",
+      "live": "0b93cd951bee2944e56c8ecbef75aa0c645c740691808d4a031e34a54fe6aec1",
+      "preview": "0b93cd951bee2944e56c8ecbef75aa0c645c740691808d4a031e34a54fe6aec1",
+      "image": "https://hyperdrift.io/articles/nvidia-blender-windows-vs-linux/opengraph-image?v=eed1001eb9a0",
+      "image_sha256": "8cbfd64ce48d94247284635d5793ec81f3154c4f66e585e920be8f87df01d3e3",
+      "preview_image_sha256": "8cbfd64ce48d94247284635d5793ec81f3154c4f66e585e920be8f87df01d3e3",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/nvidia-vram-test",
+      "content_sha256": "b7f4adb2cdab924c1ee883837f4792bbb241f35601317fe8a824499581caf015",
+      "live": "65dd2ac10854f501912433280ba50b5687c68b98fc82637bc46016bfa1a89292",
+      "preview": "65dd2ac10854f501912433280ba50b5687c68b98fc82637bc46016bfa1a89292",
+      "image": "https://hyperdrift.io/articles/nvidia-vram-test/opengraph-image?v=bcf7266a568c",
+      "image_sha256": "9130d5c79fa081ad61ed521ded646b806d833019713aaa7ffbe54f4b13e8330a",
+      "preview_image_sha256": "9130d5c79fa081ad61ed521ded646b806d833019713aaa7ffbe54f4b13e8330a",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/nvidia-local-ai-windows-vs-linux",
+      "content_sha256": "75e4f53b920679fc1fcfcb7c80afc7539551cb678b8e436670435cb3341b1067",
+      "live": "72abd1a03bb80ba83df750045558e5da9228d38771c83653f5645d63fae2011b",
+      "preview": "72abd1a03bb80ba83df750045558e5da9228d38771c83653f5645d63fae2011b",
+      "image": "https://hyperdrift.io/articles/nvidia-local-ai-windows-vs-linux/opengraph-image?v=0409b15590c1",
+      "image_sha256": "e658456f2f49f5df49422c748869c509c48c2e23382a267ffccba95ff85770b3",
+      "preview_image_sha256": "e658456f2f49f5df49422c748869c509c48c2e23382a267ffccba95ff85770b3",
+      "matching_image_url": true
+    },
+    {
+      "url": "https://hyperdrift.io/articles/nvidia-rtx-3090-benchmarks",
+      "content_sha256": "1190cac57240c56595acd9a8c8bbe4f9fbdd07212121cea0fcea1865d302c3d0",
+      "live": "f7c10587c64b90073c15c425f6a7c45a066e2bb7fb2fa9b5bc61672af98881bc",
+      "preview": "f7c10587c64b90073c15c425f6a7c45a066e2bb7fb2fa9b5bc61672af98881bc",
+      "image": "https://hyperdrift.io/articles/nvidia-rtx-3090-benchmarks/opengraph-image?v=bde5aea13b95",
+      "image_sha256": "4387f58e403a7a8c60eb41597c2bca8048d3800b707b24ead9e3172f106a37c2",
+      "preview_image_sha256": "4387f58e403a7a8c60eb41597c2bca8048d3800b707b24ead9e3172f106a37c2",
+      "matching_image_url": true
+    }
+  ]
+}
